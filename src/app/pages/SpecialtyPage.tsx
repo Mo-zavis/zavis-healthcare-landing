@@ -1,6 +1,7 @@
-import { Link, useLocation } from "react-router";
+import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
-import { CheckCircle2, ArrowRight, AlertTriangle } from "lucide-react";
+import { Link, useLocation } from "react-router";
+import { ArrowRight } from "lucide-react";
 import { specialties } from "@/data/specialties";
 
 export function SpecialtyPage() {
@@ -23,19 +24,15 @@ export function SpecialtyPage() {
     );
   }
 
-  const Icon = data.icon;
-
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
-      {/* Hero */}
+      {/* Hero Section */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gradient-to-tr from-[#006828]/[0.03] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-[1200px] mx-auto text-center relative">
           <AnimatedSection>
             <div className="inline-flex items-center gap-2 bg-[#006828]/[0.08] rounded-full px-4 py-1.5 mb-6">
-              <Icon className="w-4 h-4 text-[#006828]" />
               <span className="font-['Geist',sans-serif] font-medium text-[#006828] text-sm">
                 {data.badge}
               </span>
@@ -58,118 +55,103 @@ export function SpecialtyPage() {
           <AnimatedSection delay={0.3}>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 bg-black text-white px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium shadow-hero-btn hover:bg-gray-800 transition-all hover:gap-3"
+              className="inline-flex items-center gap-2 bg-black text-white px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium shadow-hero-btn hover:bg-gray-800 transition-all hover:gap-3 mb-12"
             >
               Book a Demo
               <ArrowRight className="w-4 h-4" />
             </Link>
           </AnimatedSection>
+
+          {/* Hero Image */}
+          <AnimatedSection delay={0.4}>
+            <div className="relative max-w-[1000px] mx-auto">
+              <div className="absolute -inset-2 bg-gradient-to-b from-black/10 to-transparent rounded-[36px] blur-lg" />
+              <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
+                <ImageWithFallback
+                  src={data.heroImage}
+                  alt={`${data.name} practice with Zavis`}
+                  className="w-full h-auto object-cover aspect-[16/9]"
+                />
+              </div>
+            </div>
+          </AnimatedSection>
         </div>
       </section>
 
-      {/* Pain Points */}
+      {/* Feature Cards — Alternating Zigzag */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
-          <AnimatedSection className="text-center mb-12">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-4 max-w-2xl mx-auto">
-              Challenges {data.name.toLowerCase()} practices face today
+          <AnimatedSection className="text-center mb-14 lg:mb-20">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight max-w-3xl mx-auto">
+              {data.featureHeading}{" "}
+              <span className="text-[#006828]">{data.featureAccent}</span>
             </h2>
           </AnimatedSection>
 
-          <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            {data.painPoints.map((point, i) => (
-              <StaggerItem key={i}>
-                <div className="bg-white rounded-2xl p-6 border border-black/[0.06] hover:shadow-sm transition-shadow h-full">
-                  <div className="flex items-start gap-3">
-                    <div className="w-8 h-8 rounded-lg bg-[#1c1c1c]/[0.06] flex items-center justify-center flex-shrink-0 mt-0.5">
-                      <AlertTriangle className="w-4 h-4 text-[#1c1c1c]/50" />
-                    </div>
-                    <div>
-                      <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-base text-[#1c1c1c] mb-1.5">
-                        {point.title}
-                      </h3>
+          <div className="space-y-12 lg:space-y-20">
+            {data.features.map((feature, index) => (
+              <AnimatedSection
+                key={index}
+                direction={feature.align === "right" ? "left" : "right"}
+              >
+                <div
+                  className={`flex flex-col ${
+                    feature.align === "left"
+                      ? "lg:flex-row-reverse"
+                      : "lg:flex-row"
+                  } gap-8 lg:gap-12 items-center`}
+                >
+                  {/* Text side */}
+                  <div className="lg:w-[45%] flex flex-col justify-center">
+                    <span className="inline-flex items-center gap-1.5 font-['Geist',sans-serif] font-medium text-sm text-[#006828] mb-3">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#006828]" />
+                      {feature.label}
+                    </span>
+                    <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[22px] sm:text-[26px] lg:text-[32px] leading-tight tracking-tight text-[#1c1c1c] mb-4">
+                      {feature.title}
+                    </h3>
+                    <div className="border-l-2 border-[#006828]/20 pl-5">
+                      <p className="font-['Geist',sans-serif] font-semibold text-black text-sm mb-2">
+                        {feature.subtitle}
+                      </p>
                       <p className="font-['Geist',sans-serif] font-medium text-[13px] text-black/45 leading-relaxed">
-                        {point.desc}
+                        {feature.description}
                       </p>
                     </div>
                   </div>
-                </div>
-              </StaggerItem>
-            ))}
-          </StaggerContainer>
-        </div>
-      </section>
 
-      {/* Features - How Zavis Solves It */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-[#1c1c1c] to-[#111]">
-        <div className="max-w-[1200px] mx-auto">
-          <AnimatedSection className="text-center mb-12">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-white tracking-tight mb-4">
-              How Zavis transforms your {data.name.toLowerCase()} practice
-            </h2>
-          </AnimatedSection>
-
-          <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {data.features.map((feature, i) => (
-              <StaggerItem key={i}>
-                <div className="bg-white/[0.06] backdrop-blur-sm rounded-2xl p-6 border border-white/[0.08] hover:bg-white/[0.10] transition-colors h-full">
-                  <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center mb-4">
-                    <CheckCircle2 className="w-5 h-5 text-white/70" />
-                  </div>
-                  <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-lg text-white mb-2">
-                    {feature.title}
-                  </h3>
-                  <p className="font-['Geist',sans-serif] font-medium text-[13px] text-white/55 leading-relaxed">
-                    {feature.desc}
-                  </p>
-                </div>
-              </StaggerItem>
-            ))}
-          </StaggerContainer>
-        </div>
-      </section>
-
-      {/* Workflow */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-[900px] mx-auto">
-          <AnimatedSection className="text-center mb-12">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-4">
-              How it works
-            </h2>
-          </AnimatedSection>
-
-          <div className="space-y-0">
-            {data.workflows.map((w, i) => (
-              <AnimatedSection key={i} delay={i * 0.1}>
-                <div className="flex gap-4 sm:gap-6">
-                  <div className="flex flex-col items-center">
-                    <div className="w-10 h-10 rounded-full bg-[#006828] flex items-center justify-center flex-shrink-0 text-white font-['Bricolage_Grotesque',sans-serif] font-medium text-sm">
-                      {i + 1}
+                  {/* Image side */}
+                  <div className="lg:w-[55%] relative">
+                    <div className="absolute -inset-1 bg-gradient-to-br from-[#006828]/5 to-transparent rounded-[20px] blur-md" />
+                    <div className="relative rounded-2xl overflow-hidden ring-1 ring-black/[0.06] shadow-lg aspect-[16/10]">
+                      <ImageWithFallback
+                        src={feature.image}
+                        alt={feature.title}
+                        className="w-full h-full object-cover"
+                      />
                     </div>
-                    {i < data.workflows.length - 1 && (
-                      <div className="w-px h-full min-h-[48px] bg-[#006828]/20" />
-                    )}
-                  </div>
-                  <div className="pb-8">
-                    <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-base text-[#1c1c1c] mb-1">
-                      {w.step}
-                    </h3>
-                    <p className="font-['Geist',sans-serif] font-medium text-[13px] text-black/45 leading-relaxed">
-                      {w.detail}
-                    </p>
                   </div>
                 </div>
               </AnimatedSection>
             ))}
           </div>
+
+          {/* Results bar */}
+          <AnimatedSection className="mt-16">
+            <div className="bg-[#006828] rounded-2xl p-6 sm:p-8 text-center">
+              <p className="font-['Geist',sans-serif] font-medium text-white/90 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
+                {data.resultBarText}
+              </p>
+            </div>
+          </AnimatedSection>
         </div>
       </section>
 
-      {/* Results */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-[#006828]">
+      {/* Results Metrics */}
+      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-12">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-white tracking-tight">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-4 max-w-2xl mx-auto">
               {data.resultHeading}
             </h2>
           </AnimatedSection>
@@ -177,11 +159,11 @@ export function SpecialtyPage() {
           <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             {data.results.map((r, i) => (
               <StaggerItem key={i}>
-                <div className="bg-white/[0.08] backdrop-blur-sm rounded-2xl p-6 border border-white/[0.08]">
-                  <div className="font-['Bricolage_Grotesque',sans-serif] font-medium text-xl sm:text-2xl text-white mb-2">
+                <div className="bg-white rounded-2xl p-6 border border-black/[0.06] hover:shadow-card hover:-translate-y-0.5 transition-all duration-300">
+                  <div className="font-['Bricolage_Grotesque',sans-serif] font-medium text-xl sm:text-2xl text-[#006828] mb-2">
                     {r.metric}
                   </div>
-                  <p className="font-['Geist',sans-serif] font-medium text-[13px] text-white/60 leading-relaxed">
+                  <p className="font-['Geist',sans-serif] font-medium text-[13px] text-black/45 leading-relaxed">
                     {r.description}
                   </p>
                 </div>
@@ -191,7 +173,7 @@ export function SpecialtyPage() {
         </div>
       </section>
 
-      {/* CTA */}
+      {/* CTA Section */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <AnimatedSection>
           <div className="max-w-[800px] mx-auto bg-gradient-to-br from-[#1c1c1c] to-[#2a2a2a] rounded-3xl p-8 sm:p-12 text-center">

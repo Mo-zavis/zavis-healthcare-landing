@@ -1,5 +1,4 @@
 import {
-  Smile,
   Eye,
   Droplets,
   Bone,
@@ -10,6 +9,15 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
+export interface SpecialtyFeature {
+  label: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  image: string;
+  align: "left" | "right";
+}
+
 export interface SpecialtyData {
   slug: string;
   name: string;
@@ -18,9 +26,11 @@ export interface SpecialtyData {
   heroTitle: string;
   heroAccent: string;
   heroDescription: string;
-  painPoints: { title: string; desc: string }[];
-  features: { title: string; desc: string }[];
-  workflows: { step: string; detail: string }[];
+  heroImage: string;
+  featureHeading: string;
+  featureAccent: string;
+  features: SpecialtyFeature[];
+  resultBarText: string;
   resultHeading: string;
   results: { metric: string; description: string }[];
   ctaHeading: string;
@@ -37,57 +47,49 @@ export const specialties: Record<string, SpecialtyData> = {
     heroAccent: "qualified skin consults",
     heroDescription:
       "From acne inquiries to cosmetic consultations — capture every lead across WhatsApp, Instagram, and web, qualify with AI, and book directly into your EMR.",
-    painPoints: [
-      {
-        title: "Scattered inquiries across DMs and calls",
-        desc: "Patients reach out on Instagram for cosmetic queries, WhatsApp for follow-ups, and phone for emergencies — your team juggles five inboxes.",
-      },
-      {
-        title: "High no-show rates for cosmetic consults",
-        desc: "Cosmetic patients book on impulse and forget. Without automated reminders and easy rescheduling, chairs sit empty.",
-      },
-      {
-        title: "Treatment plan drop-off",
-        desc: "Patients start a treatment series but don't return for sessions 2, 3, or 4. No automated follow-up means lost revenue.",
-      },
-      {
-        title: "No visibility into ad ROI",
-        desc: "You spend on Instagram and Google Ads for cosmetic services but can't trace which campaigns actually drive booked appointments.",
-      },
-    ],
+    heroImage: "/assets/dermatology-hero.png",
+    featureHeading: "Everything your dermatology practice needs to",
+    featureAccent: "grow",
     features: [
       {
-        title: "Unified inbox for every channel",
-        desc: "Instagram DMs, WhatsApp, website chat, and calls — one thread per patient with full history, so your team never loses context.",
+        label: "Omnichannel Patient Inbox",
+        title: "Every Inquiry in One Thread",
+        subtitle: "Instagram DMs, WhatsApp, calls — unified",
+        description:
+          "Patients reach out on Instagram for cosmetic queries, WhatsApp for follow-ups, and phone for emergencies. Zavis captures every inquiry into a single timeline with full context — your team never loses a lead.",
+        image: "/assets/dermatology-1.png",
+        align: "right",
       },
       {
-        title: "AI triage and qualification",
-        desc: "AI Agents ask about skin concerns, treatment history, and preferences, then route to the right dermatologist with pre-qualified details.",
+        label: "AI Triage & Qualification",
+        title: "Qualify Skin Consults Instantly",
+        subtitle: "AI handles initial assessment and routing",
+        description:
+          "AI Agents ask about skin concerns, treatment history, and preferences, then route to the right dermatologist with pre-qualified details. Your staff focuses on complex cases while AI handles volume.",
+        image: "/assets/dermatology-2.png",
+        align: "left",
       },
       {
-        title: "Smart recall for treatment series",
-        desc: "Automated reminders for chemical peels, laser sessions, and follow-up visits. Patients get prompted at the right interval via WhatsApp.",
+        label: "Smart Booking & Recall",
+        title: "Fill Chairs with Automated Scheduling",
+        subtitle: "Live EMR slots, one-click confirmation, series recall",
+        description:
+          "Live EMR slots for specific procedures and doctors. Patients pick their preferred time, confirm in one tap, and get WhatsApp reminders. Automated recall for chemical peels, laser sessions, and follow-ups.",
+        image: "/assets/dermatology-3.png",
+        align: "right",
       },
       {
-        title: "Cosmetic consultation booking",
-        desc: "Live EMR slots for specific procedures and doctors. Patients pick their preferred time, confirm in one tap, and get WhatsApp reminders.",
-      },
-      {
-        title: "Campaign attribution end to end",
-        desc: "Track every Instagram ad, Google campaign, and influencer referral from click to booked appointment to collected revenue.",
-      },
-      {
-        title: "Post-procedure follow-up",
-        desc: "Automated care instructions, medication reminders, and outcome checks sent via WhatsApp after every procedure.",
+        label: "Revenue Attribution",
+        title: "Track Every Campaign to Revenue",
+        subtitle: "From Instagram ad to collected payment",
+        description:
+          "Track every Instagram ad, Google campaign, and influencer referral from click to booked appointment to collected revenue. Know your real CAC, ROAS, and conversion rates by procedure and doctor.",
+        image: "/assets/dermatology-4.png",
+        align: "left",
       },
     ],
-    workflows: [
-      { step: "Patient DMs on Instagram about skin concern", detail: "Lead auto-created in Zavis with source attribution" },
-      { step: "AI Agent qualifies and collects details", detail: "Skin type, concern, treatment history, preferred doctor" },
-      { step: "Live slot search and booking", detail: "EMR availability checked in real time, appointment created with writeback" },
-      { step: "Confirmation + reminders via WhatsApp", detail: "24h and 2h before visit, with easy reschedule link" },
-      { step: "Post-visit follow-up automation", detail: "Care instructions, next session reminder, review request" },
-    ],
+    resultBarText:
+      "Result: Your dermatology practice captures every lead, books more consultations, keeps patients on their treatment plans, and grows cosmetic revenue — with less manual work from your front desk.",
     resultHeading: "What dermatology practices see with Zavis",
     results: [
       { metric: "3x more consultations booked", description: "from Instagram and WhatsApp leads that were previously lost" },
@@ -108,57 +110,49 @@ export const specialties: Record<string, SpecialtyData> = {
     heroAccent: "intelligent recall",
     heroDescription:
       "Automate annual exam reminders, contact lens reorders, and follow-ups — so your optometry practice stays booked year-round.",
-    painPoints: [
-      {
-        title: "Annual exam recall is manual and inconsistent",
-        desc: "Staff spend hours calling patients who are due for annual exams. Many slip through the cracks and visit competitors.",
-      },
-      {
-        title: "Contact lens reorder drop-off",
-        desc: "Patients forget to reorder lenses on time. Without proactive outreach, they order elsewhere or skip altogether.",
-      },
-      {
-        title: "Multiple appointment types to manage",
-        desc: "Eye exams, contact fittings, follow-ups, pediatric screenings — each requires different scheduling logic.",
-      },
-      {
-        title: "Limited online booking for complex visits",
-        desc: "Patients want to book online but your system can't handle appointment types that require specific equipment or time slots.",
-      },
-    ],
+    heroImage: "/assets/optometry-hero.png",
+    featureHeading: "Everything your optometry practice needs to",
+    featureAccent: "grow",
     features: [
       {
-        title: "Automated annual recall campaigns",
-        desc: "WhatsApp messages sent automatically when patients are due for their annual exam, with one-tap booking into your EMR.",
+        label: "Automated Annual Recall",
+        title: "Never Miss an Annual Exam",
+        subtitle: "Proactive WhatsApp reminders with one-tap booking",
+        description:
+          "Zavis identifies patients due for exams based on their last visit date and sends automated WhatsApp reminders with one-tap booking links. Recall rates jump from 40% to 85%.",
+        image: "/assets/optometry-1.png",
+        align: "right",
       },
       {
-        title: "Contact lens reorder reminders",
-        desc: "Proactive outreach when a patient's lens supply is running low, with direct booking for fitting or pickup.",
+        label: "Smart Scheduling",
+        title: "Book Every Exam Type Correctly",
+        subtitle: "Equipment-aware slot management",
+        description:
+          "Different slot durations and equipment requirements handled automatically. Comprehensive exams, contact fittings, pediatric screenings, and quick checks all book correctly without conflicts.",
+        image: "/assets/optometry-2.png",
+        align: "left",
       },
       {
-        title: "Smart scheduling by appointment type",
-        desc: "Different slot durations and equipment requirements handled automatically. Comprehensive exams, fittings, and quick checks all book correctly.",
+        label: "Contact Lens Management",
+        title: "Proactive Reorder Reminders",
+        subtitle: "Catch patients before they lapse",
+        description:
+          "Automated outreach when a patient's lens supply is running low. Direct booking for fitting or pickup — patients stay with your practice instead of ordering elsewhere.",
+        image: "/assets/optometry-3.png",
+        align: "right",
       },
       {
-        title: "Pediatric screening campaigns",
-        desc: "Targeted outreach to families for back-to-school eye exams and pediatric screenings with age-appropriate scheduling.",
-      },
-      {
-        title: "AI-powered patient qualification",
-        desc: "AI Agent asks about vision changes, insurance, and preferences before routing to the right optometrist.",
-      },
-      {
-        title: "Post-exam follow-up automation",
-        desc: "Prescription ready notifications, adjustment reminders, and satisfaction surveys sent automatically.",
+        label: "Patient Lifecycle Tracking",
+        title: "From First Exam to Lifetime Care",
+        subtitle: "Complete optometry patient journey in one timeline",
+        description:
+          "Every patient has a complete profile — exam history, prescriptions, lens preferences, insurance details. Automated post-exam follow-ups, prescription notifications, and next annual reminder scheduled.",
+        image: "/assets/optometry-4.png",
+        align: "left",
       },
     ],
-    workflows: [
-      { step: "Annual recall trigger", detail: "Zavis identifies patients due for exam based on last visit date" },
-      { step: "WhatsApp reminder sent", detail: "Personalized message with one-tap booking link" },
-      { step: "Patient books preferred slot", detail: "Live EMR availability by optometrist and exam type" },
-      { step: "Pre-visit preparation", detail: "Insurance verification reminder and intake form link" },
-      { step: "Post-visit automation", detail: "Prescription notification, lens order follow-up, next annual reminder scheduled" },
-    ],
+    resultBarText:
+      "Result: Your optometry practice stays fully booked year-round with automated recall, eliminates scheduling conflicts, and builds lasting patient relationships — without manual calling.",
     resultHeading: "What optometry practices see with Zavis",
     results: [
       { metric: "85% annual recall rate", description: "up from 40% with manual calling" },
@@ -179,57 +173,49 @@ export const specialties: Record<string, SpecialtyData> = {
     heroAccent: "consult to recovery",
     heroDescription:
       "Manage multi-visit treatment plans, surgical prep communications, and post-op follow-ups — all from one platform connected to your EMR.",
-    painPoints: [
-      {
-        title: "Complex multi-visit treatment coordination",
-        desc: "Orthopedic patients often need consults, imaging, surgery, and months of PT. Coordinating across departments is a nightmare.",
-      },
-      {
-        title: "Surgical prep communication gaps",
-        desc: "Pre-op instructions, lab requirements, and clearances require multiple touchpoints. Patients miss steps and procedures get delayed.",
-      },
-      {
-        title: "Post-operative follow-up drop-off",
-        desc: "Patients skip PT sessions or miss wound check appointments. Without active outreach, outcomes suffer.",
-      },
-      {
-        title: "High-value leads lost to slow response",
-        desc: "Sports injury patients and joint replacement candidates expect fast responses. Delays push them to competitors.",
-      },
-    ],
+    heroImage: "/assets/orthopedics-hero.png",
+    featureHeading: "Everything your orthopedic practice needs to",
+    featureAccent: "grow",
     features: [
       {
-        title: "Multi-visit journey management",
-        desc: "Track patients across consultation, imaging, surgical prep, procedure, and recovery — all in one timeline.",
+        label: "Multi-Visit Journey Management",
+        title: "Track from Consult to Full Recovery",
+        subtitle: "One timeline across every department",
+        description:
+          "Track patients across consultation, imaging, surgical prep, procedure, and recovery — all in one timeline. Coordinators see the complete journey without switching between systems.",
+        image: "/assets/orthopedics-1.png",
+        align: "right",
       },
       {
-        title: "Surgical prep automation",
-        desc: "Automated pre-op instruction delivery, lab work reminders, clearance follow-ups, and day-of surgery communication.",
+        label: "Surgical Prep Automation",
+        title: "Pre-Op Compliance Made Easy",
+        subtitle: "Automated instructions, labs, and clearances",
+        description:
+          "Automated pre-op instruction delivery, lab work reminders, clearance follow-ups, and day-of surgery communication. Patients arrive prepared, procedures stay on schedule.",
+        image: "/assets/orthopedics-2.png",
+        align: "left",
       },
       {
-        title: "PT and rehab scheduling",
-        desc: "Book physical therapy series directly in your EMR. Automated reminders keep patients on their rehab schedule.",
+        label: "PT & Rehab Scheduling",
+        title: "Keep Patients on Their Rehab Plan",
+        subtitle: "Series booking with automated reminders",
+        description:
+          "Book physical therapy series directly in your EMR. Automated WhatsApp reminders keep patients on their rehab schedule — missed sessions drop by 40%.",
+        image: "/assets/orthopedics-3.png",
+        align: "right",
       },
       {
-        title: "Post-op outcome tracking",
-        desc: "Automated check-ins for pain levels, mobility progress, and wound healing — with escalation to clinical staff when needed.",
-      },
-      {
-        title: "Instant lead response for injuries",
-        desc: "AI Agent responds to urgent inquiries within seconds, qualifies the case, and books the first available consult.",
-      },
-      {
-        title: "Referral coordination",
-        desc: "Streamline referrals from primary care, track referral sources, and close the loop with referring physicians.",
+        label: "Instant Lead Response",
+        title: "Respond to Injury Inquiries in Seconds",
+        subtitle: "AI qualifies urgency and books consults instantly",
+        description:
+          "Sports injury patients and joint replacement candidates expect fast responses. AI Agent responds within seconds, qualifies the case, and books the first available consult.",
+        image: "/assets/orthopedics-4.png",
+        align: "left",
       },
     ],
-    workflows: [
-      { step: "Patient inquiry about knee pain", detail: "AI qualifies urgency, insurance, and injury details" },
-      { step: "Consult booked with orthopedic surgeon", detail: "Live EMR slots, WhatsApp confirmation" },
-      { step: "Imaging and pre-surgical prep", detail: "Automated MRI scheduling, lab reminders, pre-op instructions" },
-      { step: "Surgery day communication", detail: "Day-of reminders, family updates, post-op instructions" },
-      { step: "Recovery and PT follow-up", detail: "PT session series booked, progress check-ins, outcome surveys" },
-    ],
+    resultBarText:
+      "Result: Your orthopedic practice delivers seamless patient journeys from first inquiry through full recovery — with automated prep, fewer missed PT sessions, and faster lead conversion.",
     resultHeading: "What orthopedic practices see with Zavis",
     results: [
       { metric: "95% pre-op compliance", description: "automated prep workflows ensure patients arrive ready" },
@@ -250,60 +236,52 @@ export const specialties: Record<string, SpecialtyData> = {
     heroAccent: "intelligent automation",
     heroDescription:
       "From allergy season spikes to hearing evaluations and surgical follow-ups — automate patient communication and keep your ENT practice running smoothly.",
-    painPoints: [
-      {
-        title: "Seasonal volume spikes overwhelm staff",
-        desc: "Allergy season, cold/flu waves, and back-to-school periods create unpredictable surges that your front desk can't keep up with.",
-      },
-      {
-        title: "Hearing evaluation scheduling complexity",
-        desc: "Audiometry requires specific equipment, room availability, and time slots. Manual scheduling leads to conflicts and gaps.",
-      },
-      {
-        title: "Surgical follow-up gaps",
-        desc: "Tonsillectomy, sinus surgery, and septoplasty patients need structured post-op care. Follow-ups are inconsistent.",
-      },
-      {
-        title: "Allergy shot series management",
-        desc: "Immunotherapy patients need regular injections on a strict schedule. Drop-offs reduce efficacy and revenue.",
-      },
-    ],
+    heroImage: "/assets/ent-hero.png",
+    featureHeading: "Everything your ENT practice needs to",
+    featureAccent: "grow",
     features: [
       {
-        title: "Surge capacity with AI",
-        desc: "AI Agents handle the spike — qualifying allergies vs. infections, booking the right appointment type, and routing urgent cases to staff.",
+        label: "Surge Capacity with AI",
+        title: "Handle Seasonal Spikes Effortlessly",
+        subtitle: "AI absorbs volume so your staff doesn't burn out",
+        description:
+          "Allergy season, cold/flu waves, and back-to-school periods create unpredictable surges. AI Agents qualify allergies vs. infections, book the right appointment type, and route urgent cases to staff.",
+        image: "/assets/ent-1.png",
+        align: "right",
       },
       {
-        title: "Specialized hearing evaluation booking",
-        desc: "Equipment-aware scheduling ensures audiometry rooms and tools are available. Patients book the right evaluation type.",
+        label: "Specialized Scheduling",
+        title: "Equipment-Aware Booking",
+        subtitle: "Audiometry rooms and tools always available",
+        description:
+          "Hearing evaluations require specific equipment, room availability, and time slots. Equipment-aware scheduling ensures audiometry rooms and tools are booked correctly without conflicts.",
+        image: "/assets/ent-2.png",
+        align: "left",
       },
       {
-        title: "Post-surgical care automation",
-        desc: "Structured follow-up sequences for every procedure type: tonsillectomy day 3/7/14 check-ins, sinus surgery irrigation reminders.",
+        label: "Post-Surgical Care",
+        title: "Structured Follow-Up Sequences",
+        subtitle: "Procedure-specific check-ins and reminders",
+        description:
+          "Tonsillectomy day 3/7/14 check-ins, sinus surgery irrigation reminders, septoplasty recovery tracking — structured follow-up sequences for every procedure type run automatically.",
+        image: "/assets/ent-3.png",
+        align: "right",
       },
       {
-        title: "Allergy shot series tracking",
-        desc: "Automated reminders for immunotherapy appointments. Track injection schedule adherence and send alerts for missed doses.",
-      },
-      {
-        title: "Multi-location ENT management",
-        desc: "Manage multiple clinic locations with branch-specific scheduling, reporting, and phone numbers from one dashboard.",
-      },
-      {
-        title: "Referral tracking",
-        desc: "Track referrals from primary care and pediatricians. Close the loop with referring doctors and measure referral conversion.",
+        label: "Allergy Shot Series",
+        title: "Keep Immunotherapy on Track",
+        subtitle: "Automated reminders for every injection",
+        description:
+          "Immunotherapy patients need regular injections on a strict schedule. Automated reminders track injection schedule adherence and send alerts for missed doses — completion rates hit 90%.",
+        image: "/assets/ent-4.png",
+        align: "left",
       },
     ],
-    workflows: [
-      { step: "Patient calls about persistent sinus issues", detail: "AI qualifies symptoms, duration, and urgency" },
-      { step: "Routed to the right appointment type", detail: "Consultation, hearing test, or urgent same-day visit" },
-      { step: "Booked with appropriate specialist", detail: "ENT surgeon, audiologist, or allergist based on need" },
-      { step: "Pre-visit instructions sent", detail: "Medication hold requirements, insurance info, forms" },
-      { step: "Post-visit follow-up sequence", detail: "Recovery check-ins, medication reminders, next appointment scheduling" },
-    ],
+    resultBarText:
+      "Result: Your ENT practice handles seasonal surges without extra staff, eliminates scheduling conflicts for specialized equipment, and ensures every surgical patient gets structured post-op care.",
     resultHeading: "What ENT practices see with Zavis",
     results: [
-      { metric: "Handle 3x call volume during peak season", description: "AI absorbs seasonal surges without additional staff" },
+      { metric: "Handle 3x call volume during peak", description: "AI absorbs seasonal surges without additional staff" },
       { metric: "90% allergy shot series completion", description: "automated reminders keep immunotherapy patients on schedule" },
       { metric: "Zero equipment scheduling conflicts", description: "smart booking handles audiometry room requirements" },
       { metric: "Complete procedure follow-up", description: "every surgical patient gets structured post-op care" },
@@ -321,60 +299,52 @@ export const specialties: Record<string, SpecialtyData> = {
     heroAccent: "long-term patients",
     heroDescription:
       "Capture every urgent care visit, follow up automatically, and build lasting patient relationships — turning one-time visits into ongoing care.",
-    painPoints: [
-      {
-        title: "Walk-ins disappear after one visit",
-        desc: "Patients come for an urgent need and never return. Without follow-up, you lose the lifetime value of every walk-in.",
-      },
-      {
-        title: "After-hours inquiry management",
-        desc: "Patients search for urgent care at night and weekends. Without 24/7 response, they go to the ER or a competitor.",
-      },
-      {
-        title: "Primary care referral handoff gaps",
-        desc: "You recommend PCP follow-up but patients never schedule. The referral loop stays open.",
-      },
-      {
-        title: "Wait time communication is nonexistent",
-        desc: "Patients want to know current wait times before driving over. No way to communicate this proactively.",
-      },
-    ],
+    heroImage: "/assets/urgent-care-hero.png",
+    featureHeading: "Everything your urgent care center needs to",
+    featureAccent: "grow",
     features: [
       {
-        title: "24/7 AI-powered triage",
-        desc: "AI Agent responds instantly to after-hours inquiries, qualifies urgency, and either books a visit or directs to ER for emergencies.",
+        label: "24/7 AI-Powered Triage",
+        title: "Respond Instantly, Even After Hours",
+        subtitle: "AI qualifies urgency and books visits around the clock",
+        description:
+          "Patients search for urgent care at night and weekends. AI Agent responds instantly via web chat or WhatsApp, qualifies urgency, and either books a visit or directs to ER for emergencies.",
+        image: "/assets/urgent-care-1.png",
+        align: "right",
       },
       {
-        title: "Walk-in to follow-up conversion",
-        desc: "Every walk-in patient gets captured in Zavis. Automated follow-up confirms they're feeling better and offers ongoing care.",
+        label: "Walk-In Conversion",
+        title: "Turn One-Time Visits into Ongoing Care",
+        subtitle: "Automated follow-up builds lasting relationships",
+        description:
+          "Every walk-in patient gets captured in Zavis. Automated 48-hour follow-up confirms they're feeling better and offers ongoing care — converting 35% of walk-ins into returning patients.",
+        image: "/assets/urgent-care-2.png",
+        align: "left",
       },
       {
-        title: "PCP referral coordination",
-        desc: "When you recommend primary care follow-up, Zavis automates the scheduling prompt and tracks completion.",
+        label: "Wait Time Communication",
+        title: "Proactive Patient Updates",
+        subtitle: "Virtual queue and real-time wait estimates",
+        description:
+          "Automated WhatsApp updates on estimated wait times. Patients can join a virtual queue before arriving — reducing lobby congestion and improving satisfaction scores.",
+        image: "/assets/urgent-care-3.png",
+        align: "right",
       },
       {
-        title: "Wait time communication",
-        desc: "Automated WhatsApp updates on estimated wait times. Patients can join a virtual queue before arriving.",
-      },
-      {
-        title: "Seasonal campaign management",
-        desc: "Flu shot campaigns, back-to-school physicals, and seasonal wellness campaigns with targeted outreach.",
-      },
-      {
-        title: "Multi-site operational visibility",
-        desc: "Real-time dashboards across all urgent care locations. See patient volume, wait times, and staff utilization.",
+        label: "Multi-Site Operations",
+        title: "Real-Time Visibility Across Locations",
+        subtitle: "Unified dashboard for all your centers",
+        description:
+          "Real-time dashboards across all urgent care locations. See patient volume, wait times, staff utilization, and campaign performance — with seasonal flu shot and wellness campaigns built in.",
+        image: "/assets/urgent-care-4.png",
+        align: "left",
       },
     ],
-    workflows: [
-      { step: "Patient searches 'urgent care near me' at 9 PM", detail: "AI Agent responds instantly via web chat or WhatsApp" },
-      { step: "Urgency qualified and visit booked", detail: "Directs to nearest open location or schedules morning visit" },
-      { step: "Same-day visit completed", detail: "Patient details captured, treatment recorded in EMR" },
-      { step: "48-hour follow-up sent", detail: "How are you feeling? Need a follow-up? Here's a link to book." },
-      { step: "Ongoing relationship built", detail: "Flu shot reminders, wellness checks, and seasonal campaigns" },
-    ],
+    resultBarText:
+      "Result: Your urgent care centers respond 24/7, convert walk-ins into loyal patients, reduce wait-time complaints, and gain full operational visibility across every location.",
     resultHeading: "What urgent care centers see with Zavis",
     results: [
-      { metric: "35% walk-in to returning patient conversion", description: "automated follow-ups build ongoing relationships" },
+      { metric: "35% walk-in to returning patient", description: "automated follow-ups build ongoing relationships" },
       { metric: "24/7 patient response", description: "AI handles after-hours inquiries when competitors are closed" },
       { metric: "Referral loop closed", description: "PCP follow-up scheduling automated and tracked" },
       { metric: "Multi-site visibility", description: "real-time operations dashboard across all locations" },
@@ -392,57 +362,49 @@ export const specialties: Record<string, SpecialtyData> = {
     heroAccent: "every patient journey",
     heroDescription:
       "Handle intake, recurring sessions, medication check-ins, and crisis protocols with the care and privacy your patients deserve.",
-    painPoints: [
-      {
-        title: "Intake processes are slow and impersonal",
-        desc: "New patients wait days for a callback. Sensitive intake information gets lost across phone, email, and voicemail.",
-      },
-      {
-        title: "Recurring session management is manual",
-        desc: "Therapists juggle weekly/biweekly scheduling, cancellations, and rescheduling — often through personal texts.",
-      },
-      {
-        title: "Medication check-in gaps",
-        desc: "Psychiatry patients need regular medication reviews. Without proactive outreach, patients miss critical check-ins.",
-      },
-      {
-        title: "Crisis communication lacks protocol",
-        desc: "When a patient reaches out in crisis, there's no structured escalation path to ensure immediate response.",
-      },
-    ],
+    heroImage: "/assets/mental-health-hero.png",
+    featureHeading: "Everything your mental health practice needs to",
+    featureAccent: "grow",
     features: [
       {
-        title: "Sensitive intake automation",
-        desc: "AI Agent handles initial outreach with empathetic, configurable language. Collects concerns, insurance, and preferences privately.",
+        label: "Sensitive Intake Automation",
+        title: "Empathetic First Contact",
+        subtitle: "AI handles outreach with configurable, caring language",
+        description:
+          "AI Agent handles initial outreach with empathetic, configurable language. Collects concerns, insurance, and preferences privately — then matches patients to the right therapist based on specialization and availability.",
+        image: "/assets/mental-health-1.png",
+        align: "right",
       },
       {
-        title: "Recurring session management",
-        desc: "Set up weekly, biweekly, or monthly recurring appointments. Automated reminders, easy rescheduling, and gap-fill when cancellations occur.",
+        label: "Recurring Session Management",
+        title: "Automated Session Scheduling",
+        subtitle: "Weekly, biweekly, or monthly — with gap-fill",
+        description:
+          "Set up recurring appointments at any cadence. Automated reminders, easy rescheduling, and gap-fill when cancellations occur — keeping your calendar full and patients on track.",
+        image: "/assets/mental-health-2.png",
+        align: "left",
       },
       {
-        title: "Medication review scheduling",
-        desc: "Automated prompts for psychiatry patients due for medication reviews. Track adherence and schedule follow-ups.",
+        label: "Crisis Escalation Protocols",
+        title: "Immediate Response When It Matters",
+        subtitle: "Flagged keywords trigger instant clinical escalation",
+        description:
+          "Flagged keywords trigger immediate escalation to available clinical staff with full patient context and history. Crisis response times drop to under 2 minutes.",
+        image: "/assets/mental-health-3.png",
+        align: "right",
       },
       {
-        title: "Crisis escalation protocols",
-        desc: "Flagged keywords trigger immediate escalation to available clinical staff with full patient context and history.",
-      },
-      {
-        title: "Consent-first communication",
-        desc: "Every message respects patient preferences. Opt-in tracking, quiet hours, and configurable communication boundaries.",
-      },
-      {
-        title: "Therapist-patient matching",
-        desc: "AI helps match new patients to the right therapist based on specialization, availability, and patient preferences.",
+        label: "Medication Review Management",
+        title: "Proactive Psychiatry Follow-Up",
+        subtitle: "Automated prompts for medication check-ins",
+        description:
+          "Automated prompts for psychiatry patients due for medication reviews. Track adherence and schedule follow-ups — medication review compliance increases by 60%.",
+        image: "/assets/mental-health-4.png",
+        align: "left",
       },
     ],
-    workflows: [
-      { step: "New patient reaches out about anxiety", detail: "AI responds with empathetic intake, collects key information privately" },
-      { step: "Matched with appropriate therapist", detail: "Based on specialization, availability, insurance, and preferences" },
-      { step: "First session booked", detail: "WhatsApp confirmation with what to expect and intake forms" },
-      { step: "Recurring sessions set up", detail: "Weekly/biweekly cadence with automated reminders" },
-      { step: "Ongoing care management", detail: "Medication reviews, progress check-ins, crisis protocols active" },
-    ],
+    resultBarText:
+      "Result: Your mental health practice responds faster, keeps patients consistently engaged in their care, handles crises with structured protocols, and maintains medication compliance — all with consent-first communication.",
     resultHeading: "What mental health practices see with Zavis",
     results: [
       { metric: "50% faster intake to first session", description: "AI handles intake immediately, no callback wait" },
@@ -450,7 +412,7 @@ export const specialties: Record<string, SpecialtyData> = {
       { metric: "Crisis response under 2 minutes", description: "escalation protocols ensure immediate clinical attention" },
       { metric: "Medication review compliance up 60%", description: "proactive scheduling keeps patients on track" },
     ],
-    ctaHeading: "Ready to improve your mental health practice operations?",
+    ctaHeading: "Ready to improve your mental health practice?",
     ctaDescription: "See how Zavis handles sensitive patient communication with care and efficiency.",
   },
 
@@ -463,57 +425,49 @@ export const specialties: Record<string, SpecialtyData> = {
     heroAccent: "proactive care automation",
     heroDescription:
       "Vaccination reminders, wellness visit scheduling, multi-pet household management, and post-surgery follow-ups — all automated through WhatsApp.",
-    painPoints: [
-      {
-        title: "Vaccination schedule compliance is low",
-        desc: "Pet owners forget annual vaccinations and boosters. Manual reminders are time-consuming and inconsistent.",
-      },
-      {
-        title: "Multi-pet households are hard to manage",
-        desc: "Families with multiple pets need coordinated scheduling. Your system treats each pet independently.",
-      },
-      {
-        title: "Post-surgery follow-up is inconsistent",
-        desc: "Spay/neuter and dental patients need specific post-op care. Instructions get lost and complications go unreported.",
-      },
-      {
-        title: "Boarding and grooming coordination gaps",
-        desc: "Service add-ons like boarding and grooming require different scheduling logic that doesn't fit your appointment system.",
-      },
-    ],
+    heroImage: "/assets/veterinary-hero.png",
+    featureHeading: "Everything your veterinary practice needs to",
+    featureAccent: "grow",
     features: [
       {
-        title: "Vaccination schedule automation",
-        desc: "Automated reminders for every vaccine due date. Pet owners get WhatsApp messages with one-tap booking for their pet's shots.",
+        label: "Vaccination Automation",
+        title: "Never Miss a Shot",
+        subtitle: "Automated reminders for every vaccine due date",
+        description:
+          "Automated reminders for every vaccine due date. Pet owners get WhatsApp messages with one-tap booking for their pet's shots — vaccination compliance jumps from 45% to 85%.",
+        image: "/assets/veterinary-1.png",
+        align: "right",
       },
       {
-        title: "Multi-pet household management",
-        desc: "Link multiple pets to one owner profile. Coordinate appointments, send combined reminders, and manage family scheduling.",
+        label: "Multi-Pet Management",
+        title: "Coordinate Household Scheduling",
+        subtitle: "Link multiple pets to one owner profile",
+        description:
+          "Link multiple pets to one owner profile. Coordinate appointments, send combined reminders, and manage family scheduling — families book all pets in one conversation.",
+        image: "/assets/veterinary-2.png",
+        align: "left",
       },
       {
-        title: "Post-surgery care sequences",
-        desc: "Automated post-op instructions, medication reminders, and recovery check-ins specific to each procedure type.",
+        label: "Post-Surgery Care",
+        title: "Structured Recovery Follow-Up",
+        subtitle: "Procedure-specific instructions and check-ins",
+        description:
+          "Automated post-op instructions, medication reminders, and recovery check-ins specific to each procedure type. Spay/neuter, dental, and orthopedic — structured follow-up catches complications early.",
+        image: "/assets/veterinary-3.png",
+        align: "right",
       },
       {
-        title: "Wellness plan campaigns",
-        desc: "Annual wellness packages, dental cleanings, and senior pet screenings promoted through targeted WhatsApp campaigns.",
-      },
-      {
-        title: "AI-powered pet parent communication",
-        desc: "AI Agent answers common questions about symptoms, diet, and medications — escalating medical concerns to the vet team.",
-      },
-      {
-        title: "Boarding and grooming booking",
-        desc: "Integrated scheduling for all service types. Pet owners book vet visits, grooming, and boarding from one conversation.",
+        label: "Wellness Campaigns",
+        title: "Drive Preventive Care Adoption",
+        subtitle: "Targeted outreach for wellness packages",
+        description:
+          "Annual wellness packages, dental cleanings, and senior pet screenings promoted through targeted WhatsApp campaigns. AI Agent answers common questions about symptoms and diet, escalating medical concerns to vets.",
+        image: "/assets/veterinary-4.png",
+        align: "left",
       },
     ],
-    workflows: [
-      { step: "Vaccination due date approaching", detail: "WhatsApp reminder sent to pet owner with booking link" },
-      { step: "Pet owner books for Max and Bella", detail: "Multi-pet scheduling coordinates both appointments together" },
-      { step: "Visit completed, vaccinations recorded", detail: "EMR updated, next due dates calculated automatically" },
-      { step: "Post-visit care instructions sent", detail: "Procedure-specific guidance and medication reminders" },
-      { step: "Annual wellness campaign", detail: "Personalized outreach for senior screenings and dental cleanings" },
-    ],
+    resultBarText:
+      "Result: Your veterinary practice keeps pets healthy with proactive vaccination reminders, coordinates multi-pet households effortlessly, and catches post-surgery complications early — while growing preventive care revenue.",
     resultHeading: "What veterinary practices see with Zavis",
     results: [
       { metric: "85% vaccination compliance", description: "up from 45% with automated WhatsApp reminders" },
