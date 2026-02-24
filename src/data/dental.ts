@@ -1,0 +1,61 @@
+export const dentalFeatures = [
+  {
+    label: "Omnichannel Patient Inbox",
+    title: "Every Patient Conversation in One Place",
+    subtitle: "WhatsApp, calls, Instagram, web chat — unified",
+    description: "Patients reach out from everywhere. Zavis captures every inquiry into a single timeline — with full context, attachments, and history. Your front desk never misses a message, and every lead is tracked from first touch.",
+    image: "/assets/shared-omnichannel-inbox.png",
+    align: "right" as const,
+  },
+  {
+    label: "AI-Powered Booking Engine",
+    title: "From Inquiry to Booked Chair in Seconds",
+    subtitle: "Live EMR slots, one-click confirmation",
+    description: "AI agents qualify patient intent, check live doctor availability, and book appointments directly into your EMR. Confirmations and reminders are sent automatically via WhatsApp — no back-and-forth, no manual entry.",
+    image: "/assets/shared-patient-booking.png",
+    align: "left" as const,
+  },
+  {
+    label: "Smart Recall & Follow-Up",
+    title: "No Patient Falls Through the Cracks",
+    subtitle: "Automated lifecycle campaigns",
+    description: "Post-visit follow-ups, recall reminders for hygiene and checkups, no-show recovery, and reactivation campaigns — all running automatically. Your practice stays top of mind without your team lifting a finger.",
+    image: "/assets/shared-patient-followup.png",
+    align: "right" as const,
+  },
+  {
+    label: "Revenue & Attribution Analytics",
+    title: "See What's Driving Revenue",
+    subtitle: "From ad click to revenue, end to end",
+    description: "Track every lead from Google Ads, Meta, or walk-in through to booked appointment and collected revenue. Know your real CAC, ROAS, and conversion rates by doctor, service, branch, and campaign.",
+    image: "/assets/shared-analytics-dashboard.png",
+    align: "left" as const,
+  },
+  {
+    label: "Native CRM & Pipeline",
+    title: "Your Practice's Complete Patient View",
+    subtitle: "One record with full history across every touchpoint",
+    description: "Every patient has a single profile — with chat history, call recordings, bookings, invoices, and preferences. De-duplication, MRN matching, and lifecycle stage tracking are built in.",
+    image: "/assets/shared-team-collaboration.png",
+    align: "right" as const,
+  },
+  {
+    label: "EMR & System Integration",
+    title: "Connect to Your Existing Systems",
+    subtitle: "Two-way sync, no middleware, no consultants",
+    description: "Zavis integrates directly with your EMR, payment systems, and ad platforms. Patient data, schedules, and outcomes stay in sync — so your team works from one source of truth.",
+    image: "/assets/dental-emr-integration.png",
+    align: "left" as const,
+  },
+];
+
+export const comparisonRows = [
+  { label: "Time to first value", zavis: "Day 3: First live workflow", traditional: "3\u20136 months implementation", diy: "Months of internal dev", status: "Never" },
+  { label: "Patient response time", zavis: "Instant AI reply, 24/7", traditional: "During office hours only", diy: "Depends on staffing", status: "Missed calls pile up" },
+  { label: "Booking conversion", zavis: "AI qualifies & books in seconds", traditional: "Manual entry, callbacks", diy: "Custom build required", status: "Leads lost to slow follow-up" },
+  { label: "Channel coverage", zavis: "WhatsApp, calls, Instagram, web, SMS", traditional: "Phone + email only", diy: "One channel at a time", status: "Phone only" },
+  { label: "Change & iteration", zavis: "Daily releases, overnight improvements", traditional: "Change requests, 4\u20136 week cycles", diy: "Dependent on dev bandwidth", status: "No system to change" },
+  { label: "Attribution & ROI", zavis: "Ad click \u2192 booking \u2192 revenue tracked", traditional: "Basic reporting", diy: "Manual stitching", status: "No visibility" },
+  { label: "Staff adoption", zavis: "~15 min ramp, built for coordinators", traditional: "Weeks of training", diy: "Varies by tool", status: "Workarounds persist" },
+  { label: "Compliance & audit", zavis: "Immutable audit trail, consent tracking", traditional: "Basic logging", diy: "Build your own", status: "No trail" },
+];
