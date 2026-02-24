@@ -562,110 +562,113 @@ export function Navbar() {
   };
 
   return (
-    <nav ref={navRef} className="sticky top-0 z-50 backdrop-blur-md bg-[#f8f8f6]/90 border-b border-black/5">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
-          <Link
-            to="/"
-            className="flex-shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006828] rounded"
-          >
-            <ZavisLogo />
-          </Link>
-
-          <div className="hidden lg:flex items-center gap-0.5">
-            {megaMenus.map((menu) => (
-              <div
-                key={menu.label}
-                onMouseEnter={() => handleMenuEnter(menu.label)}
-                onMouseLeave={handleMenuLeave}
-              >
-                <button
-                  ref={(el) => {
-                    menuButtonRefs.current[menu.label] = el;
-                  }}
-                  className={`flex items-center gap-1 px-4 py-2 font-['Bricolage_Grotesque',sans-serif] font-medium text-[16px] transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006828] ${
-                    activeMenu === menu.label ? "text-[#006828]" : "text-black hover:text-[#006828]"
-                  }`}
-                  onClick={() => setActiveMenu(activeMenu === menu.label ? null : menu.label)}
-                  aria-expanded={activeMenu === menu.label}
-                  aria-haspopup="true"
-                >
-                  {menu.label}
-                  <ChevronDown
-                    className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                      activeMenu === menu.label ? "rotate-180" : ""
-                    }`}
-                  />
-                </button>
-              </div>
-            ))}
-          </div>
-
-          <div className="hidden lg:block">
+    <>
+      <nav ref={navRef} className="sticky top-0 z-50 bg-[#f8f8f6]/90 border-b border-black/5" style={{ backdropFilter: "blur(12px)", WebkitBackdropFilter: "blur(12px)" }}>
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between h-16">
             <Link
-              to="/contact"
-              className="bg-black text-white px-6 py-2.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium text-[16px] hover:bg-gray-800 transition-colors inline-block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006828]"
+              to="/"
+              className="flex-shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006828] rounded"
             >
-              Book a Demo
+              <ZavisLogo />
             </Link>
+
+            <div className="hidden lg:flex items-center gap-0.5">
+              {megaMenus.map((menu) => (
+                <div
+                  key={menu.label}
+                  onMouseEnter={() => handleMenuEnter(menu.label)}
+                  onMouseLeave={handleMenuLeave}
+                >
+                  <button
+                    ref={(el) => {
+                      menuButtonRefs.current[menu.label] = el;
+                    }}
+                    className={`flex items-center gap-1 px-4 py-2 font-['Bricolage_Grotesque',sans-serif] font-medium text-[16px] transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006828] ${
+                      activeMenu === menu.label ? "text-[#006828]" : "text-black hover:text-[#006828]"
+                    }`}
+                    onClick={() => setActiveMenu(activeMenu === menu.label ? null : menu.label)}
+                    aria-expanded={activeMenu === menu.label}
+                    aria-haspopup="true"
+                  >
+                    {menu.label}
+                    <ChevronDown
+                      className={`w-3.5 h-3.5 transition-transform duration-200 ${
+                        activeMenu === menu.label ? "rotate-180" : ""
+                      }`}
+                    />
+                  </button>
+                </div>
+              ))}
+            </div>
+
+            <div className="hidden lg:block">
+              <Link
+                to="/contact"
+                className="bg-black text-white px-6 py-2.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium text-[16px] hover:bg-gray-800 transition-colors inline-block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006828]"
+              >
+                Book a Demo
+              </Link>
+            </div>
+
+            <button
+              className="lg:hidden p-2 -mr-2 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006828]"
+              onClick={() => setMobileOpen(!mobileOpen)}
+              aria-label={mobileOpen ? "Close menu" : "Open menu"}
+              aria-expanded={mobileOpen}
+            >
+              {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
           </div>
-
-          <button
-            className="lg:hidden p-2 -mr-2 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006828]"
-            onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label={mobileOpen ? "Close menu" : "Open menu"}
-            aria-expanded={mobileOpen}
-          >
-            {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
         </div>
-      </div>
 
-      {megaMenus.map((menu) => {
-        const isOpen = activeMenu === menu.label;
-        const arrowOffset = getArrowOffset(menu.label);
+        {megaMenus.map((menu) => {
+          const isOpen = activeMenu === menu.label;
+          const arrowOffset = getArrowOffset(menu.label);
 
-        return (
-          <div
-            key={menu.label}
-            className="hidden lg:block"
-            onMouseEnter={() => handleMenuEnter(menu.label)}
-            onMouseLeave={handleMenuLeave}
-          >
+          return (
             <div
-              className={`absolute left-0 right-0 top-full z-50 flex justify-center transition-all duration-200 origin-top ${
-                isOpen
-                  ? "opacity-100 scale-100 pointer-events-auto"
-                  : "opacity-0 scale-[0.98] pointer-events-none"
-              }`}
+              key={menu.label}
+              className="hidden lg:block"
+              onMouseEnter={() => handleMenuEnter(menu.label)}
+              onMouseLeave={handleMenuLeave}
             >
               <div
-                className="fixed inset-0 top-16 bg-black/5 -z-10 transition-opacity duration-200"
-                style={{ opacity: isOpen ? 1 : 0 }}
-              />
-
-              <div className="relative w-full max-w-[1000px] mx-4 mt-2">
+                className={`absolute left-0 right-0 top-full z-50 flex justify-center transition-all duration-200 origin-top ${
+                  isOpen
+                    ? "opacity-100 scale-100 pointer-events-auto"
+                    : "opacity-0 scale-[0.98] pointer-events-none"
+                }`}
+              >
                 <div
-                  className="absolute -top-[6px] w-3 h-3 bg-white border-l border-t border-black/[0.06] rotate-45 z-10"
-                  style={{ left: `${arrowOffset - 24}px` }}
+                  className="fixed inset-0 top-16 bg-black/5 -z-10 transition-opacity duration-200"
+                  style={{ opacity: isOpen ? 1 : 0 }}
                 />
 
-                <div className="relative bg-white border border-black/[0.06] rounded-2xl shadow-xl overflow-hidden">
-                  <MegaMenuPanel menu={menu} onClose={closeMega} />
+                <div className="relative w-full max-w-[1000px] mx-4 mt-2">
+                  <div
+                    className="absolute -top-[6px] w-3 h-3 bg-white border-l border-t border-black/[0.06] rotate-45 z-10"
+                    style={{ left: `${arrowOffset - 24}px` }}
+                  />
+
+                  <div className="relative bg-white border border-black/[0.06] rounded-2xl shadow-xl overflow-hidden">
+                    <MegaMenuPanel menu={menu} onClose={closeMega} />
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
-        );
-      })}
+          );
+        })}
+      </nav>
 
+      {/* Mobile drawer — MUST be outside <nav> so backdrop-filter doesn't break fixed positioning */}
       <div
-        className={`lg:hidden fixed inset-0 top-16 bg-[#f8f8f6] z-40 transition-transform duration-300 ${
+        className={`lg:hidden fixed inset-0 top-16 bg-[#f8f8f6] z-[60] transition-transform duration-300 ${
           mobileOpen ? "translate-x-0" : "translate-x-full"
         }`}
         aria-hidden={!mobileOpen}
       >
-        <div className="px-4 pb-4 pt-2 h-full overflow-y-auto">
+        <div className="px-5 pb-6 pt-3 h-full overflow-y-auto">
           {megaMenus.map((menu) => (
             <MobileAccordion
               key={menu.label}
@@ -688,6 +691,6 @@ export function Navbar() {
           </div>
         </div>
       </div>
-    </nav>
+    </>
   );
 }

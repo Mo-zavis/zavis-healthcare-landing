@@ -89,15 +89,15 @@ export function HomePage() {
               >
                 {[...Array(2)].flatMap((_, setIdx) =>
                   [
-                    { src: "/assets/Clients/client-logo-1.png", name: "Dental Nation" },
-                    { src: "/assets/Clients/kent-healthcare.png", name: "Kent Healthcare" },
-                    { src: "/assets/Clients/main-logo.png", name: "ECLA" },
-                    { src: "/assets/Clients/neurosolution-center-dubai.png", name: "Neurosolution Center" },
-                    { src: "/assets/Clients/flowspace-logo.png", name: "Flow Space" },
-                    { src: "/assets/Clients/client-image-3157.png", name: "GS Poly Clinic" },
-                    { src: "/assets/Clients/client-image-3161.png", name: "Dr. Leila Soudah Clinic" },
-                    { src: "/assets/Clients/client-image-3162.png", name: "My London Skin Clinic" },
-                    { src: "/assets/Clients/client-image-3163.png", name: "Modern Aesthetics" },
+                    { src: "/assets/clients/client-logo-1.png", name: "Dental Nation" },
+                    { src: "/assets/clients/kent-healthcare.png", name: "Kent Healthcare" },
+                    { src: "/assets/clients/main-logo.png", name: "ECLA" },
+                    { src: "/assets/clients/neurosolution-center-dubai.png", name: "Neurosolution Center" },
+                    { src: "/assets/clients/flowspace-logo.png", name: "Flow Space" },
+                    { src: "/assets/clients/client-image-3157.png", name: "GS Poly Clinic" },
+                    { src: "/assets/clients/client-image-3161.png", name: "Dr. Leila Soudah Clinic" },
+                    { src: "/assets/clients/client-image-3162.png", name: "My London Skin Clinic" },
+                    { src: "/assets/clients/client-image-3163.png", name: "Modern Aesthetics" },
                   ].map((logo, i) => (
                     <img
                       key={`${setIdx}-${i}`}
@@ -215,7 +215,7 @@ export function HomePage() {
           </AnimatedSection>
 
           <AnimatedSection delay={0.1}>
-            <div className="flex overflow-x-auto justify-center gap-1 mb-10 px-2 pb-2 -mx-2 scrollbar-none">
+            <div className="flex overflow-x-auto sm:justify-center gap-1 mb-10 px-2 pb-2 -mx-2 scrollbar-none">
               {homeTabs.map((tab, index) => (
                 <button
                   key={tab}

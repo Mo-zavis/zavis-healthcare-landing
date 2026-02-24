@@ -176,7 +176,7 @@ export function VoicePage() {
             </p>
           </AnimatedSection>
 
-          <StaggerContainer className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
             {[
               { label: "Real-time transcript", icon: Mic, desc: "Every word captured live as the call happens, with smart prompts for coordinators" },
               { label: "Auto summary", icon: CheckCircle2, desc: "Key points, outcomes, and next steps extracted automatically after each call" },
