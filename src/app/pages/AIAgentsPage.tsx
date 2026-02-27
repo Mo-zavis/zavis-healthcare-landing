@@ -78,7 +78,7 @@ export function AIAgentsPage() {
             {capabilities.map((c, i) => (
               <StaggerItem key={i}>
                 <div className="bg-white rounded-2xl p-6 border border-black/[0.06] hover:shadow-card hover:border-[#006828]/15 hover:-translate-y-0.5 transition-all duration-300 h-full">
-                  <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#006828]/10 to-[#006828]/5 flex items-center justify-center mb-4">
+                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#006828]/10 to-[#006828]/5 flex items-center justify-center mb-4">
                     <c.icon className="w-5 h-5 text-[#006828]" />
                   </div>
                   <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-lg tracking-tight text-[#1c1c1c] mb-2">{c.title}</h3>
@@ -94,7 +94,7 @@ export function AIAgentsPage() {
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-10">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-[#1c1c1c] tracking-tight max-w-2xl mx-auto">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight max-w-2xl mx-auto">
               Two agent types, one platform
             </h2>
           </AnimatedSection>
@@ -151,7 +151,7 @@ export function AIAgentsPage() {
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-[#006828]">
         <div className="max-w-[1000px] mx-auto text-center">
           <AnimatedSection>
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-white tracking-tight mb-12">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-white tracking-tight mb-12">
               How AI agents work
             </h2>
           </AnimatedSection>
@@ -178,7 +178,7 @@ export function AIAgentsPage() {
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <AnimatedSection>
           <div className="max-w-[800px] mx-auto bg-gradient-to-br from-[#1c1c1c] to-[#2a2a2a] rounded-3xl p-8 sm:p-12 text-center">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-white tracking-tight mb-4">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-white tracking-tight mb-4">
               Ready to deploy AI agents for your practice?
             </h2>
             <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8 max-w-md mx-auto">

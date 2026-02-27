@@ -61,7 +61,7 @@ export function VoicePage() {
       </section>
 
       {/* Call UI Mock */}
-      <AnimatedSection className="py-8 px-4 sm:px-6 lg:px-8">
+      <AnimatedSection className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[380px] mx-auto">
           <div className="bg-gradient-to-b from-[#1c1c1c] to-[#111] rounded-3xl p-8 text-center shadow-2xl ring-1 ring-white/10">
             <div className="w-20 h-20 rounded-full bg-white/[0.06] mx-auto mb-4 flex items-center justify-center ring-1 ring-white/10">
@@ -122,7 +122,7 @@ export function VoicePage() {
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-10">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-[#1c1c1c] tracking-tight max-w-2xl mx-auto">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight max-w-2xl mx-auto">
               Human-first, AI-enhanced
             </h2>
           </AnimatedSection>
@@ -198,7 +198,7 @@ export function VoicePage() {
       </section>
 
       {/* Integration callout */}
-      <AnimatedSection className="py-8 px-4 sm:px-6 lg:px-8">
+      <AnimatedSection className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[800px] mx-auto">
           <div className="bg-white rounded-2xl p-6 sm:p-8 border border-black/[0.06] text-center">
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/50 leading-relaxed">
@@ -213,7 +213,7 @@ export function VoicePage() {
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <AnimatedSection>
           <div className="max-w-[800px] mx-auto bg-gradient-to-br from-[#1c1c1c] to-[#2a2a2a] rounded-3xl p-8 sm:p-12 text-center">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-white tracking-tight mb-4">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-white tracking-tight mb-4">
               Ready to upgrade your call operations?
             </h2>
             <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8 max-w-md mx-auto">

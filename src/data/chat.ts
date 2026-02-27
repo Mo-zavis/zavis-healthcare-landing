@@ -24,35 +24,35 @@ export const channels = [
 export const chatFeatures = [
   {
     icon: MessageSquare,
-    title: "One Conversation Per Patient",
+    title: "No Lead Left Behind",
     description:
-      "Unified patient thread across channels with full history and attachments. No matter where the patient reaches out, everything lives in one place.",
+      "One conversation per patient across every channel. No context lost between departments, no leads falling through cracks. Patients never repeat themselves — your team never misses a revenue opportunity.",
   },
   {
     icon: Users,
-    title: "Multi-Branch, Multi-Number",
+    title: "One Team, All Channels",
     description:
-      "Support multiple numbers and branches in a single view. Clear ownership and queues so the right team member responds from the right channel.",
+      "Multi-branch, multi-number support in a single view. No duplicate staffing per channel — one team handles WhatsApp, Instagram, calls, and web chat from one screen. Lower headcount, faster response.",
   },
   {
     icon: Globe,
-    title: "Auto-Ingest From Ads",
+    title: "Every Ad Dollar Tracked",
     description:
-      "Google Ads and Meta lead forms auto-ingest with source attribution intact. Every thread is stamped with UTM, campaign, and keyword data.",
+      "Google Ads and Meta lead forms auto-ingest with full attribution. UTM, campaign, keyword, and GCLID/FBCLID stamped on every lead. Know exactly which campaigns drive bookings — stop spending blind.",
   },
   {
     icon: Zap,
-    title: "AI-Powered Assistance",
+    title: "Staff Respond Faster, Patients Feel Heard",
     description:
-      "Smart summaries condense long patient conversations into quick, actionable briefs. Drafted replies and answer suggestions reduce response time dramatically.",
+      "Smart summaries condense long conversations into quick briefs. Drafted replies and answer suggestions cut response time dramatically — patients get faster, more accurate answers without adding headcount.",
   },
 ];
 
 export const chatHighlights = [
-  "One conversation per patient, across every channel",
-  "Google Ads and Meta lead forms auto-ingest with source attribution",
-  "Multi-number, multi-branch support in a single view",
-  "Unified patient thread with full history and attachments",
-  "Clear ownership and queues for team routing",
-  "AI summaries, drafted replies, and answer suggestions",
+  "One inbox replaces five separate tools — lower software spend, fewer vendor contracts",
+  "Every ad lead auto-captured with full campaign attribution — stop spending blind",
+  "No duplicate staffing per channel — one team, all touchpoints, lower headcount",
+  "Patients never repeat themselves — full history in one timeline, better experience",
+  "Smart summaries and drafted replies — respond faster without adding staff",
+  "Every missed lead is recovered — no conversation goes unanswered, no revenue lost",
 ];

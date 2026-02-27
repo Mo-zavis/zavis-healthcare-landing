@@ -13,6 +13,9 @@ const footerLinks = [
       { label: "Urgent Care", to: "/urgent-care" },
       { label: "Mental Health", to: "/mental-health" },
       { label: "Veterinary", to: "/veterinary" },
+      { label: "Homecare", to: "/homecare" },
+      { label: "Aesthetic", to: "/aesthetic" },
+      { label: "Longevity & Wellness", to: "/longevity-wellness" },
     ],
   },
   {
@@ -22,7 +25,7 @@ const footerLinks = [
       { label: "Voice", to: "/voice" },
       { label: "AI Agents", to: "/ai-agents" },
       { label: "Bookings", to: "/bookings" },
-      { label: "Captain", to: "/captain" },
+      { label: "EMR Integration", to: "/emr" },
       { label: "CRM", to: "/crm" },
       { label: "Analytics", to: "/analytics" },
       { label: "Automations", to: "/automations" },
@@ -75,8 +78,16 @@ export function Footer() {
             </div>
           ))}
         </div>
-        <div className="border-t border-white/10 pt-8 text-center text-white/40 font-['Geist',sans-serif] text-sm">
-          &copy; 2026 Zavis. All rights reserved.
+        <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-white/40 font-['Geist',sans-serif] text-sm">
+          <span>&copy; 2026 Zavis. All rights reserved.</span>
+          <div className="flex gap-6">
+            <Link to="/privacy-policy" className="hover:text-white transition-colors">
+              Privacy Policy
+            </Link>
+            <Link to="/terms-of-service" className="hover:text-white transition-colors">
+              Terms of Service
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

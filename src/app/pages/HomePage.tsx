@@ -27,15 +27,13 @@ export function HomePage() {
                 </span>
               </div>
               <h1 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[34px] sm:text-[46px] lg:text-[60px] leading-[1.05] text-[#1c1c1c] tracking-[-0.04em] mb-6">
-                The Patient Success{" "}
-                <span className="text-[#006828]">Platform</span>{" "}
-                Built for Healthcare.
+                Reduce cost. Increase revenue.{" "}
+                <span className="text-[#006828]">Elevate patient experience.</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-base sm:text-lg text-black/50 leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8">
-                The AI-native Patient Success Platform for healthcare. Chat,
-                Voice, AI Agents, and Bookings in one unified timeline —
-                powered by AI that handles routine operations so your team can
-                focus on care.
+                One platform replaces 5–8 disconnected tools. Chat, Voice, AI
+                Agents, Bookings, and EMR sync in a single timeline — so your
+                team spends less, converts more, and every patient feels heard.
               </p>
               <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
                 <Link
@@ -66,9 +64,12 @@ export function HomePage() {
           </div>
 
           {/* Client Logo Ticker */}
-          <div className="mt-14 lg:mt-20">
-            <p className="text-center font-['Geist',sans-serif] text-xs text-black/30 uppercase tracking-widest mb-6">
-              Trusted by leading healthcare brands
+          <div className="mt-16 lg:mt-24 bg-white/60 rounded-2xl sm:rounded-3xl border border-black/[0.06] py-8 sm:py-10 px-6">
+            <p className="text-center font-['Bricolage_Grotesque',sans-serif] font-medium text-sm sm:text-base text-[#1c1c1c] tracking-tight mb-2">
+              Trusted by leading healthcare brands across the UAE
+            </p>
+            <p className="text-center font-['Geist',sans-serif] text-xs text-black/40 mb-8">
+              Dental chains, dermatology clinics, wellness centers, and multi-specialty hospitals
             </p>
             <style>{`
               @keyframes logo-scroll {
@@ -77,15 +78,15 @@ export function HomePage() {
               }
             `}</style>
             <div
-              className="relative overflow-hidden max-w-[1000px] mx-auto"
+              className="relative overflow-hidden max-w-[1100px] mx-auto"
               style={{
-                maskImage: "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
-                WebkitMaskImage: "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+                maskImage: "linear-gradient(to right, transparent, black 6%, black 94%, transparent)",
+                WebkitMaskImage: "linear-gradient(to right, transparent, black 6%, black 94%, transparent)",
               }}
             >
               <div
-                className="flex items-center gap-12 sm:gap-16 w-max hover:[animation-play-state:paused]"
-                style={{ animation: "logo-scroll 35s linear infinite" }}
+                className="flex items-center gap-14 sm:gap-20 w-max hover:[animation-play-state:paused]"
+                style={{ animation: "logo-scroll 40s linear infinite" }}
               >
                 {[...Array(2)].flatMap((_, setIdx) =>
                   [
@@ -103,7 +104,7 @@ export function HomePage() {
                       key={`${setIdx}-${i}`}
                       src={logo.src}
                       alt={logo.name}
-                      className="h-7 sm:h-9 w-auto object-contain opacity-40 grayscale hover:grayscale-0 hover:opacity-80 transition-all duration-500 flex-shrink-0"
+                      className="h-9 sm:h-12 w-auto object-contain opacity-70 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-500 flex-shrink-0"
                       draggable={false}
                     />
                   ))
@@ -135,12 +136,12 @@ export function HomePage() {
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-12 lg:mb-16">
             <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-2xl sm:text-3xl md:text-4xl lg:text-[44px] text-black tracking-tight mb-5 max-w-3xl mx-auto leading-[1.1]">
-              Replace 5 disconnected tools with one intelligent platform
+              One platform. Three outcomes that matter.
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-2xl mx-auto">
-              Every patient conversation, call, booking, and follow-up lives in
-              a single timeline — connected to your EMR, ad platforms, and
-              payment systems.
+              Every feature maps to reducing your operational cost, increasing
+              patient revenue, or elevating the experience patients have with
+              your brand.
             </p>
           </AnimatedSection>
 
@@ -148,10 +149,10 @@ export function HomePage() {
           <AnimatedSection delay={0.1}>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
               {[
-                { value: "60-90%", label: "Routine operations handled by AI" },
-                { value: "<10s", label: "Escalation to human with full context" },
+                { value: "5–8→1", label: "Tools consolidated into one platform" },
+                { value: "60-90%", label: "Routine queries handled without staff" },
                 { value: "24hrs", label: "From signup to go-live" },
-                { value: "1", label: "Unified timeline for every patient" },
+                { value: "100%", label: "Ad spend traced to revenue" },
               ].map((stat, i) => (
                 <div
                   key={i}
@@ -171,15 +172,15 @@ export function HomePage() {
       </section>
 
       {/* Platform Pillars */}
-      <section className="py-8 lg:py-16 px-4 sm:px-6 lg:px-8">
+      <section className="py-12 lg:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
-          <AnimatedSection className="text-center mb-8 lg:mb-10">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-xl sm:text-2xl md:text-3xl text-black tracking-tight">
+          <AnimatedSection className="text-center mb-10 lg:mb-14">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-2xl sm:text-3xl md:text-4xl lg:text-[44px] text-black tracking-tight leading-[1.1]">
               Everything you need, nothing you don't
             </h2>
           </AnimatedSection>
 
-          <StaggerContainer className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
+          <StaggerContainer className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-5">
             {platformPillars.map((p) => (
               <StaggerItem key={p.title}>
                 <Link
@@ -270,7 +271,7 @@ export function HomePage() {
       </section>
 
       {/* Before / After */}
-      <section className="py-8 lg:py-16 px-4 sm:px-6 lg:px-8">
+      <section className="py-12 lg:py-20 px-4 sm:px-6 lg:px-8">
         <AnimatedSection className="max-w-[900px] mx-auto">
           <div className="bg-white rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-black/[0.06]">
             <div className="grid md:grid-cols-2">
@@ -283,10 +284,10 @@ export function HomePage() {
                   </p>
                 </div>
                 <p className="font-['Geist',sans-serif] font-medium text-sm text-black/50 leading-relaxed">
-                  Patients call, wait on hold, leave voicemails, send WhatsApp
-                  messages, DM on Instagram — and your team scrambles between 5
-                  different tools. Context is lost, leads fall through the cracks,
-                  and your front desk is overwhelmed.
+                  5–8 disconnected tools. Leads lost between channels. Coordinators
+                  overwhelmed by routine queries. No way to trace ad spend to revenue.
+                  Every missed call is lost revenue. Every manual follow-up costs you
+                  time your team doesn't have.
                 </p>
               </div>
               {/* With Zavis */}
@@ -298,10 +299,10 @@ export function HomePage() {
                   </p>
                 </div>
                 <p className="font-['Geist',sans-serif] font-medium text-sm text-black/70 leading-relaxed">
-                  Every patient inquiry — from WhatsApp to TikTok to phone calls — lands
-                  in one timeline. AI agents respond instantly, qualify intent, book into
-                  your EMR, and follow up automatically. Coordinators handle complex cases
-                  with full context, smart summaries, and drafted replies.
+                  One platform. Every channel unified. AI handles 60–90% of routine
+                  queries — qualifying, booking, following up — while your team focuses
+                  on complex cases with full context. Every booking traced from ad click
+                  to revenue. Lower cost, more patients, better experience.
                 </p>
               </div>
             </div>

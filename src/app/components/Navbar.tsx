@@ -12,6 +12,9 @@ import {
   Clock,
   Brain,
   PawPrint,
+  Home,
+  Sparkles,
+  HeartPulse,
   ExternalLink,
   Mail,
 } from "lucide-react";
@@ -87,6 +90,9 @@ const specialties: SpecialtyItem[] = [
   { label: "Urgent Care", to: "/urgent-care", icon: Clock },
   { label: "Mental Health", to: "/mental-health", icon: Brain },
   { label: "Veterinary", to: "/veterinary", icon: PawPrint },
+  { label: "Homecare", to: "/homecare", icon: Home },
+  { label: "Aesthetic", to: "/aesthetic", icon: Sparkles },
+  { label: "Longevity & Wellness", to: "/longevity-wellness", icon: HeartPulse },
 ];
 
 const megaMenus: MegaMenuData[] = [
@@ -152,9 +158,9 @@ const megaMenus: MegaMenuData[] = [
             desc: "Brand-tuned chat & voice AI that qualifies, books, and follows up",
           },
           {
-            label: "Captain",
-            to: "/captain",
-            desc: "AI knowledge base \u2014 FAQs, documents & agent training",
+            label: "EMR Integration",
+            to: "/emr",
+            desc: "Bidirectional EMR sync \u2014 zero double entry, one source of truth",
           },
           {
             label: "Integrations",

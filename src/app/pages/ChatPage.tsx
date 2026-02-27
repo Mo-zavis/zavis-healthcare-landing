@@ -51,7 +51,7 @@ export function ChatPage() {
       </section>
 
       {/* Channels Bar */}
-      <section className="py-10 px-4 sm:px-6 lg:px-8">
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
         <AnimatedSection className="max-w-[1000px] mx-auto">
           <p className="text-center font-['Geist',sans-serif] font-medium text-xs text-black/30 uppercase tracking-widest mb-6">
             Connected Channels
@@ -90,7 +90,7 @@ export function ChatPage() {
             {chatFeatures.map((f, i) => (
               <StaggerItem key={i}>
                 <div className="bg-white rounded-2xl p-6 sm:p-7 border border-black/[0.06] hover:shadow-card hover:border-[#006828]/15 hover:-translate-y-0.5 transition-all duration-300 h-full">
-                  <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#006828]/10 to-[#006828]/5 flex items-center justify-center mb-4">
+                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#006828]/10 to-[#006828]/5 flex items-center justify-center mb-4">
                     <f.icon className="w-5 h-5 text-[#006828]" />
                   </div>
                   <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-lg sm:text-xl tracking-tight text-[#1c1c1c] mb-2">
@@ -114,7 +114,7 @@ export function ChatPage() {
               <span className="inline-block text-white/50 font-['Geist',sans-serif] font-medium text-xs uppercase tracking-widest mb-4">
                 Built-in AI
               </span>
-              <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-white tracking-tight mb-6">
+              <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-white tracking-tight mb-6">
                 AI-powered assistance in every conversation
               </h2>
               <div className="space-y-4">
@@ -157,7 +157,7 @@ export function ChatPage() {
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <AnimatedSection>
           <div className="max-w-[800px] mx-auto bg-gradient-to-br from-[#1c1c1c] to-[#2a2a2a] rounded-3xl p-8 sm:p-12 text-center">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-white tracking-tight mb-4">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-white tracking-tight mb-4">
               Ready to unify every patient conversation?
             </h2>
             <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8 max-w-md mx-auto">

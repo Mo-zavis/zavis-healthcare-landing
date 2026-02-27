@@ -52,7 +52,7 @@ export function AboutPage() {
       {/* Mission */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <AnimatedSection className="max-w-[700px] mx-auto text-center">
-          <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-5">
+          <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-5">
             Our Mission
           </h2>
           <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed">
@@ -68,7 +68,7 @@ export function AboutPage() {
       <section className="py-12 lg:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-10">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-[#1c1c1c] tracking-tight">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight">
               What drives us
             </h2>
           </AnimatedSection>
@@ -83,7 +83,7 @@ export function AboutPage() {
                   }`}
                 >
                   <div
-                    className={`w-11 h-11 rounded-xl flex items-center justify-center mb-4 ${
+                    className={`w-10 h-10 rounded-xl flex items-center justify-center mb-4 ${
                       i === 0
                         ? "bg-white/15"
                         : "bg-gradient-to-br from-[#006828]/10 to-[#006828]/5"
@@ -137,7 +137,7 @@ export function AboutPage() {
                 <span className="w-1.5 h-1.5 rounded-full bg-[#006828]" />
                 Support
               </span>
-              <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-4">
+              <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-4">
                 Local, hands-on support
               </h2>
               <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 mb-6 leading-relaxed">
@@ -178,7 +178,7 @@ export function AboutPage() {
               <span className="inline-block text-white/40 font-['Geist',sans-serif] font-medium text-xs uppercase tracking-widest mb-4">
                 Compliance & Security
               </span>
-              <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-white tracking-tight mb-6">
+              <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-white tracking-tight mb-6">
                 Healthcare-grade security, built in
               </h2>
               <div className="space-y-2.5">
@@ -209,16 +209,16 @@ export function AboutPage() {
       {/* CTA */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <AnimatedSection>
-          <div className="max-w-[800px] mx-auto text-center">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-black tracking-tight mb-4">
+          <div className="max-w-[800px] mx-auto bg-gradient-to-br from-[#1c1c1c] to-[#2a2a2a] rounded-3xl p-8 sm:p-12 text-center">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-white tracking-tight mb-4">
               Ready to transform your healthcare operations?
             </h2>
-            <p className="font-['Geist',sans-serif] text-black/45 text-sm mb-8 max-w-md mx-auto">
+            <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8 max-w-md mx-auto">
               See how Zavis can help your organization deliver better patient outcomes.
             </p>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 bg-black text-white px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium shadow-hero-btn hover:bg-gray-800 transition-all hover:gap-3"
+              className="inline-flex items-center gap-2 bg-white text-black px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium hover:bg-white/90 transition-all hover:gap-3"
             >
               Book a Demo
               <ArrowRight className="w-4 h-4" />

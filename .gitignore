@@ -22,3 +22,4 @@ Thumbs.db
 # Large reference files (not needed for build)
 *.pdf
 Zavis App Screen Grabs/
+.vercel

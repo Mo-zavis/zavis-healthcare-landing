@@ -6,6 +6,9 @@ import {
   Clock,
   Brain,
   PawPrint,
+  Home,
+  Sparkles,
+  HeartPulse,
   type LucideIcon,
 } from "lucide-react";
 
@@ -477,6 +480,195 @@ export const specialties: Record<string, SpecialtyData> = {
     ],
     ctaHeading: "Ready to grow your veterinary practice?",
     ctaDescription: "See how Zavis keeps pet parents engaged and pets healthy.",
+  },
+
+  homecare: {
+    slug: "homecare",
+    name: "Homecare",
+    icon: Home,
+    badge: "Zavis for Homecare",
+    heroTitle: "Coordinate home visits without the",
+    heroAccent: "scheduling chaos",
+    heroDescription:
+      "Your clinicians are on the road. Your coordinators are on the phone. Zavis connects them — automated visit scheduling, real-time route updates, and patient follow-ups that run without manual effort.",
+    heroImage: "/assets/homecare-hero.png",
+    featureHeading: "Everything your homecare operation needs to",
+    featureAccent: "scale",
+    features: [
+      {
+        label: "Visit Scheduling & Coordination",
+        title: "Fill Every Clinician's Schedule Without Phone Tag",
+        subtitle: "Live availability, automated confirmations, route-aware booking",
+        description:
+          "Coordinators see real-time clinician availability and book home visits directly. Automated WhatsApp confirmations go to patients with visit time, clinician name, and what to prepare. No callbacks, no phone tag — more visits per day, fewer gaps.",
+        image: "/assets/homecare-1.png",
+        align: "right",
+      },
+      {
+        label: "Patient & Caregiver Communication",
+        title: "Keep Families Informed Without Extra Staff",
+        subtitle: "Automated updates to patients and their caregivers",
+        description:
+          "Visit reminders, clinician arrival notifications, and post-visit care instructions — all sent automatically via WhatsApp to both the patient and their designated caregiver. Families feel informed; your team doesn't spend hours on update calls.",
+        image: "/assets/homecare-2.png",
+        align: "left",
+      },
+      {
+        label: "Post-Visit Follow-Up",
+        title: "Every Visit Leads to Better Outcomes",
+        subtitle: "Automated care check-ins and satisfaction surveys",
+        description:
+          "Automated post-visit check-ins assess patient status, collect feedback, and flag issues for clinical review. Medication reminders and next-visit scheduling run without coordinator involvement — better outcomes, lower readmission risk.",
+        image: "/assets/homecare-3.png",
+        align: "right",
+      },
+      {
+        label: "Multi-Branch Operations",
+        title: "Visibility Across Every Location and Team",
+        subtitle: "One dashboard for all regions, clinicians, and patients",
+        description:
+          "Real-time dashboards show visit volume, clinician utilization, patient satisfaction, and scheduling gaps across all branches. Spot inefficiencies fast — reduce idle time, optimize routes, and fill more visits per day.",
+        image: "/assets/homecare-4.png",
+        align: "left",
+      },
+    ],
+    resultBarText:
+      "Result: Your homecare operation schedules more visits per clinician, keeps families informed without extra staff, and catches post-visit issues early — all from one platform that replaces scattered tools.",
+    resultHeading: "What homecare providers see with Zavis",
+    results: [
+      { metric: "More visits per clinician per day", description: "automated scheduling eliminates phone tag and gaps" },
+      { metric: "Families informed automatically", description: "visit updates and care instructions sent without coordinator calls" },
+      { metric: "Post-visit issues caught early", description: "automated check-ins flag problems before they escalate" },
+      { metric: "Full operational visibility", description: "one dashboard across all branches, clinicians, and patients" },
+    ],
+    ctaHeading: "Ready to scale your homecare operations?",
+    ctaDescription: "See how Zavis helps homecare providers fill schedules, keep families informed, and improve outcomes.",
+  },
+
+  aesthetic: {
+    slug: "aesthetic",
+    name: "Aesthetic",
+    icon: Sparkles,
+    badge: "Zavis for Aesthetic Clinics",
+    heroTitle: "Turn cosmetic inquiries into",
+    heroAccent: "booked treatments",
+    heroDescription:
+      "Instagram DMs, WhatsApp consultations, and website inquiries — your aesthetic patients expect instant responses. Zavis captures every lead, qualifies with AI, and books treatments before competitors can reply.",
+    heroImage: "/assets/aesthetic-hero.png",
+    featureHeading: "Everything your aesthetic clinic needs to",
+    featureAccent: "grow revenue",
+    features: [
+      {
+        label: "Instagram & Social Lead Capture",
+        title: "Every DM Is a Revenue Opportunity",
+        subtitle: "Instagram, WhatsApp, TikTok — all leads captured instantly",
+        description:
+          "Aesthetic patients discover you on Instagram and TikTok. Zavis captures every DM, comment inquiry, and ad click into a single timeline. AI responds instantly — before the lead goes cold, before they message a competitor. One inbox replaces your social media manager's spreadsheet.",
+        image: "/assets/aesthetic-1.png",
+        align: "right",
+      },
+      {
+        label: "AI Consultation Qualification",
+        title: "Qualify Cosmetic Leads Without Wasting Staff Time",
+        subtitle: "AI collects concerns, preferences, and budget — staff handle consults",
+        description:
+          "AI Agent asks about treatment interest, skin concerns, budget range, and preferred times. Pre-qualified leads reach your consultants with full context — your team spends time on consultations, not triage. 60–90% of initial inquiries handled without staff.",
+        image: "/assets/aesthetic-2.png",
+        align: "left",
+      },
+      {
+        label: "Treatment Series & Recall",
+        title: "Patients Who Start Treatments Should Finish Them",
+        subtitle: "Automated series scheduling and recall for multi-session treatments",
+        description:
+          "Botox top-ups, laser hair removal series, chemical peel schedules, filler touch-ups — automated WhatsApp reminders keep patients on their treatment plan. Series completion drives revenue; dropoffs cost you. Zavis eliminates the dropoffs.",
+        image: "/assets/aesthetic-3.png",
+        align: "right",
+      },
+      {
+        label: "Campaign & Promotion ROI",
+        title: "Know Which Promotions Actually Drive Revenue",
+        subtitle: "Full attribution from social ad to treatment payment",
+        description:
+          "Track every Instagram ad, influencer referral, and seasonal promotion from click to booked treatment to collected payment. Know your CAC and ROAS by treatment type — stop guessing which campaigns work and double down on the ones that do.",
+        image: "/assets/aesthetic-4.png",
+        align: "left",
+      },
+    ],
+    resultBarText:
+      "Result: Your aesthetic clinic captures every social media lead, qualifies instantly with AI, keeps patients on their treatment plans, and knows exactly which campaigns drive revenue — with less manual effort from your team.",
+    resultHeading: "What aesthetic clinics see with Zavis",
+    results: [
+      { metric: "3x more leads converted", description: "instant AI response on Instagram and WhatsApp before leads go cold" },
+      { metric: "Treatment series completion up 60%", description: "automated recall keeps patients on their multi-session plans" },
+      { metric: "Staff time on triage cut by 70%", description: "AI qualifies cosmetic leads before they reach your consultants" },
+      { metric: "Full promotion ROI visibility", description: "every campaign tracked from social ad to collected payment" },
+    ],
+    ctaHeading: "Ready to grow your aesthetic practice?",
+    ctaDescription: "See how Zavis turns social media interest into booked treatments and measurable revenue.",
+  },
+
+  "longevity-wellness": {
+    slug: "longevity-wellness",
+    name: "Longevity & Wellness",
+    icon: HeartPulse,
+    badge: "Zavis for Longevity & Wellness",
+    heroTitle: "Build lifetime patient relationships with",
+    heroAccent: "proactive engagement",
+    heroDescription:
+      "Longevity patients invest in ongoing health — not one-time visits. Zavis automates wellness program enrollment, recurring check-ins, and personalized outreach that keeps high-value patients engaged for years.",
+    heroImage: "/assets/longevity-wellness-hero.png",
+    featureHeading: "Everything your longevity practice needs to",
+    featureAccent: "retain and grow",
+    features: [
+      {
+        label: "Wellness Program Management",
+        title: "Enrollment to Completion, Fully Automated",
+        subtitle: "Multi-session packages tracked with automated reminders",
+        description:
+          "IV therapy series, hormone optimization cycles, executive health packages — Zavis tracks enrollment, schedules sessions, and sends reminders automatically. Patients complete their programs; your revenue per patient climbs. No coordinator follow-up calls needed.",
+        image: "/assets/longevity-wellness-1.png",
+        align: "right",
+      },
+      {
+        label: "Proactive Health Check-Ins",
+        title: "Patients Who Feel Looked After Come Back",
+        subtitle: "Automated wellness check-ins between visits",
+        description:
+          "Post-treatment status checks, supplement adherence reminders, and quarterly wellness prompts — all automated via WhatsApp. Patients feel like they have a dedicated health concierge. Your team doesn't add headcount to deliver premium-feeling care.",
+        image: "/assets/longevity-wellness-2.png",
+        align: "left",
+      },
+      {
+        label: "High-Value Patient Segmentation",
+        title: "Your Best Patients Deserve Your Best Attention",
+        subtitle: "Segment by program, spend, and engagement level",
+        description:
+          "Identify your highest-value patients by lifetime spend, program enrollment, and engagement frequency. Targeted outreach for new services, exclusive packages, and VIP experiences — personalized communication that drives retention and upsell revenue.",
+        image: "/assets/longevity-wellness-3.png",
+        align: "right",
+      },
+      {
+        label: "Membership & Subscription Tracking",
+        title: "Recurring Revenue, Automatically Managed",
+        subtitle: "Renewal reminders, payment collection, and churn prevention",
+        description:
+          "Monthly wellness memberships and annual packages tracked with automated renewal reminders, in-chat payment collection, and churn-risk alerts. Patients who might lapse get proactive outreach — retention up, revenue predictable.",
+        image: "/assets/longevity-wellness-4.png",
+        align: "left",
+      },
+    ],
+    resultBarText:
+      "Result: Your longevity practice builds lasting patient relationships with automated wellness programs, proactive check-ins, and personalized outreach — driving higher lifetime value with less manual effort.",
+    resultHeading: "What longevity & wellness practices see with Zavis",
+    results: [
+      { metric: "Program completion rates up 55%", description: "automated scheduling and reminders keep patients on track" },
+      { metric: "Patient lifetime value increased", description: "proactive engagement drives repeat visits and upsell opportunities" },
+      { metric: "Membership churn reduced", description: "renewal reminders and churn-risk alerts prevent lapses" },
+      { metric: "Premium experience, no extra staff", description: "automated wellness check-ins deliver concierge-level care" },
+    ],
+    ctaHeading: "Ready to build lifetime patient relationships?",
+    ctaDescription: "See how Zavis helps longevity and wellness practices retain high-value patients and grow recurring revenue.",
   },
 };
 

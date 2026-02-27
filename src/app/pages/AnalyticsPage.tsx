@@ -51,7 +51,7 @@ export function AnalyticsPage() {
       </section>
 
       {/* Stats Bar */}
-      <section className="py-6 px-4 sm:px-6 lg:px-8">
+      <section className="py-10 lg:py-14 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection>
             <p className="text-center font-['Geist',sans-serif] text-xs text-black/30 mb-4">
@@ -99,7 +99,7 @@ export function AnalyticsPage() {
             {reportCategories.map((r, i) => (
               <StaggerItem key={i}>
                 <div className="bg-white rounded-2xl p-6 sm:p-7 border border-black/[0.06] hover:shadow-card hover:border-[#006828]/15 hover:-translate-y-0.5 transition-all duration-300 h-full">
-                  <div className={`w-11 h-11 rounded-xl ${r.bgColor} flex items-center justify-center mb-4`}>
+                  <div className={`w-10 h-10 rounded-xl ${r.bgColor} flex items-center justify-center mb-4`}>
                     <r.icon className={`w-5 h-5 ${r.textColor}`} />
                   </div>
                   <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-lg sm:text-xl tracking-tight text-[#1c1c1c] mb-2">
@@ -124,7 +124,7 @@ export function AnalyticsPage() {
                 <span className="w-1.5 h-1.5 rounded-full bg-[#006828]" />
                 Appointment Analytics
               </span>
-              <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-4">
+              <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-4">
                 Appointment analytics: demand, utilization, and leakage
               </h2>
               <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 mb-6 leading-relaxed">
@@ -161,7 +161,7 @@ export function AnalyticsPage() {
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-[#006828]">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-12">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-white tracking-tight mb-4">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-white tracking-tight mb-4">
               Ads-to-Revenue: full funnel attribution
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-white/70 max-w-[480px] mx-auto">
@@ -194,7 +194,7 @@ export function AnalyticsPage() {
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <AnimatedSection>
           <div className="max-w-[800px] mx-auto bg-gradient-to-br from-[#1c1c1c] to-[#2a2a2a] rounded-3xl p-8 sm:p-12 text-center">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[40px] leading-[1.1] text-white tracking-tight mb-4">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-white tracking-tight mb-4">
               Ready to see your data come to life?
             </h2>
             <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8 max-w-md mx-auto">

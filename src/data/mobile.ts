@@ -12,54 +12,54 @@ import {
 export const mobileFeatures = [
   {
     icon: MessageSquare,
-    title: "Full Conversation Access",
-    desc: "Read, reply, and manage every patient conversation across all channels — WhatsApp, Instagram, web chat, and more — from your phone.",
+    title: "Never Miss a Patient Query",
+    desc: "Read, reply, and manage every patient conversation across all channels from your phone. Leads that come in after hours get handled instantly — revenue that competitors lose because they're not mobile.",
   },
   {
     icon: BarChart3,
-    title: "Reports & Dashboards",
-    desc: "View real-time conversation metrics, team performance, SLA tracking, and booking analytics on the go.",
+    title: "Spot Issues Before They Cost You",
+    desc: "View real-time conversation metrics, team performance, SLA tracking, and booking analytics on the go. See leakage, spot bottlenecks, and make decisions from anywhere.",
   },
   {
     icon: Users,
-    title: "Team Management",
-    desc: "Assign conversations, manage agent availability, and monitor team workload from anywhere.",
+    title: "Manage Teams from Anywhere",
+    desc: "Assign conversations, manage agent availability, and monitor team workload — whether you're in the clinic, at home, or between branches. Less downtime, more responsiveness.",
   },
   {
     icon: Sparkles,
-    title: "AI-Powered Assistance",
-    desc: "Draft replies, summarize long conversations, and get answer suggestions — AI works for you on mobile too.",
+    title: "AI Assistance in Your Pocket",
+    desc: "Draft replies, summarize long conversations, and get answer suggestions on mobile. Staff respond faster and more accurately — patients feel heard, even when your team is on the move.",
   },
   {
     icon: Bell,
     title: "Real-Time Notifications",
-    desc: "Never miss a patient query. Push notifications for new conversations, escalations, and SLA warnings.",
+    desc: "Push notifications for new conversations, escalations, and SLA warnings. No patient query goes unanswered — faster response times mean better experience and more converted leads.",
   },
   {
     icon: MapPin,
-    title: "Work From Anywhere",
-    desc: "Stay in sync whether you're in the clinic, at home, or between branches. Full Zavis access in your pocket.",
+    title: "Full Platform, No Compromise",
+    desc: "Stay in sync whether you're in the clinic, at home, or between branches. Full Zavis access in your pocket — manage from anywhere, reduce operational downtime.",
   },
 ];
 
 export const mobileCapabilities = [
-  "Full dashboard — conversations, reports, and team management",
-  "AI-powered drafts, summaries, and answer suggestions",
-  "Real-time notifications — never miss a patient inquiry",
-  "Stay in sync whether you're in the clinic, at home, or on the move",
-  "Manage multiple branches and teams from one app",
-  "Quick actions: assign, label, resolve, and escalate on the go",
+  "Full dashboard — conversations, reports, and team management in your pocket",
+  "AI-powered drafts, summaries, and answer suggestions — respond faster, anywhere",
+  "Real-time notifications — never miss a patient inquiry, never lose a lead",
+  "Stay in sync across clinic, home, or on the move — no operational gaps",
+  "Manage multiple branches and teams from one app — less downtime, more control",
+  "Quick actions: assign, label, resolve, and escalate on the go — no delays",
 ];
 
 export const mobileHighlights = [
   {
     icon: Smartphone,
     title: "iOS & Android",
-    desc: "Native apps for both platforms. Optimized for speed and battery life.",
+    desc: "Native apps for both platforms. Optimized for speed and battery life — your team uses it without friction.",
   },
   {
     icon: Wifi,
     title: "Offline Capable",
-    desc: "Queue messages when connectivity drops. Everything syncs when you're back online.",
+    desc: "Queue messages when connectivity drops. Everything syncs when you're back online — no lost conversations, no missed updates.",
   },
 ];
