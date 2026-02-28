@@ -103,7 +103,7 @@ export function PaymentsPage() {
               How payment collection works
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-white/50 max-w-[480px] mx-auto">
-              From appointment to collected revenue — every step connected
+              From appointment to collected revenue. Every step connected
               and tracked automatically.
             </p>
           </AnimatedSection>

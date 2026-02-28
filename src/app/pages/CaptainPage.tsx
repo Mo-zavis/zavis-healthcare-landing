@@ -55,7 +55,7 @@ export function CaptainPage() {
               Everything you need to train your AI
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              From FAQ generation to document ingestion — Captain gives you
+              From FAQ generation to document ingestion, Captain gives you
               full control over what your AI knows and how it responds.
             </p>
           </AnimatedSection>

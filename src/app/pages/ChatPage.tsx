@@ -25,7 +25,7 @@ export function ChatPage() {
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-md mx-auto lg:mx-0 mb-8">
                 WhatsApp, Instagram, Facebook, LinkedIn, Snapchat, TikTok, web
-                chat, and website widget — all connected in a single patient
+                chat, and website widget, all connected in a single patient
                 timeline with Google Ads and Meta lead forms auto-ingested.
               </p>
               <Link
@@ -77,11 +77,11 @@ export function ChatPage() {
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-12 lg:mb-16">
             <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-4 max-w-2xl mx-auto">
-              Multi-branch, multi-number — one unified view
+              Multi-branch, multi-number. One unified view
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
               Every patient interaction is captured with source attribution,
-              routed to the right team member, and resolved — with AI
+              routed to the right team member, and resolved, with AI
               assistance at every step.
             </p>
           </AnimatedSection>
@@ -132,7 +132,7 @@ export function ChatPage() {
                         {item.title}
                       </span>
                       <span className="font-['Geist',sans-serif] font-medium text-sm text-white/60">
-                        {" — "}{item.desc}
+                        {" - "}{item.desc}
                       </span>
                     </div>
                   </div>

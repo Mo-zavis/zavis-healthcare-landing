@@ -23,7 +23,7 @@ export function Timeline({
 
         <AnimatedSection delay={0.1} className="max-w-[600px] mx-auto mb-12 lg:mb-16">
           <p className="text-center font-['Geist',sans-serif] font-medium text-sm text-black/50 leading-relaxed">
-            {subheading || "We deploy alongside your team — starting with your most impactful workflow, then expanding channel by channel until every patient touchpoint is covered."}
+            {subheading || "We deploy alongside your team, starting with your most impactful workflow, then expanding channel by channel until every patient touchpoint is covered."}
           </p>
         </AnimatedSection>
 

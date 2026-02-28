@@ -26,7 +26,7 @@ export function CRMPage() {
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-md mx-auto lg:mx-0 mb-8">
                 Automatic lead capture from every channel and ad platform.
                 Auto-enrichment, auto-segmentation, and auto-routing to the
-                right coordinator — with full pipeline tracking from first
+                right coordinator, with full pipeline tracking from first
                 inquiry to reactivation.
               </p>
               <Link
@@ -158,8 +158,8 @@ export function CRMPage() {
                 Revenue visibility, built in
               </h2>
               <p className="font-['Geist',sans-serif] font-medium text-sm text-white/70 mb-6 leading-relaxed">
-                Track revenue, collections, and outstanding balances — synced
-                with your EMR — so ops and leadership have one shared source of
+                Track revenue, collections, and outstanding balances, synced
+                with your EMR, so ops and leadership have one shared source of
                 truth.
               </p>
               <div className="space-y-2.5">

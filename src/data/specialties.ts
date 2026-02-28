@@ -49,7 +49,7 @@ export const specialties: Record<string, SpecialtyData> = {
     heroTitle: "Fill your clinic calendar with",
     heroAccent: "qualified skin consults",
     heroDescription:
-      "From acne inquiries to cosmetic consultations — capture every lead across WhatsApp, Instagram, and web, qualify with AI, and book directly into your EMR.",
+      "From acne inquiries to cosmetic consultations, Zavis captures every lead across WhatsApp, Instagram, and web, qualifies with AI, and books directly into your EMR.",
     heroImage: "/assets/dermatology-hero.png",
     featureHeading: "Everything your dermatology practice needs to",
     featureAccent: "grow",
@@ -57,9 +57,9 @@ export const specialties: Record<string, SpecialtyData> = {
       {
         label: "Omnichannel Patient Inbox",
         title: "Every Inquiry in One Thread",
-        subtitle: "Instagram DMs, WhatsApp, calls — unified",
+        subtitle: "Instagram DMs, WhatsApp, and calls unified",
         description:
-          "Patients reach out on Instagram for cosmetic queries, WhatsApp for follow-ups, and phone for emergencies. Zavis captures every inquiry into a single timeline with full context — your team never loses a lead.",
+          "Patients reach out on Instagram for cosmetic queries, WhatsApp for follow-ups, and phone for emergencies. Zavis captures every inquiry into a single timeline with full context, so your team never loses a lead.",
         image: "/assets/dermatology-1.png",
         align: "right",
       },
@@ -92,7 +92,7 @@ export const specialties: Record<string, SpecialtyData> = {
       },
     ],
     resultBarText:
-      "Result: Your dermatology practice captures every lead, books more consultations, keeps patients on their treatment plans, and grows cosmetic revenue — with less manual work from your front desk.",
+      "Result: Your dermatology practice captures every lead, books more consultations, keeps patients on their treatment plans, and grows cosmetic revenue with less manual work from your front desk.",
     resultHeading: "What dermatology practices see with Zavis",
     results: [
       { metric: "3x more consultations booked", description: "from Instagram and WhatsApp leads that were previously lost" },
@@ -112,7 +112,7 @@ export const specialties: Record<string, SpecialtyData> = {
     heroTitle: "Never miss an annual exam with",
     heroAccent: "intelligent recall",
     heroDescription:
-      "Automate annual exam reminders, contact lens reorders, and follow-ups — so your optometry practice stays booked year-round.",
+      "Automate annual exam reminders, contact lens reorders, and follow-ups so your optometry practice stays booked year-round.",
     heroImage: "/assets/optometry-hero.png",
     featureHeading: "Everything your optometry practice needs to",
     featureAccent: "grow",
@@ -140,7 +140,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Proactive Reorder Reminders",
         subtitle: "Catch patients before they lapse",
         description:
-          "Automated outreach when a patient's lens supply is running low. Direct booking for fitting or pickup — patients stay with your practice instead of ordering elsewhere.",
+          "Automated outreach when a patient's lens supply is running low. Direct booking for fitting or pickup keeps patients with your practice instead of ordering elsewhere.",
         image: "/assets/optometry-3.png",
         align: "right",
       },
@@ -149,13 +149,13 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "From First Exam to Lifetime Care",
         subtitle: "Complete optometry patient journey in one timeline",
         description:
-          "Every patient has a complete profile — exam history, prescriptions, lens preferences, insurance details. Automated post-exam follow-ups, prescription notifications, and next annual reminder scheduled.",
+          "Every patient has a complete profile including exam history, prescriptions, lens preferences, and insurance details. Automated post-exam follow-ups, prescription notifications, and next annual reminder scheduled.",
         image: "/assets/optometry-4.png",
         align: "left",
       },
     ],
     resultBarText:
-      "Result: Your optometry practice stays fully booked year-round with automated recall, eliminates scheduling conflicts, and builds lasting patient relationships — without manual calling.",
+      "Result: Your optometry practice stays fully booked year-round with automated recall, eliminates scheduling conflicts, and builds lasting patient relationships without manual calling.",
     resultHeading: "What optometry practices see with Zavis",
     results: [
       { metric: "85% annual recall rate", description: "up from 40% with manual calling" },
@@ -175,7 +175,7 @@ export const specialties: Record<string, SpecialtyData> = {
     heroTitle: "Streamline complex patient journeys from",
     heroAccent: "consult to recovery",
     heroDescription:
-      "Manage multi-visit treatment plans, surgical prep communications, and post-op follow-ups — all from one platform connected to your EMR.",
+      "Manage multi-visit treatment plans, surgical prep communications, and post-op follow-ups, all from one platform connected to your EMR.",
     heroImage: "/assets/orthopedics-hero.png",
     featureHeading: "Everything your orthopedic practice needs to",
     featureAccent: "grow",
@@ -185,7 +185,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Track from Consult to Full Recovery",
         subtitle: "One timeline across every department",
         description:
-          "Track patients across consultation, imaging, surgical prep, procedure, and recovery — all in one timeline. Coordinators see the complete journey without switching between systems.",
+          "Track patients across consultation, imaging, surgical prep, procedure, and recovery, all in one timeline. Coordinators see the complete journey without switching between systems.",
         image: "/assets/orthopedics-1.png",
         align: "right",
       },
@@ -203,7 +203,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Keep Patients on Their Rehab Plan",
         subtitle: "Series booking with automated reminders",
         description:
-          "Book physical therapy series directly in your EMR. Automated WhatsApp reminders keep patients on their rehab schedule — missed sessions drop by 40%.",
+          "Book physical therapy series directly in your EMR. Automated WhatsApp reminders keep patients on their rehab schedule. Missed sessions drop by 40%.",
         image: "/assets/orthopedics-3.png",
         align: "right",
       },
@@ -218,7 +218,7 @@ export const specialties: Record<string, SpecialtyData> = {
       },
     ],
     resultBarText:
-      "Result: Your orthopedic practice delivers seamless patient journeys from first inquiry through full recovery — with automated prep, fewer missed PT sessions, and faster lead conversion.",
+      "Result: Your orthopedic practice delivers seamless patient journeys from first inquiry through full recovery, with automated prep, fewer missed PT sessions, and faster lead conversion.",
     resultHeading: "What orthopedic practices see with Zavis",
     results: [
       { metric: "95% pre-op compliance", description: "automated prep workflows ensure patients arrive ready" },
@@ -238,7 +238,7 @@ export const specialties: Record<string, SpecialtyData> = {
     heroTitle: "Manage seasonal surges and complex cases with",
     heroAccent: "intelligent automation",
     heroDescription:
-      "From allergy season spikes to hearing evaluations and surgical follow-ups — automate patient communication and keep your ENT practice running smoothly.",
+      "From allergy season spikes to hearing evaluations and surgical follow-ups, Zavis automates patient communication and keeps your ENT practice running smoothly.",
     heroImage: "/assets/ent-hero.png",
     featureHeading: "Everything your ENT practice needs to",
     featureAccent: "grow",
@@ -266,7 +266,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Structured Follow-Up Sequences",
         subtitle: "Procedure-specific check-ins and reminders",
         description:
-          "Tonsillectomy day 3/7/14 check-ins, sinus surgery irrigation reminders, septoplasty recovery tracking — structured follow-up sequences for every procedure type run automatically.",
+          "Tonsillectomy day 3/7/14 check-ins, sinus surgery irrigation reminders, and septoplasty recovery tracking all run automatically with structured follow-up sequences for every procedure type.",
         image: "/assets/ent-3.png",
         align: "right",
       },
@@ -275,7 +275,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Keep Immunotherapy on Track",
         subtitle: "Automated reminders for every injection",
         description:
-          "Immunotherapy patients need regular injections on a strict schedule. Automated reminders track injection schedule adherence and send alerts for missed doses — completion rates hit 90%.",
+          "Immunotherapy patients need regular injections on a strict schedule. Automated reminders track injection schedule adherence and send alerts for missed doses. Completion rates hit 90%.",
         image: "/assets/ent-4.png",
         align: "left",
       },
@@ -301,7 +301,7 @@ export const specialties: Record<string, SpecialtyData> = {
     heroTitle: "Convert walk-ins into",
     heroAccent: "long-term patients",
     heroDescription:
-      "Capture every urgent care visit, follow up automatically, and build lasting patient relationships — turning one-time visits into ongoing care.",
+      "Capture every urgent care visit, follow up automatically, and build lasting patient relationships by turning one-time visits into ongoing care.",
     heroImage: "/assets/urgent-care-hero.png",
     featureHeading: "Everything your urgent care center needs to",
     featureAccent: "grow",
@@ -320,7 +320,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Turn One-Time Visits into Ongoing Care",
         subtitle: "Automated follow-up builds lasting relationships",
         description:
-          "Every walk-in patient gets captured in Zavis. Automated 48-hour follow-up confirms they're feeling better and offers ongoing care — converting 35% of walk-ins into returning patients.",
+          "Every walk-in patient gets captured in Zavis. Automated 48-hour follow-up confirms they're feeling better and offers ongoing care, converting 35% of walk-ins into returning patients.",
         image: "/assets/urgent-care-2.png",
         align: "left",
       },
@@ -329,7 +329,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Proactive Patient Updates",
         subtitle: "Virtual queue and real-time wait estimates",
         description:
-          "Automated WhatsApp updates on estimated wait times. Patients can join a virtual queue before arriving — reducing lobby congestion and improving satisfaction scores.",
+          "Automated WhatsApp updates on estimated wait times. Patients can join a virtual queue before arriving, reducing lobby congestion and improving satisfaction scores.",
         image: "/assets/urgent-care-3.png",
         align: "right",
       },
@@ -338,7 +338,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Real-Time Visibility Across Locations",
         subtitle: "Unified dashboard for all your centers",
         description:
-          "Real-time dashboards across all urgent care locations. See patient volume, wait times, staff utilization, and campaign performance — with seasonal flu shot and wellness campaigns built in.",
+          "Real-time dashboards across all urgent care locations. See patient volume, wait times, staff utilization, and campaign performance, with seasonal flu shot and wellness campaigns built in.",
         image: "/assets/urgent-care-4.png",
         align: "left",
       },
@@ -374,16 +374,16 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Empathetic First Contact",
         subtitle: "AI handles outreach with configurable, caring language",
         description:
-          "AI Agent handles initial outreach with empathetic, configurable language. Collects concerns, insurance, and preferences privately — then matches patients to the right therapist based on specialization and availability.",
+          "AI Agent handles initial outreach with empathetic, configurable language. Collects concerns, insurance, and preferences privately, then matches patients to the right therapist based on specialization and availability.",
         image: "/assets/mental-health-1.png",
         align: "right",
       },
       {
         label: "Recurring Session Management",
         title: "Automated Session Scheduling",
-        subtitle: "Weekly, biweekly, or monthly — with gap-fill",
+        subtitle: "Weekly, biweekly, or monthly, with gap-fill",
         description:
-          "Set up recurring appointments at any cadence. Automated reminders, easy rescheduling, and gap-fill when cancellations occur — keeping your calendar full and patients on track.",
+          "Set up recurring appointments at any cadence. Automated reminders, easy rescheduling, and gap-fill when cancellations occur, keeping your calendar full and patients on track.",
         image: "/assets/mental-health-2.png",
         align: "left",
       },
@@ -401,13 +401,13 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Proactive Psychiatry Follow-Up",
         subtitle: "Automated prompts for medication check-ins",
         description:
-          "Automated prompts for psychiatry patients due for medication reviews. Track adherence and schedule follow-ups — medication review compliance increases by 60%.",
+          "Automated prompts for psychiatry patients due for medication reviews. Track adherence and schedule follow-ups. Medication review compliance increases by 60%.",
         image: "/assets/mental-health-4.png",
         align: "left",
       },
     ],
     resultBarText:
-      "Result: Your mental health practice responds faster, keeps patients consistently engaged in their care, handles crises with structured protocols, and maintains medication compliance — all with consent-first communication.",
+      "Result: Your mental health practice responds faster, keeps patients consistently engaged in their care, handles crises with structured protocols, and maintains medication compliance, all with consent-first communication.",
     resultHeading: "What mental health practices see with Zavis",
     results: [
       { metric: "50% faster intake to first session", description: "AI handles intake immediately, no callback wait" },
@@ -427,7 +427,7 @@ export const specialties: Record<string, SpecialtyData> = {
     heroTitle: "Keep every pet healthy with",
     heroAccent: "proactive care automation",
     heroDescription:
-      "Vaccination reminders, wellness visit scheduling, multi-pet household management, and post-surgery follow-ups — all automated through WhatsApp.",
+      "Vaccination reminders, wellness visit scheduling, multi-pet household management, and post-surgery follow-ups, all automated through WhatsApp.",
     heroImage: "/assets/veterinary-hero.png",
     featureHeading: "Everything your veterinary practice needs to",
     featureAccent: "grow",
@@ -437,7 +437,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Never Miss a Shot",
         subtitle: "Automated reminders for every vaccine due date",
         description:
-          "Automated reminders for every vaccine due date. Pet owners get WhatsApp messages with one-tap booking for their pet's shots — vaccination compliance jumps from 45% to 85%.",
+          "Automated reminders for every vaccine due date. Pet owners get WhatsApp messages with one-tap booking for their pet's shots. Vaccination compliance jumps from 45% to 85%.",
         image: "/assets/veterinary-1.png",
         align: "right",
       },
@@ -446,7 +446,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Coordinate Household Scheduling",
         subtitle: "Link multiple pets to one owner profile",
         description:
-          "Link multiple pets to one owner profile. Coordinate appointments, send combined reminders, and manage family scheduling — families book all pets in one conversation.",
+          "Link multiple pets to one owner profile. Coordinate appointments, send combined reminders, and manage family scheduling. Families book all pets in one conversation.",
         image: "/assets/veterinary-2.png",
         align: "left",
       },
@@ -455,7 +455,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Structured Recovery Follow-Up",
         subtitle: "Procedure-specific instructions and check-ins",
         description:
-          "Automated post-op instructions, medication reminders, and recovery check-ins specific to each procedure type. Spay/neuter, dental, and orthopedic — structured follow-up catches complications early.",
+          "Automated post-op instructions, medication reminders, and recovery check-ins specific to each procedure type. Spay/neuter, dental, and orthopedic procedures all get structured follow-up that catches complications early.",
         image: "/assets/veterinary-3.png",
         align: "right",
       },
@@ -470,7 +470,7 @@ export const specialties: Record<string, SpecialtyData> = {
       },
     ],
     resultBarText:
-      "Result: Your veterinary practice keeps pets healthy with proactive vaccination reminders, coordinates multi-pet households effortlessly, and catches post-surgery complications early — while growing preventive care revenue.",
+      "Result: Your veterinary practice keeps pets healthy with proactive vaccination reminders, coordinates multi-pet households effortlessly, and catches post-surgery complications early, all while growing preventive care revenue.",
     resultHeading: "What veterinary practices see with Zavis",
     results: [
       { metric: "85% vaccination compliance", description: "up from 45% with automated WhatsApp reminders" },
@@ -490,7 +490,7 @@ export const specialties: Record<string, SpecialtyData> = {
     heroTitle: "Coordinate home visits without the",
     heroAccent: "scheduling chaos",
     heroDescription:
-      "Your clinicians are on the road. Your coordinators are on the phone. Zavis connects them — automated visit scheduling, real-time route updates, and patient follow-ups that run without manual effort.",
+      "Your clinicians are on the road. Your coordinators are on the phone. Zavis connects them with automated visit scheduling, real-time route updates, and patient follow-ups that run without manual effort.",
     heroImage: "/assets/homecare-hero.png",
     featureHeading: "Everything your homecare operation needs to",
     featureAccent: "scale",
@@ -500,7 +500,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Fill Every Clinician's Schedule Without Phone Tag",
         subtitle: "Live availability, automated confirmations, route-aware booking",
         description:
-          "Coordinators see real-time clinician availability and book home visits directly. Automated WhatsApp confirmations go to patients with visit time, clinician name, and what to prepare. No callbacks, no phone tag — more visits per day, fewer gaps.",
+          "Coordinators see real-time clinician availability and book home visits directly. Automated WhatsApp confirmations go to patients with visit time, clinician name, and what to prepare. No callbacks, no phone tag, just more visits per day and fewer gaps.",
         image: "/assets/homecare-1.png",
         align: "right",
       },
@@ -509,7 +509,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Keep Families Informed Without Extra Staff",
         subtitle: "Automated updates to patients and their caregivers",
         description:
-          "Visit reminders, clinician arrival notifications, and post-visit care instructions — all sent automatically via WhatsApp to both the patient and their designated caregiver. Families feel informed; your team doesn't spend hours on update calls.",
+          "Visit reminders, clinician arrival notifications, and post-visit care instructions are all sent automatically via WhatsApp to both the patient and their designated caregiver. Families feel informed; your team doesn't spend hours on update calls.",
         image: "/assets/homecare-2.png",
         align: "left",
       },
@@ -518,7 +518,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Every Visit Leads to Better Outcomes",
         subtitle: "Automated care check-ins and satisfaction surveys",
         description:
-          "Automated post-visit check-ins assess patient status, collect feedback, and flag issues for clinical review. Medication reminders and next-visit scheduling run without coordinator involvement — better outcomes, lower readmission risk.",
+          "Automated post-visit check-ins assess patient status, collect feedback, and flag issues for clinical review. Medication reminders and next-visit scheduling run without coordinator involvement, leading to better outcomes and lower readmission risk.",
         image: "/assets/homecare-3.png",
         align: "right",
       },
@@ -527,13 +527,13 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Visibility Across Every Location and Team",
         subtitle: "One dashboard for all regions, clinicians, and patients",
         description:
-          "Real-time dashboards show visit volume, clinician utilization, patient satisfaction, and scheduling gaps across all branches. Spot inefficiencies fast — reduce idle time, optimize routes, and fill more visits per day.",
+          "Real-time dashboards show visit volume, clinician utilization, patient satisfaction, and scheduling gaps across all branches. Spot inefficiencies fast, reduce idle time, optimize routes, and fill more visits per day.",
         image: "/assets/homecare-4.png",
         align: "left",
       },
     ],
     resultBarText:
-      "Result: Your homecare operation schedules more visits per clinician, keeps families informed without extra staff, and catches post-visit issues early — all from one platform that replaces scattered tools.",
+      "Result: Your homecare operation schedules more visits per clinician, keeps families informed without extra staff, and catches post-visit issues early, all from one platform.",
     resultHeading: "What homecare providers see with Zavis",
     results: [
       { metric: "More visits per clinician per day", description: "automated scheduling eliminates phone tag and gaps" },
@@ -553,7 +553,7 @@ export const specialties: Record<string, SpecialtyData> = {
     heroTitle: "Turn cosmetic inquiries into",
     heroAccent: "booked treatments",
     heroDescription:
-      "Instagram DMs, WhatsApp consultations, and website inquiries — your aesthetic patients expect instant responses. Zavis captures every lead, qualifies with AI, and books treatments before competitors can reply.",
+      "Instagram DMs, WhatsApp consultations, and website inquiries all demand instant responses. Zavis captures every lead, qualifies with AI, and books treatments before competitors can reply.",
     heroImage: "/assets/aesthetic-hero.png",
     featureHeading: "Everything your aesthetic clinic needs to",
     featureAccent: "grow revenue",
@@ -561,18 +561,18 @@ export const specialties: Record<string, SpecialtyData> = {
       {
         label: "Instagram & Social Lead Capture",
         title: "Every DM Is a Revenue Opportunity",
-        subtitle: "Instagram, WhatsApp, TikTok — all leads captured instantly",
+        subtitle: "Instagram, WhatsApp, TikTok leads captured instantly",
         description:
-          "Aesthetic patients discover you on Instagram and TikTok. Zavis captures every DM, comment inquiry, and ad click into a single timeline. AI responds instantly — before the lead goes cold, before they message a competitor. One inbox replaces your social media manager's spreadsheet.",
+          "Aesthetic patients discover you on Instagram and TikTok. Zavis captures every DM, comment inquiry, and ad click into a single timeline. AI responds instantly, before the lead goes cold and before they message a competitor. One inbox captures every social media lead in a single timeline.",
         image: "/assets/aesthetic-1.png",
         align: "right",
       },
       {
         label: "AI Consultation Qualification",
         title: "Qualify Cosmetic Leads Without Wasting Staff Time",
-        subtitle: "AI collects concerns, preferences, and budget — staff handle consults",
+        subtitle: "AI collects concerns, preferences, and budget so staff handle consults",
         description:
-          "AI Agent asks about treatment interest, skin concerns, budget range, and preferred times. Pre-qualified leads reach your consultants with full context — your team spends time on consultations, not triage. 60–90% of initial inquiries handled without staff.",
+          "AI Agent asks about treatment interest, skin concerns, budget range, and preferred times. Pre-qualified leads reach your consultants with full context, so your team spends time on consultations, not triage. 60 to 90% of initial inquiries handled without staff.",
         image: "/assets/aesthetic-2.png",
         align: "left",
       },
@@ -581,7 +581,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Patients Who Start Treatments Should Finish Them",
         subtitle: "Automated series scheduling and recall for multi-session treatments",
         description:
-          "Botox top-ups, laser hair removal series, chemical peel schedules, filler touch-ups — automated WhatsApp reminders keep patients on their treatment plan. Series completion drives revenue; dropoffs cost you. Zavis eliminates the dropoffs.",
+          "Botox top-ups, laser hair removal series, chemical peel schedules, and filler touch-ups all stay on track with automated WhatsApp reminders. Series completion drives revenue; dropoffs cost you. Automated reminders ensure patients complete their full treatment series.",
         image: "/assets/aesthetic-3.png",
         align: "right",
       },
@@ -590,13 +590,13 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Know Which Promotions Actually Drive Revenue",
         subtitle: "Full attribution from social ad to treatment payment",
         description:
-          "Track every Instagram ad, influencer referral, and seasonal promotion from click to booked treatment to collected payment. Know your CAC and ROAS by treatment type — stop guessing which campaigns work and double down on the ones that do.",
+          "Track every Instagram ad, influencer referral, and seasonal promotion from click to booked treatment to collected payment. Know your CAC and ROAS by treatment type. See exactly which campaigns drive revenue and double down on the ones that do.",
         image: "/assets/aesthetic-4.png",
         align: "left",
       },
     ],
     resultBarText:
-      "Result: Your aesthetic clinic captures every social media lead, qualifies instantly with AI, keeps patients on their treatment plans, and knows exactly which campaigns drive revenue — with less manual effort from your team.",
+      "Result: Your aesthetic clinic captures every social media lead, qualifies instantly with AI, keeps patients on their treatment plans, and knows exactly which campaigns drive revenue, with less manual effort from your team.",
     resultHeading: "What aesthetic clinics see with Zavis",
     results: [
       { metric: "3x more leads converted", description: "instant AI response on Instagram and WhatsApp before leads go cold" },
@@ -616,7 +616,7 @@ export const specialties: Record<string, SpecialtyData> = {
     heroTitle: "Build lifetime patient relationships with",
     heroAccent: "proactive engagement",
     heroDescription:
-      "Longevity patients invest in ongoing health — not one-time visits. Zavis automates wellness program enrollment, recurring check-ins, and personalized outreach that keeps high-value patients engaged for years.",
+      "Longevity patients invest in ongoing health, not one-time visits. Zavis automates wellness program enrollment, recurring check-ins, and personalized outreach that keeps high-value patients engaged for years.",
     heroImage: "/assets/longevity-wellness-hero.png",
     featureHeading: "Everything your longevity practice needs to",
     featureAccent: "retain and grow",
@@ -626,7 +626,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Enrollment to Completion, Fully Automated",
         subtitle: "Multi-session packages tracked with automated reminders",
         description:
-          "IV therapy series, hormone optimization cycles, executive health packages — Zavis tracks enrollment, schedules sessions, and sends reminders automatically. Patients complete their programs; your revenue per patient climbs. No coordinator follow-up calls needed.",
+          "IV therapy series, hormone optimization cycles, and executive health packages are all tracked by Zavis. Enrollment, session scheduling, and reminders run automatically. Patients complete their programs; your revenue per patient climbs. No coordinator follow-up calls needed.",
         image: "/assets/longevity-wellness-1.png",
         align: "right",
       },
@@ -635,7 +635,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Patients Who Feel Looked After Come Back",
         subtitle: "Automated wellness check-ins between visits",
         description:
-          "Post-treatment status checks, supplement adherence reminders, and quarterly wellness prompts — all automated via WhatsApp. Patients feel like they have a dedicated health concierge. Your team doesn't add headcount to deliver premium-feeling care.",
+          "Post-treatment status checks, supplement adherence reminders, and quarterly wellness prompts are all automated via WhatsApp. Patients feel like they have a dedicated health concierge. Your team doesn't add headcount to deliver premium-feeling care.",
         image: "/assets/longevity-wellness-2.png",
         align: "left",
       },
@@ -644,7 +644,7 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Your Best Patients Deserve Your Best Attention",
         subtitle: "Segment by program, spend, and engagement level",
         description:
-          "Identify your highest-value patients by lifetime spend, program enrollment, and engagement frequency. Targeted outreach for new services, exclusive packages, and VIP experiences — personalized communication that drives retention and upsell revenue.",
+          "Identify your highest-value patients by lifetime spend, program enrollment, and engagement frequency. Targeted outreach for new services, exclusive packages, and VIP experiences delivers personalized communication that drives retention and upsell revenue.",
         image: "/assets/longevity-wellness-3.png",
         align: "right",
       },
@@ -653,13 +653,13 @@ export const specialties: Record<string, SpecialtyData> = {
         title: "Recurring Revenue, Automatically Managed",
         subtitle: "Renewal reminders, payment collection, and churn prevention",
         description:
-          "Monthly wellness memberships and annual packages tracked with automated renewal reminders, in-chat payment collection, and churn-risk alerts. Patients who might lapse get proactive outreach — retention up, revenue predictable.",
+          "Monthly wellness memberships and annual packages tracked with automated renewal reminders, in-chat payment collection, and churn-risk alerts. Patients who might lapse get proactive outreach. Retention goes up and revenue stays predictable.",
         image: "/assets/longevity-wellness-4.png",
         align: "left",
       },
     ],
     resultBarText:
-      "Result: Your longevity practice builds lasting patient relationships with automated wellness programs, proactive check-ins, and personalized outreach — driving higher lifetime value with less manual effort.",
+      "Result: Your longevity practice builds lasting patient relationships with automated wellness programs, proactive check-ins, and personalized outreach, driving higher lifetime value with less manual effort.",
     resultHeading: "What longevity & wellness practices see with Zavis",
     results: [
       { metric: "Program completion rates up 55%", description: "automated scheduling and reminders keep patients on track" },

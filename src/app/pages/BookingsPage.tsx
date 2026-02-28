@@ -69,7 +69,7 @@ export function BookingsPage() {
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
               Filter by doctor, department, service, and branch. One-click
-              create, reschedule, or cancel with reason codes — full two-way
+              create, reschedule, or cancel with reason codes. Full two-way
               EMR writeback and status parity.
             </p>
           </AnimatedSection>
@@ -102,7 +102,7 @@ export function BookingsPage() {
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-10">
             <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight max-w-2xl mx-auto">
-              Human-led or AI-powered — your choice
+              Human-led or AI-powered. Your choice
             </h2>
           </AnimatedSection>
 
@@ -110,7 +110,7 @@ export function BookingsPage() {
             <AnimatedSection direction="left">
               <div className="bg-white rounded-2xl p-6 sm:p-8 border border-black/[0.06] h-full">
                 <span className="inline-block bg-black text-white font-['Geist',sans-serif] font-medium text-xs px-4 py-1.5 rounded-full mb-5">Coordinator Led</span>
-                <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-xl sm:text-2xl tracking-tight text-[#1c1c1c] mb-5">Filter, select, confirm — with MRN and visit ID</h3>
+                <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-xl sm:text-2xl tracking-tight text-[#1c1c1c] mb-5">Filter, select, confirm, with MRN and visit ID</h3>
                 <div className="space-y-3.5">
                   {coordinatorSteps.map((s) => (
                     <div key={s.step} className="flex items-start gap-3">

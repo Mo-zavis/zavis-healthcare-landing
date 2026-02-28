@@ -165,7 +165,7 @@ export function AnalyticsPage() {
               Ads-to-Revenue: full funnel attribution
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-white/70 max-w-[480px] mx-auto">
-              Connect Google Ads, Meta, LinkedIn, and Snapchat — track click to
+              Connect Google Ads, Meta, LinkedIn, and Snapchat. Track click to
               lead to qualified to booking to revenue with campaign ROI.
             </p>
           </AnimatedSection>

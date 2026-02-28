@@ -31,7 +31,7 @@ export function DentalPage() {
           <AnimatedSection delay={0.2}>
             <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto mb-8">
               Manage calls, texts, appointment requests, recalls, and payment
-              follow-ups — so your front desk can focus on in-clinic care.
+              follow-ups, so your front desk can focus on in-clinic care.
             </p>
           </AnimatedSection>
 
@@ -124,7 +124,7 @@ export function DentalPage() {
             <div className="bg-[#006828] rounded-2xl p-6 sm:p-8 text-center">
               <p className="font-['Geist',sans-serif] font-medium text-white/90 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
                 Result: Your practice captures every lead, books more
-                appointments, reduces no-shows, and grows revenue — with{" "}
+                appointments, reduces no-shows, and grows revenue with{" "}
                 <span className="text-white font-semibold">less manual work</span>{" "}
                 from your front desk.
               </p>
@@ -143,7 +143,7 @@ export function DentalPage() {
             <div className="max-w-[600px] mx-auto">
               <p className="font-['Geist',sans-serif] font-medium text-sm text-black/50 leading-relaxed">
                 Traditional implementations take months. Zavis ships working
-                software on Day 3 — smaller bets, faster feedback, lower risk.
+                software on Day 3. Smaller bets, faster feedback, lower risk.
               </p>
             </div>
           </AnimatedSection>

@@ -28,7 +28,7 @@ export function AutomationsPage() {
           <AnimatedSection delay={0.2}>
             <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto mb-8">
               Booking lifecycle, missed-call recovery, post-visit follow-ups,
-              after-care reactivation, and personalized campaigns — all
+              after-care reactivation, and personalized campaigns, all
               triggered automatically with full EMR writeback.
             </p>
           </AnimatedSection>

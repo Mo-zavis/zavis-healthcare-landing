@@ -23,7 +23,7 @@ export function WidgetsPage() {
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto lg:mx-0 mb-8">
                 Embedded booking and chat widgets that connect to your EMR in
-                real time. Patients book, reschedule, and get answers — without
+                real time. Patients book, reschedule, and get answers without
                 leaving your site.
               </p>
               <Link

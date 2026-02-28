@@ -23,17 +23,19 @@ export function HomePage() {
               <div className="inline-flex items-center gap-2 bg-[#006828]/[0.08] rounded-full px-4 py-1.5 mb-6">
                 <span className="w-2 h-2 rounded-full bg-[#006828] animate-pulse" />
                 <span className="font-['Geist',sans-serif] font-medium text-[#006828] text-sm">
-                  AI-Native Healthcare Platform
+                  AI-Powered Patient Engagement Platform
                 </span>
               </div>
               <h1 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[34px] sm:text-[46px] lg:text-[60px] leading-[1.05] text-[#1c1c1c] tracking-[-0.04em] mb-6">
-                Reduce cost. Increase revenue.{" "}
-                <span className="text-[#006828]">Elevate patient experience.</span>
+                The AI-Powered Patient Success Platform{" "}
+                <span className="text-[#006828]">for Healthcare</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-base sm:text-lg text-black/50 leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8">
-                One platform replaces 5–8 disconnected tools. Chat, Voice, AI
-                Agents, Bookings, and EMR sync in a single timeline — so your
-                team spends less, converts more, and every patient feels heard.
+                Zavis connects every patient channel into one platform,
+                deploys AI agents that book appointments around the clock,
+                and automates reminders, follow-ups, and recall campaigns.
+                The result: more revenue per patient, fewer no-shows,
+                and measurably higher satisfaction scores.
               </p>
               <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
                 <Link
@@ -44,7 +46,7 @@ export function HomePage() {
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <span className="font-['Geist',sans-serif] text-sm text-black/40">
-                  Go live in 24 hours
+                  First AI workflow live by Day 3
                 </span>
               </div>
             </AnimatedSection>
@@ -136,12 +138,13 @@ export function HomePage() {
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-12 lg:mb-16">
             <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-2xl sm:text-3xl md:text-4xl lg:text-[44px] text-black tracking-tight mb-5 max-w-3xl mx-auto leading-[1.1]">
-              One platform. Three outcomes that matter.
+              Increase Revenue. Reduce No-Shows. Elevate Patient Satisfaction.
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-2xl mx-auto">
-              Every feature maps to reducing your operational cost, increasing
-              patient revenue, or elevating the experience patients have with
-              your brand.
+              AI agents that respond instantly and book appointments 24/7.
+              Automated reminders that cut no-show rates by up to 70%.
+              Seamless omnichannel communication that makes patients feel
+              known and cared for at every touchpoint.
             </p>
           </AnimatedSection>
 
@@ -149,10 +152,10 @@ export function HomePage() {
           <AnimatedSection delay={0.1}>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
               {[
-                { value: "5–8→1", label: "Tools consolidated into one platform" },
-                { value: "60-90%", label: "Routine queries handled without staff" },
-                { value: "24hrs", label: "From signup to go-live" },
-                { value: "100%", label: "Ad spend traced to revenue" },
+                { value: "24/7", label: "AI agents booking appointments around the clock" },
+                { value: "60-90%", label: "Routine patient queries handled without staff" },
+                { value: "Day 3", label: "First AI workflow live and booking patients" },
+                { value: "100%", label: "Ad spend attributed to collected revenue" },
               ].map((stat, i) => (
                 <div
                   key={i}
@@ -176,7 +179,7 @@ export function HomePage() {
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-10 lg:mb-14">
             <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-2xl sm:text-3xl md:text-4xl lg:text-[44px] text-black tracking-tight leading-[1.1]">
-              Everything you need, nothing you don't
+              One Platform for the Entire Patient Journey
             </h2>
           </AnimatedSection>
 
@@ -208,10 +211,10 @@ export function HomePage() {
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection>
             <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-2xl sm:text-3xl md:text-4xl lg:text-[44px] text-center text-black tracking-tight mb-4 max-w-3xl mx-auto leading-[1.1]">
-              One platform, every patient touchpoint
+              How Each Capability Drives Your Outcomes
             </h2>
             <p className="text-center font-['Geist',sans-serif] font-medium text-sm text-black/40 mb-10 lg:mb-12">
-              Explore how Zavis handles each stage of the patient journey.
+              See how Zavis increases revenue, reduces no-shows, and improves satisfaction across every workflow.
             </p>
           </AnimatedSection>
 
@@ -284,10 +287,12 @@ export function HomePage() {
                   </p>
                 </div>
                 <p className="font-['Geist',sans-serif] font-medium text-sm text-black/50 leading-relaxed">
-                  5–8 disconnected tools. Leads lost between channels. Coordinators
-                  overwhelmed by routine queries. No way to trace ad spend to revenue.
-                  Every missed call is lost revenue. Every manual follow-up costs you
-                  time your team doesn't have.
+                  Patient inquiries arrive across WhatsApp, Instagram, phone,
+                  and web forms. Each channel lives in a separate tool. Leads
+                  go cold before coordinators can respond. No-shows pile up
+                  because reminders are manual. Ad spend cannot be traced to
+                  actual revenue. Staff spend most of their day on routine
+                  queries instead of complex patient care.
                 </p>
               </div>
               {/* With Zavis */}
@@ -299,10 +304,13 @@ export function HomePage() {
                   </p>
                 </div>
                 <p className="font-['Geist',sans-serif] font-medium text-sm text-black/70 leading-relaxed">
-                  One platform. Every channel unified. AI handles 60–90% of routine
-                  queries — qualifying, booking, following up — while your team focuses
-                  on complex cases with full context. Every booking traced from ad click
-                  to revenue. Lower cost, more patients, better experience.
+                  Every channel feeds into one patient timeline. AI agents
+                  respond instantly, qualify intent, and book directly into
+                  your EMR. Automated reminders at 24h and 12h cut no-shows.
+                  Post-visit follow-ups and recall campaigns drive retention
+                  and repeat revenue. Every booking is attributed from the
+                  original ad click to collected payment. Staff focus on
+                  complex care while AI handles the volume.
                 </p>
               </div>
             </div>

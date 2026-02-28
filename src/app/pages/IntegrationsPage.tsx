@@ -23,7 +23,7 @@ export function IntegrationsPage() {
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto lg:mx-0 mb-8">
                 Communication channels, EMR systems, ad platforms, and custom
-                APIs — Zavis integrates with the tools your team already relies on.
+                APIs. Zavis integrates with the tools your team already relies on.
               </p>
               <Link
                 to="/contact"
@@ -85,7 +85,7 @@ export function IntegrationsPage() {
               Integration categories
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              From messaging channels to clinical systems — every integration
+              From messaging channels to clinical systems, every integration
               category covered.
             </p>
           </AnimatedSection>

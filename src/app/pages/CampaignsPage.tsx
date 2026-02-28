@@ -23,7 +23,7 @@ export function CampaignsPage() {
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto lg:mx-0 mb-8">
                 Multi-channel campaigns with smart segmentation. Send WhatsApp
-                broadcasts, SMS blasts, and proactive messages — all tracked from
+                broadcasts, SMS blasts, and proactive messages, all tracked from
                 send to booking.
               </p>
               <Link

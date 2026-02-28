@@ -96,7 +96,7 @@ export function VoicePage() {
               Native CTI controls, built into Zavis
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              Answer, hold, mute, transfer, conference, and wrap codes — no
+              Answer, hold, mute, transfer, conference, and wrap codes. No
               third-party softphone required. Map call queues to clinics and
               departments for routing and reporting.
             </p>
@@ -172,7 +172,7 @@ export function VoicePage() {
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[480px] mx-auto">
               Real-time transcripts, auto summaries, live translation, and
-              sentiment analysis — built into every call.
+              sentiment analysis, built into every call.
             </p>
           </AnimatedSection>
 
@@ -203,7 +203,7 @@ export function VoicePage() {
           <div className="bg-white rounded-2xl p-6 sm:p-8 border border-black/[0.06] text-center">
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/50 leading-relaxed">
               <span className="text-black font-semibold">Already using Avaya, Twilio, or another telephony provider?</span>{" "}
-              Zavis supports hybrid setups — keep your existing infrastructure while adding screen pop, AI transcription, sentiment analysis, and one-click booking on top.
+              Zavis supports hybrid setups. Keep your existing infrastructure while adding screen pop, AI transcription, sentiment analysis, and one-click booking on top.
             </p>
           </div>
         </div>

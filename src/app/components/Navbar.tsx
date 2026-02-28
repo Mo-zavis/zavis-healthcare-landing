@@ -134,7 +134,7 @@ const megaMenus: MegaMenuData[] = [
           {
             label: "Omnichannel Inbox",
             to: "/chat",
-            desc: "WhatsApp, Instagram, Facebook, LinkedIn, Snapchat, web \u2014 one thread per patient",
+            desc: "WhatsApp, Instagram, Facebook, LinkedIn, Snapchat, web. One thread per patient",
           },
           {
             label: "Voice",
@@ -160,7 +160,7 @@ const megaMenus: MegaMenuData[] = [
           {
             label: "EMR Integration",
             to: "/emr",
-            desc: "Bidirectional EMR sync \u2014 zero double entry, one source of truth",
+            desc: "Bidirectional EMR sync. Zero double entry, one source of truth",
           },
           {
             label: "Integrations",
@@ -176,7 +176,7 @@ const megaMenus: MegaMenuData[] = [
           {
             label: "Bookings",
             to: "/bookings",
-            desc: "Live EMR sync \u2014 create, reschedule, cancel with writeback",
+            desc: "Live EMR sync. Create, reschedule, cancel with writeback",
           },
           {
             label: "Payment Collection",
@@ -186,7 +186,7 @@ const megaMenus: MegaMenuData[] = [
           {
             label: "Mobile App",
             to: "/mobile",
-            desc: "Full Zavis on iOS & Android \u2014 conversations, reports, team management",
+            desc: "Full Zavis on iOS & Android. Conversations, reports, team management",
           },
         ],
       },
@@ -667,7 +667,7 @@ export function Navbar() {
         })}
       </nav>
 
-      {/* Mobile drawer — MUST be outside <nav> so backdrop-filter doesn't break fixed positioning */}
+      {/* Mobile drawer - MUST be outside <nav> so backdrop-filter doesn't break fixed positioning */}
       <div
         className={`lg:hidden fixed inset-0 top-16 bg-[#f8f8f6] z-[60] transition-transform duration-300 ${
           mobileOpen ? "translate-x-0" : "translate-x-full"

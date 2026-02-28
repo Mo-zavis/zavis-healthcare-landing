@@ -12,9 +12,9 @@ export const automationCategories = [
     title: "Booking Lifecycle",
     color: "bg-[#006828]",
     items: [
-      "Instant WA confirmation when a booking is created — patients confirmed, no-shows start dropping",
-      "24h and 12h before visit: reminder with one-tap reschedule link — every filled slot is revenue recovered",
-      "Schedule change: auto-notify patient and update thread — no manual calls, no confusion",
+      "Instant WhatsApp confirmation when a booking is created. Patients are confirmed immediately, and no-shows start dropping.",
+      "24h and 12h before visit: reminder with one-tap reschedule link. Every filled slot is revenue recovered.",
+      "Schedule change: auto-notify patient and update thread. No manual calls, no confusion for staff or patients.",
     ],
   },
   {
@@ -22,8 +22,8 @@ export const automationCategories = [
     title: "Missed-Call Recovery",
     color: "bg-[#1c1c1c]",
     items: [
-      "Missed call opens a thread, sends template, captures preferred time — every unanswered call becomes a lead",
-      "Auto callback task with SLA timer — no lead left behind, no revenue lost to silence",
+      "Missed call opens a thread, sends a template, and captures preferred time. Every unanswered call becomes a lead.",
+      "Auto callback task with SLA timer. Every lead is followed up on time, and revenue is recovered from silence.",
     ],
   },
   {
@@ -31,8 +31,8 @@ export const automationCategories = [
     title: "Post-Visit",
     color: "bg-[#006828]/80",
     items: [
-      "Outcome check, care instructions, review request — patients feel looked after beyond the appointment",
-      "Procedure-specific follow-ups and medication reminders — better outcomes, more return visits",
+      "Outcome check, care instructions, and review request. Patients feel looked after beyond the appointment.",
+      "Procedure-specific follow-ups and medication reminders. Better outcomes lead to more return visits and higher satisfaction.",
     ],
   },
   {
@@ -40,9 +40,9 @@ export const automationCategories = [
     title: "After-Care & Reactivation",
     color: "bg-[#006828]/60",
     items: [
-      "2 months after checkup: message, symptom check, offer slots — revenue from your existing patient base",
-      "6 months recall for hygiene or follow-up package — patients that would have lapsed come back",
-      "No-show next day: resend options, quick rebook — recover the revenue you almost lost",
+      "2 months after checkup: message, symptom check, and offer slots. Increase revenue from your existing patient base.",
+      "6-month recall for hygiene or follow-up package. Patients who would have lapsed return for their next appointment.",
+      "No-show next day: resend options and quick rebook link. Recover revenue by making rebooking effortless.",
     ],
   },
   {
@@ -50,9 +50,9 @@ export const automationCategories = [
     title: "Campaigns & Personalization",
     color: "bg-[#1c1c1c]/80",
     items: [
-      "Birthday greeting with health tip and optional offer — patients feel remembered, not marketed to",
-      "Segment by service, doctor preference, branch, language — right message to the right audience",
-      "Reactivate inactive patients with tailored packages — turn dormant records into booked appointments",
+      "Birthday greeting with health tip and optional offer. Patients feel remembered, building loyalty and driving rebookings.",
+      "Segment by service, doctor preference, branch, and language. Right message to the right audience, every time.",
+      "Reactivate inactive patients with tailored packages. Turn dormant records into booked appointments and recovered revenue.",
     ],
   },
 ];
@@ -60,22 +60,22 @@ export const automationCategories = [
 export const useCases = [
   {
     title: "Cohort Broadcasts",
-    desc: "Segment by service, branch, language; send approved WhatsApp templates; track booking conversions. Reactivate dormant patients — revenue waiting in your existing database.",
+    desc: "Segment by service, branch, and language; send approved WhatsApp templates; track booking conversions. Reactivate dormant patients and unlock revenue already in your database.",
   },
   {
     title: "Website Widgets",
-    desc: "Chat + booking widgets on your site. Patients book themselves, AI qualifies leads — self-service reduces coordinator time and captures after-hours revenue.",
+    desc: "Chat and booking widgets on your site. Patients book themselves while AI qualifies leads. Self-service reduces coordinator time and captures after-hours revenue.",
   },
   {
     title: "Integrated Ops",
-    desc: "Calls, chat, bookings, and patient history in one timeline. One team runs everything — no tool-switching, no context lost, lower headcount.",
+    desc: "Calls, chat, bookings, and patient history in one timeline. One team runs everything with full context. Faster resolution, fewer handoffs, and lower operational overhead.",
   },
   {
     title: "Coordinator Bookings",
-    desc: "Live EMR schedules inside Zavis. Create, reschedule, cancel with two-way writeback — zero double entry, fewer errors, faster patient confirmation.",
+    desc: "Live EMR schedules inside Zavis. Create, reschedule, and cancel with two-way writeback. Zero double entry, fewer errors, and faster patient confirmation.",
   },
   {
     title: "Attribution & Reporting",
-    desc: "UTMs + call numbers stitched to bookings and revenue. Calculate CAC/ROAS per campaign — if you can't trace a booking back, you're spending blind.",
+    desc: "UTMs and call numbers stitched to bookings and revenue. Calculate CAC and ROAS per campaign with complete attribution from first click to collected payment.",
   },
 ];

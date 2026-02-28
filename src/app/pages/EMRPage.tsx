@@ -23,7 +23,7 @@ export function EMRPage() {
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto lg:mx-0 mb-8">
                 Bidirectional sync eliminates double entry, reduces errors, and
-                gives every team member — human or AI — access to live schedules,
+                gives every team member, human or AI, access to live schedules,
                 patient records, and booking data. One integration, zero extra work.
               </p>
               <Link
@@ -56,7 +56,7 @@ export function EMRPage() {
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
               Every feature designed to keep your EMR and Zavis perfectly in sync
-              — so your team works from one source of truth, not two.
+              so your team works from one source of truth, not two.
             </p>
           </AnimatedSection>
 
@@ -87,7 +87,7 @@ export function EMRPage() {
               Built for real healthcare systems
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-white/50 max-w-[480px] mx-auto">
-              Whether you run one EMR or five across a hospital group — Zavis
+              Whether you run one EMR or five across a hospital group, Zavis
               connects them all into a single operational layer.
             </p>
           </AnimatedSection>

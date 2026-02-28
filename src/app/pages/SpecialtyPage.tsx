@@ -78,7 +78,7 @@ export function SpecialtyPage() {
         </div>
       </section>
 
-      {/* Feature Cards — Alternating Zigzag */}
+      {/* Feature Cards - Alternating Zigzag */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-14 lg:mb-20">

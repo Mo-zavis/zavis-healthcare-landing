@@ -25,7 +25,7 @@ export function AboutPage() {
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-md mx-auto lg:mx-0 mb-6">
                 One timeline for every patient conversation, call, booking, and
-                outcome — connected to your systems. Built for healthcare
+                outcome, connected to your systems. Built for healthcare
                 operations at scale.
               </p>
               <div className="flex items-center gap-2 justify-center lg:justify-start">
@@ -58,7 +58,7 @@ export function AboutPage() {
           <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed">
             Healthcare organizations lose patients to slow responses, fragmented
             communication, and disconnected systems. We believe every patient
-            deserves instant, intelligent engagement across every channel —
+            deserves instant, intelligent engagement across every channel,
             and every healthcare team deserves tools that actually work together.
           </p>
         </AnimatedSection>

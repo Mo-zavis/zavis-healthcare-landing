@@ -24,35 +24,35 @@ export const channels = [
 export const chatFeatures = [
   {
     icon: MessageSquare,
-    title: "No Lead Left Behind",
+    title: "Unified Patient Conversations Across All Channels",
     description:
-      "One conversation per patient across every channel. No context lost between departments, no leads falling through cracks. Patients never repeat themselves — your team never misses a revenue opportunity.",
+      "One conversation per patient across every channel. Full context travels between departments so patients never repeat themselves. Your team sees one timeline, responds faster, and converts more inquiries into booked appointments.",
   },
   {
     icon: Users,
-    title: "One Team, All Channels",
+    title: "Multi-Branch, Multi-Number Patient Communication",
     description:
-      "Multi-branch, multi-number support in a single view. No duplicate staffing per channel — one team handles WhatsApp, Instagram, calls, and web chat from one screen. Lower headcount, faster response.",
+      "A single view handles multi-branch, multi-number support. One team manages WhatsApp, Instagram, calls, and web chat from one screen. Lower headcount costs while maintaining faster response times across every touchpoint.",
   },
   {
     icon: Globe,
-    title: "Every Ad Dollar Tracked",
+    title: "Full Ad Attribution from Click to Revenue",
     description:
-      "Google Ads and Meta lead forms auto-ingest with full attribution. UTM, campaign, keyword, and GCLID/FBCLID stamped on every lead. Know exactly which campaigns drive bookings — stop spending blind.",
+      "Google Ads and Meta lead forms auto-ingest with full attribution. UTM, campaign, keyword, and GCLID/FBCLID are stamped on every lead. Your team sees exactly which campaigns drive bookings and can optimize spend with real data.",
   },
   {
     icon: Zap,
-    title: "Staff Respond Faster, Patients Feel Heard",
+    title: "AI-Assisted Responses with Smart Summaries",
     description:
-      "Smart summaries condense long conversations into quick briefs. Drafted replies and answer suggestions cut response time dramatically — patients get faster, more accurate answers without adding headcount.",
+      "Smart summaries condense long conversations into quick briefs. Drafted replies and answer suggestions cut response time dramatically. Patients get faster, more accurate answers without requiring additional headcount.",
   },
 ];
 
 export const chatHighlights = [
-  "One inbox replaces five separate tools — lower software spend, fewer vendor contracts",
-  "Every ad lead auto-captured with full campaign attribution — stop spending blind",
-  "No duplicate staffing per channel — one team, all touchpoints, lower headcount",
-  "Patients never repeat themselves — full history in one timeline, better experience",
-  "Smart summaries and drafted replies — respond faster without adding staff",
-  "Every missed lead is recovered — no conversation goes unanswered, no revenue lost",
+  "One inbox consolidates five separate tools, reducing software spend and vendor contracts",
+  "Every ad lead is auto-captured with full campaign attribution for clear ROI visibility",
+  "One team handles all touchpoints from a single screen, reducing duplicate staffing costs",
+  "Full patient history in one timeline means patients never repeat themselves",
+  "Smart summaries and drafted replies help staff respond faster without adding headcount",
+  "Every inquiry is tracked and followed up, so no conversation goes unanswered",
 ];
