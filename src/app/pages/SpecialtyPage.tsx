@@ -1,8 +1,10 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { LogoBar } from "@/app/components/LogoBar";
 import { Link, useLocation } from "react-router";
 import { ArrowRight } from "lucide-react";
 import { specialties } from "@/data/specialties";
+import { emrPartners, channelPartners } from "@/data/brand-partners";
 
 export function SpecialtyPage() {
   const location = useLocation();
@@ -77,6 +79,16 @@ export function SpecialtyPage() {
           </AnimatedSection>
         </div>
       </section>
+
+      {/* Integration Logo Bar */}
+      <AnimatedSection className="px-4 sm:px-6 lg:px-8 pb-8" delay={0.3}>
+        <div className="max-w-[1200px] mx-auto">
+          <LogoBar
+            logos={[...emrPartners, ...channelPartners.slice(0, 4)]}
+            title="Integrated with your tools"
+          />
+        </div>
+      </AnimatedSection>
 
       {/* Feature Cards - Alternating Zigzag */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">

@@ -1,8 +1,12 @@
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { Link } from "react-router";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, RefreshCw } from "lucide-react";
 import { emrFeatures, emrCapabilities } from "@/data/emr";
+import { LogoBar } from "@/app/components/LogoBar";
+import { VisualFlow } from "@/app/components/VisualFlow";
+import { emrPartners } from "@/data/brand-partners";
+import { PractoIcon, WhatsAppIcon } from "@/app/components/BrandIcons";
 
 export function EMRPage() {
   return (
@@ -22,9 +26,8 @@ export function EMRPage() {
                 <span className="text-[#006828]">One source of truth.</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto lg:mx-0 mb-8">
-                Bidirectional sync eliminates double entry, reduces errors, and
-                gives every team member, human or AI, access to live schedules,
-                patient records, and booking data. One integration, zero extra work.
+                Bidirectional sync gives every team member access to live
+                schedules, patient records, and booking data. Zero extra work.
               </p>
               <Link
                 to="/contact"
@@ -48,6 +51,24 @@ export function EMRPage() {
         </div>
       </section>
 
+      {/* EMR Partners + Sync Flow */}
+      <section className="px-4 sm:px-6 lg:px-8 pb-12">
+        <div className="max-w-[1200px] mx-auto">
+          <AnimatedSection className="mb-8">
+            <LogoBar logos={emrPartners} title="Integrated EMR Partners" />
+          </AnimatedSection>
+          <AnimatedSection>
+            <VisualFlow
+              steps={[
+                { icon: PractoIcon, label: "Your EMR" },
+                { icon: RefreshCw, label: "Zavis Sync" },
+                { icon: WhatsAppIcon, label: "Patient Channels" },
+              ]}
+            />
+          </AnimatedSection>
+        </div>
+      </section>
+
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-12 lg:mb-16">
@@ -55,8 +76,7 @@ export function EMRPage() {
               Zero double entry. Zero stale data.
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              Every feature designed to keep your EMR and Zavis perfectly in sync
-              so your team works from one source of truth, not two.
+              Every feature keeps your EMR and Zavis in sync so your team works from one source of truth.
             </p>
           </AnimatedSection>
 
@@ -87,8 +107,7 @@ export function EMRPage() {
               Built for real healthcare systems
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-white/50 max-w-[480px] mx-auto">
-              Whether you run one EMR or five across a hospital group, Zavis
-              connects them all into a single operational layer.
+              One EMR or five across a hospital group, Zavis connects them all.
             </p>
           </AnimatedSection>
 
@@ -119,8 +138,7 @@ export function EMRPage() {
               Ready to connect your EMR?
             </h2>
             <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8 max-w-md mx-auto">
-              See how bidirectional EMR sync eliminates double entry and gives
-              your team one source of truth.
+              See how bidirectional EMR sync gives your team one source of truth.
             </p>
             <Link
               to="/contact"

@@ -15,32 +15,32 @@ export const emrFeatures = [
   {
     icon: ArrowRightLeft,
     title: "Bidirectional Sync",
-    desc: "Every booking, cancellation, and reschedule syncs both ways in real time. Zero double entry means fewer errors, less admin time, and one source of truth across systems.",
+    desc: "Bookings, cancellations, and reschedules sync both ways in real time.",
   },
   {
     icon: CalendarCheck,
     title: "Live Schedule Access",
-    desc: "Pull real-time doctor availability directly from your EMR. Coordinators and AI agents book into actual open slots, eliminating stale data, double bookings, and phone-tag delays.",
+    desc: "Real-time doctor availability pulled directly from your EMR.",
   },
   {
     icon: FileText,
     title: "MRN Matching",
-    desc: "Automatically match incoming patients to existing medical records by MRN, phone, or email. Clean data with no duplicate profiles leads to faster check-in and fewer billing errors.",
+    desc: "Auto-match patients to records by MRN, phone, or email.",
   },
   {
     icon: Stethoscope,
     title: "Department & Service Mapping",
-    desc: "Map your EMR departments, services, and provider schedules into Zavis. Patients self-select specialty, branch, and doctor through structured self-service that reduces coordinator workload.",
+    desc: "EMR departments and provider schedules mapped into Zavis.",
   },
   {
     icon: Users,
     title: "Patient Profile Sync",
-    desc: "Demographics, visit history, and insurance details flow from your EMR into Zavis automatically. Agents see the full picture before they respond, enabling faster and more personalized care.",
+    desc: "Demographics, visit history, and insurance flow automatically.",
   },
   {
     icon: Shield,
     title: "Compliance & Audit Trail",
-    desc: "Every data exchange logged with timestamps. HIPAA and DHA compliance built into the integration layer means your IT team signs off once, not every quarter.",
+    desc: "Every data exchange logged. HIPAA and DHA compliance built in.",
   },
 ];
 
@@ -48,21 +48,21 @@ export const emrCapabilities = [
   {
     icon: Database,
     title: "Multi-EMR Support",
-    desc: "Connect to any EMR or PMS, whether you run a single clinic on a local system or a hospital group across multiple platforms. One integration layer unifies all your systems.",
+    desc: "One integration layer for single clinics or multi-platform hospital groups.",
   },
   {
     icon: Zap,
     title: "Real-Time Webhooks",
-    desc: "EMR events trigger instant actions in Zavis. A new booking creates a thread, a cancellation sends a rebook offer, and lab results notify the patient. No delays, no manual steps.",
+    desc: "EMR events trigger instant Zavis actions with zero delay.",
   },
   {
     icon: RefreshCw,
     title: "Automated Writeback",
-    desc: "Bookings created in Zavis by coordinators, AI agents, or patients themselves write back to your EMR automatically. Your EMR stays the source of truth without extra work.",
+    desc: "Bookings from coordinators, AI, or patients write back automatically.",
   },
   {
     icon: BarChart3,
     title: "Revenue Attribution",
-    desc: "UTM, campaign, and ad source data travel with each booking into your EMR. Full visibility into which ad campaign, keyword, or channel drove each patient ensures every marketing dirham is accountable.",
+    desc: "UTM and campaign data travel with each booking into your EMR.",
   },
 ];

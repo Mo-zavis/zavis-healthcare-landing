@@ -1,8 +1,11 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { Link } from "react-router";
-import { MessageSquare, Phone, CheckCircle2, ArrowRight } from "lucide-react";
+import { MessageSquare, Phone, CheckCircle2, ArrowRight, Target, CalendarCheck, RefreshCw } from "lucide-react";
 import { chatAgentFeatures, voiceAgentFeatures, agentCapabilities as capabilities } from "@/data/ai-agents";
+import { ChannelIconGrid } from "@/app/components/ChannelIconGrid";
+import { VisualFlow } from "@/app/components/VisualFlow";
+import { channelPartners } from "@/data/brand-partners";
 
 export function AIAgentsPage() {
   return (
@@ -28,10 +31,7 @@ export function AIAgentsPage() {
           </AnimatedSection>
           <AnimatedSection delay={0.2}>
             <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto mb-8">
-              Brand-tuned Chat and Voice AI agents on WhatsApp, Instagram,
-              Facebook, LinkedIn, Snapchat, and web. They qualify intent,
-              collect details, book via live EMR schedules, and hand off to
-              humans in under 10 seconds.
+              Brand-tuned Chat and Voice AI agents that qualify intent, book via live EMR schedules, and hand off to humans in under 10 seconds.
             </p>
           </AnimatedSection>
           <AnimatedSection delay={0.3}>
@@ -68,9 +68,7 @@ export function AIAgentsPage() {
               What your AI agents can do
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[480px] mx-auto">
-              Handle 60-90% of routine patient operations across chat and
-              voice. Complex cases escalate to humans with full context in
-              under 10 seconds.
+              Handle 60-90% of routine operations. Complex cases escalate to humans with full context in under 10 seconds.
             </p>
           </AnimatedSection>
 
@@ -88,6 +86,16 @@ export function AIAgentsPage() {
             ))}
           </StaggerContainer>
         </div>
+      </section>
+
+      {/* Channels AI Agents Work On */}
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
+        <AnimatedSection className="max-w-[900px] mx-auto">
+          <p className="text-center font-['Geist',sans-serif] font-medium text-xs text-black/30 uppercase tracking-widest mb-6">
+            Channels AI Agents Operate On
+          </p>
+          <ChannelIconGrid channels={channelPartners.slice(0, 6)} />
+        </AnimatedSection>
       </section>
 
       {/* Chat AI Agent + Voice AI Agent */}
@@ -148,29 +156,23 @@ export function AIAgentsPage() {
       </section>
 
       {/* How It Works */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-[#006828]">
+      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1000px] mx-auto text-center">
           <AnimatedSection>
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-white tracking-tight mb-12">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-12">
               How AI agents work
             </h2>
           </AnimatedSection>
-          <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { step: "1", title: "Patient reaches out", desc: "Via WhatsApp, Instagram, Facebook, LinkedIn, Snapchat, web chat, or voice call." },
-              { step: "2", title: "AI qualifies intent", desc: "Collects details, answers questions, determines service line and doctor preference." },
-              { step: "3", title: "Live booking or handoff", desc: "Searches live EMR slots and books with writeback, or hands off to a coordinator in under 10 seconds." },
-              { step: "4", title: "Follow-up automated", desc: "Confirmations, reminders, no-show recapture, and post-visit follow-ups sent automatically." },
-            ].map((s) => (
-              <StaggerItem key={s.step}>
-                <div className="text-center">
-                  <div className="w-12 h-12 rounded-full bg-white text-[#006828] font-['Bricolage_Grotesque',sans-serif] font-medium text-xl flex items-center justify-center mx-auto mb-4">{s.step}</div>
-                  <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-lg text-white mb-2">{s.title}</h3>
-                  <p className="font-['Geist',sans-serif] font-medium text-sm text-white/70">{s.desc}</p>
-                </div>
-              </StaggerItem>
-            ))}
-          </StaggerContainer>
+          <AnimatedSection delay={0.1}>
+            <VisualFlow
+              steps={[
+                { icon: MessageSquare, label: "Patient reaches out" },
+                { icon: Target, label: "AI qualifies intent" },
+                { icon: CalendarCheck, label: "Books or hands off" },
+                { icon: RefreshCw, label: "Follow-up automated" },
+              ]}
+            />
+          </AnimatedSection>
         </div>
       </section>
 

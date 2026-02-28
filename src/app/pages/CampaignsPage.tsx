@@ -1,8 +1,11 @@
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { Link } from "react-router";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Target, PenLine, Send, BarChart3 } from "lucide-react";
 import { campaignChannels, campaignFeatures, campaignUseCases } from "@/data/campaigns-page";
+import { ChannelIconGrid } from "@/app/components/ChannelIconGrid";
+import { VisualFlow } from "@/app/components/VisualFlow";
+import { channelPartners } from "@/data/brand-partners";
 
 export function CampaignsPage() {
   return (
@@ -22,8 +25,7 @@ export function CampaignsPage() {
                 <span className="text-[#006828]">right moment</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto lg:mx-0 mb-8">
-                Multi-channel campaigns with smart segmentation. Send WhatsApp
-                broadcasts, SMS blasts, and proactive messages, all tracked from
+                Multi-channel campaigns with smart segmentation, tracked from
                 send to booking.
               </p>
               <Link
@@ -45,6 +47,15 @@ export function CampaignsPage() {
               </div>
             </AnimatedSection>
           </div>
+        </div>
+      </section>
+
+      {/* Campaign Channels Visual */}
+      <section className="px-4 sm:px-6 lg:px-8 pb-8">
+        <div className="max-w-[1200px] mx-auto">
+          <AnimatedSection>
+            <ChannelIconGrid channels={channelPartners.slice(0, 6)} />
+          </AnimatedSection>
         </div>
       </section>
 
@@ -83,8 +94,7 @@ export function CampaignsPage() {
               Built for healthcare campaigns
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              Segmentation, compliance, and analytics designed for patient
-              communication at scale.
+              Segmentation, compliance, and analytics for patient outreach at scale.
             </p>
           </AnimatedSection>
 
@@ -108,6 +118,22 @@ export function CampaignsPage() {
         </div>
       </section>
 
+      {/* Campaign Flow */}
+      <section className="px-4 sm:px-6 lg:px-8 pb-8">
+        <div className="max-w-[1200px] mx-auto">
+          <AnimatedSection>
+            <VisualFlow
+              steps={[
+                { icon: Target, label: "Segment" },
+                { icon: PenLine, label: "Compose" },
+                { icon: Send, label: "Send" },
+                { icon: BarChart3, label: "Track ROI" },
+              ]}
+            />
+          </AnimatedSection>
+        </div>
+      </section>
+
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-[#006828]">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-12">
@@ -115,8 +141,7 @@ export function CampaignsPage() {
               Campaign use cases
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-white/70 max-w-[480px] mx-auto">
-              Proven campaign templates that healthcare organizations use to
-              fill schedules and re-engage patients.
+              Proven templates that fill schedules and re-engage patients.
             </p>
           </AnimatedSection>
 

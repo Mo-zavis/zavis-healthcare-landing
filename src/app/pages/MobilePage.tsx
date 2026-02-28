@@ -2,6 +2,8 @@ import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components
 import { Link } from "react-router";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { mobileFeatures, mobileCapabilities, mobileHighlights } from "@/data/mobile";
+import { ChannelIconGrid } from "@/app/components/ChannelIconGrid";
+import { channelPartners } from "@/data/brand-partners";
 
 export function MobilePage() {
   return (
@@ -26,8 +28,7 @@ export function MobilePage() {
           <AnimatedSection delay={0.2}>
             <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto mb-8">
               Native iOS and Android apps with full access to conversations,
-              reports, and team management. Stay connected to your patients
-              from anywhere.
+              reports, and team management.
             </p>
           </AnimatedSection>
           <AnimatedSection delay={0.3}>
@@ -49,8 +50,7 @@ export function MobilePage() {
               Everything you need, on the go
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              The full Zavis experience optimized for mobile. Manage your
-              patient operations from anywhere.
+              Full Zavis optimized for mobile. Manage patient operations anywhere.
             </p>
           </AnimatedSection>
 
@@ -71,6 +71,20 @@ export function MobilePage() {
               </StaggerItem>
             ))}
           </StaggerContainer>
+        </div>
+      </section>
+
+      {/* Channels on Mobile */}
+      <section className="px-4 sm:px-6 lg:px-8 pb-8">
+        <div className="max-w-[1200px] mx-auto">
+          <AnimatedSection className="text-center mb-6">
+            <p className="font-['Geist',sans-serif] font-medium text-xs uppercase tracking-widest text-black/40">
+              Every channel in your pocket
+            </p>
+          </AnimatedSection>
+          <AnimatedSection>
+            <ChannelIconGrid channels={channelPartners.slice(0, 6)} />
+          </AnimatedSection>
         </div>
       </section>
 

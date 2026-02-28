@@ -13,53 +13,53 @@ export const mobileFeatures = [
   {
     icon: MessageSquare,
     title: "Handle Every Patient Query On the Go",
-    desc: "Read, reply, and manage every patient conversation across all channels from your phone. Leads that come in after hours get handled instantly, so your practice captures revenue around the clock.",
+    desc: "Reply and manage all patient conversations from your phone, 24/7.",
   },
   {
     icon: BarChart3,
     title: "Real-Time Performance Visibility",
-    desc: "View conversation metrics, team performance, SLA tracking, and booking analytics on the go. Instant access to operational data lets you spot bottlenecks and make decisions from anywhere.",
+    desc: "Conversation metrics, SLA tracking, and booking analytics on the go.",
   },
   {
     icon: Users,
     title: "Manage Teams from Anywhere",
-    desc: "Assign conversations, manage agent availability, and monitor team workload whether you are in the clinic, at home, or between branches. Mobile team management reduces downtime and increases responsiveness.",
+    desc: "Assign conversations and monitor team workload from any location.",
   },
   {
     icon: Sparkles,
     title: "AI Assistance in Your Pocket",
-    desc: "Draft replies, summarize long conversations, and get answer suggestions on mobile. Staff respond faster and more accurately, so patients feel heard even when your team is on the move.",
+    desc: "Draft replies, summarize conversations, and get suggestions on mobile.",
   },
   {
     icon: Bell,
     title: "Real-Time Notifications",
-    desc: "Push notifications for new conversations, escalations, and SLA warnings ensure no patient query goes unanswered. Faster response times improve satisfaction and convert more leads into appointments.",
+    desc: "Push alerts for new conversations, escalations, and SLA warnings.",
   },
   {
     icon: MapPin,
     title: "Full Platform Access, Anywhere",
-    desc: "Stay in sync whether you are in the clinic, at home, or between branches. Full Zavis access in your pocket means you can manage operations and reduce downtime from any location.",
+    desc: "Full Zavis access in your pocket from clinic, home, or on the move.",
   },
 ];
 
 export const mobileCapabilities = [
-  "Full dashboard with conversations, reports, and team management in your pocket",
-  "AI-powered drafts, summaries, and answer suggestions for faster responses anywhere",
-  "Real-time notifications so you never miss a patient inquiry or lose a lead",
-  "Stay in sync across clinic, home, or on the move with no operational gaps",
-  "Manage multiple branches and teams from one app with less downtime and more control",
-  "Quick actions: assign, label, resolve, and escalate on the go with no delays",
+  "Full dashboard with conversations, reports, and team management",
+  "AI-powered drafts and summaries for faster responses",
+  "Real-time notifications for every patient inquiry",
+  "Stay in sync across clinic, home, or on the move",
+  "Manage multiple branches from one app",
+  "Quick actions: assign, label, resolve, and escalate on the go",
 ];
 
 export const mobileHighlights = [
   {
     icon: Smartphone,
     title: "iOS & Android",
-    desc: "Native apps for both platforms, optimized for speed and battery life. Your team uses it without friction.",
+    desc: "Native apps optimized for speed and battery life.",
   },
   {
     icon: Wifi,
     title: "Offline Capable",
-    desc: "Queue messages when connectivity drops. Everything syncs when you are back online, so no conversations are lost and no updates are missed.",
+    desc: "Queue messages offline. Syncs when you are back online.",
   },
 ];

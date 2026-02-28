@@ -1,9 +1,11 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { LogoBar } from "@/app/components/LogoBar";
 import { Link } from "react-router";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import svgPaths from "@/imports/svg-w8pwpn6t1p";
 import { dentalFeatures as features, comparisonRows } from "@/data/dental";
+import { emrPartners } from "@/data/brand-partners";
 
 export function DentalPage() {
   return (
@@ -58,6 +60,13 @@ export function DentalPage() {
               </div>
             </div>
           </AnimatedSection>
+        </div>
+      </section>
+
+      {/* EMR Partners Logo Bar */}
+      <section className="px-4 sm:px-6 lg:px-8 pb-8">
+        <div className="max-w-[1200px] mx-auto">
+          <LogoBar logos={emrPartners} title="EMR Partners" />
         </div>
       </section>
 

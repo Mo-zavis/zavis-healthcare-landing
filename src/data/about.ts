@@ -10,42 +10,39 @@ export const values = [
   {
     icon: Heart,
     title: "Outcome-First",
-    desc: "Everything we build connects to a measurable result: reduced cost, increased revenue, or better patient experience. If a feature does not drive outcomes, it does not ship.",
+    desc: "Every feature connects to reduced cost, increased revenue, or better patient experience.",
   },
   {
     icon: Shield,
     title: "Trust & Compliance",
-    desc: "Healthcare-grade security, UAE-based storage, immutable audit trails, and consent management built into every feature. Compliance is part of the architecture, not an afterthought.",
+    desc: "Healthcare-grade security with UAE-based storage and immutable audit trails.",
   },
   {
     icon: Zap,
     title: "Speed to Value",
-    desc: "Working software on Day 3, not month 9. Daily releases tested on the floor. Your team sees results within the first week as scattered manual processes become a single automated workflow.",
+    desc: "Working software on Day 3. Your team sees results within the first week.",
   },
   {
     icon: Users,
     title: "Local Support",
-    desc: "Dedicated Success team based in the UAE. Onsite when needed, fast remote response, and structured training. One team to call for every question, from onboarding to optimization.",
+    desc: "Dedicated UAE-based Success team. Onsite when needed, fast remote response.",
   },
   {
     icon: Globe,
     title: "Multilingual",
-    desc: "Built for the Middle East with Arabic and English support in every AI agent, template, and interface. Every patient communicates in the language they are comfortable in.",
+    desc: "Arabic and English in every AI agent, template, and interface.",
   },
 ];
 
 export const supportFeatures = [
-  "Dedicated Success Manager with WhatsApp, email, and phone support",
+  "Dedicated Success Manager via WhatsApp, email, and phone",
   "Onsite visits for kickoff, go-live, and refreshers",
-  "Hypercare for the first month with priority response",
-  "Role-based training in Arabic and English (recordings and quick guides)",
-  "Train-the-trainer program for coordinators and clinic leads",
-  "Office hours for admins and weekly check-ins during rollout",
-  "Integration support with your EMR, with no middleware or consultants needed",
-  "Data migration assistance and validation playbooks",
-  "Monitoring and alerts with clear escalation paths",
-  "Quarterly business reviews and optimization plans",
-  "Feedback loop for feature requests and template packs",
+  "First-month hypercare with priority response",
+  "Role-based training in Arabic and English",
+  "Train-the-trainer program for clinic leads",
+  "Weekly check-ins during rollout",
+  "EMR integration support, no middleware needed",
+  "Data migration and validation assistance",
 ];
 
 export const complianceFeatures = [

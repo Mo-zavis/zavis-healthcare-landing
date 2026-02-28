@@ -3,6 +3,7 @@ import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components
 import { Link } from "react-router";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { channels, chatFeatures } from "@/data/chat";
+import { ChannelIconGrid } from "@/app/components/ChannelIconGrid";
 
 export function ChatPage() {
   return (
@@ -24,9 +25,7 @@ export function ChatPage() {
                 <span className="text-[#006828]">every channel</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-md mx-auto lg:mx-0 mb-8">
-                WhatsApp, Instagram, Facebook, LinkedIn, Snapchat, TikTok, web
-                chat, and website widget, all connected in a single patient
-                timeline with Google Ads and Meta lead forms auto-ingested.
+                Seven channels unified in a single patient timeline with Google Ads and Meta lead forms auto-ingested.
               </p>
               <Link
                 to="/contact"
@@ -52,23 +51,11 @@ export function ChatPage() {
 
       {/* Channels Bar */}
       <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
-        <AnimatedSection className="max-w-[1000px] mx-auto">
+        <AnimatedSection className="max-w-[900px] mx-auto">
           <p className="text-center font-['Geist',sans-serif] font-medium text-xs text-black/30 uppercase tracking-widest mb-6">
             Connected Channels
           </p>
-          <div className="flex flex-wrap justify-center gap-3">
-            {channels.map((ch) => (
-              <div
-                key={ch.name}
-                className="flex items-center gap-2 bg-white rounded-full px-4 py-2.5 border border-black/[0.06] hover:border-black/15 hover:shadow-sm transition-all"
-              >
-                <ch.icon className="w-4 h-4" style={{ color: ch.color }} />
-                <span className="font-['Geist',sans-serif] font-medium text-sm text-black/70">
-                  {ch.name}
-                </span>
-              </div>
-            ))}
-          </div>
+          <ChannelIconGrid channels={channels} />
         </AnimatedSection>
       </section>
 
@@ -80,9 +67,7 @@ export function ChatPage() {
               Multi-branch, multi-number. One unified view
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              Every patient interaction is captured with source attribution,
-              routed to the right team member, and resolved, with AI
-              assistance at every step.
+              Every interaction captured with source attribution, routed to the right team, and resolved with AI assistance.
             </p>
           </AnimatedSection>
 
@@ -119,11 +104,11 @@ export function ChatPage() {
               </h2>
               <div className="space-y-4">
                 {[
-                  { title: "Smart Summaries", desc: "AI condenses long patient conversations into quick, actionable briefs so coordinators get context instantly." },
-                  { title: "Drafted Replies", desc: "Context-aware responses ready for one-click sending, based on conversation history and patient profile." },
-                  { title: "Answer Suggestions", desc: "AI recommends the best reply based on patient intent, history, and your organization's protocols." },
-                  { title: "Automated Routing", desc: "Conversations are assigned to the right team member based on branch, department, language, and SLAs." },
-                  { title: "Team Efficiency Boost", desc: "Reduce average handle time and first-response time with AI working alongside every coordinator." },
+                  { title: "Smart Summaries", desc: "Long conversations condensed into actionable briefs for instant context." },
+                  { title: "Drafted Replies", desc: "Context-aware responses ready for one-click sending." },
+                  { title: "Answer Suggestions", desc: "Best reply recommended based on intent, history, and protocols." },
+                  { title: "Automated Routing", desc: "Assigned to the right person by branch, department, language, and SLA." },
+                  { title: "Team Efficiency Boost", desc: "Lower handle time and first-response time across every coordinator." },
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-white/60 mt-0.5 flex-shrink-0" />
@@ -161,8 +146,7 @@ export function ChatPage() {
               Ready to unify every patient conversation?
             </h2>
             <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8 max-w-md mx-auto">
-              See how Zavis brings WhatsApp, Instagram, Facebook, LinkedIn,
-              Snapchat, TikTok, web chat, and ad leads into one intelligent inbox.
+              See how Zavis brings every channel and ad lead into one intelligent inbox.
             </p>
             <Link
               to="/contact"

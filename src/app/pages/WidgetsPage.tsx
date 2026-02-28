@@ -3,6 +3,8 @@ import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { Link } from "react-router";
 import { ArrowRight } from "lucide-react";
 import { bookingWidgetFeatures, chatWidgetFeatures, widgetBenefits } from "@/data/widgets";
+import { ChannelIconGrid } from "@/app/components/ChannelIconGrid";
+import { channelPartners } from "@/data/brand-partners";
 
 export function WidgetsPage() {
   return (
@@ -22,9 +24,8 @@ export function WidgetsPage() {
                 <span className="text-[#006828]">booking engine</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto lg:mx-0 mb-8">
-                Embedded booking and chat widgets that connect to your EMR in
-                real time. Patients book, reschedule, and get answers without
-                leaving your site.
+                Embedded booking and chat widgets connected to your EMR in real
+                time. Patients self-serve without leaving your site.
               </p>
               <Link
                 to="/contact"
@@ -113,6 +114,20 @@ export function WidgetsPage() {
               </div>
             </AnimatedSection>
           </div>
+        </div>
+      </section>
+
+      {/* Widget Channels */}
+      <section className="px-4 sm:px-6 lg:px-8 pb-8">
+        <div className="max-w-[1200px] mx-auto">
+          <AnimatedSection className="text-center mb-6">
+            <p className="font-['Geist',sans-serif] font-medium text-xs uppercase tracking-widest text-black/40">
+              Continue conversations on any channel
+            </p>
+          </AnimatedSection>
+          <AnimatedSection>
+            <ChannelIconGrid channels={channelPartners.slice(0, 4)} />
+          </AnimatedSection>
         </div>
       </section>
 

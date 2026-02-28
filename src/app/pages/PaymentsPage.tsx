@@ -1,7 +1,10 @@
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { Link } from "react-router";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Stethoscope, Link2, MessageSquare, CreditCard, CheckCircle2 } from "lucide-react";
 import { paymentFeatures, paymentWorkflow, paymentStats } from "@/data/payments";
+import { LogoBar } from "@/app/components/LogoBar";
+import { VisualFlow } from "@/app/components/VisualFlow";
+import { paymentPartners } from "@/data/brand-partners";
 
 export function PaymentsPage() {
   return (
@@ -25,9 +28,8 @@ export function PaymentsPage() {
           </AnimatedSection>
           <AnimatedSection delay={0.2}>
             <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto mb-8">
-              Generate and send payment links directly in chat. EMR-linked
-              invoicing, automated reminders, and full revenue attribution
-              from ad click to collected payment.
+              Payment links in chat, EMR-linked invoicing, and full revenue
+              attribution from ad click to collected payment.
             </p>
           </AnimatedSection>
           <AnimatedSection delay={0.3}>
@@ -64,6 +66,15 @@ export function PaymentsPage() {
         </div>
       </section>
 
+      {/* Payment Partner */}
+      <section className="px-4 sm:px-6 lg:px-8 pb-8">
+        <div className="max-w-[1200px] mx-auto">
+          <AnimatedSection>
+            <LogoBar logos={paymentPartners} title="Payment Processing" />
+          </AnimatedSection>
+        </div>
+      </section>
+
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-12 lg:mb-16">
@@ -71,8 +82,7 @@ export function PaymentsPage() {
               Payment features built for healthcare
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              Secure, compliant payment collection that fits naturally into
-              your patient communication workflow.
+              Secure, compliant collection that fits into your communication workflow.
             </p>
           </AnimatedSection>
 
@@ -103,9 +113,20 @@ export function PaymentsPage() {
               How payment collection works
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-white/50 max-w-[480px] mx-auto">
-              From appointment to collected revenue. Every step connected
-              and tracked automatically.
+              From appointment to collected revenue, every step tracked.
             </p>
+          </AnimatedSection>
+
+          <AnimatedSection className="mb-10">
+            <VisualFlow
+              steps={[
+                { icon: Stethoscope, label: "Appointment" },
+                { icon: Link2, label: "Generate Link" },
+                { icon: MessageSquare, label: "Send in Chat" },
+                { icon: CreditCard, label: "Patient Pays" },
+                { icon: CheckCircle2, label: "Synced" },
+              ]}
+            />
           </AnimatedSection>
 
           <StaggerContainer className="relative">

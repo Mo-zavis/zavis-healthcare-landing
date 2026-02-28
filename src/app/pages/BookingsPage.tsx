@@ -10,8 +10,15 @@ import {
   Bell,
   Users,
   FileText,
+  Smartphone,
+  MessageSquare,
+  UserPlus,
+  Database,
 } from "lucide-react";
 import { coordinatorSteps, aiSteps, bookingFlowSteps } from "@/data/bookings";
+import { LogoBar } from "@/app/components/LogoBar";
+import { VisualFlow } from "@/app/components/VisualFlow";
+import { emrPartners } from "@/data/brand-partners";
 
 export function BookingsPage() {
   return (
@@ -33,10 +40,7 @@ export function BookingsPage() {
                 <span className="text-[#006828]">bookings</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-md mx-auto lg:mx-0 mb-8">
-                Two booking flows, one platform: coordinators filter live EMR
-                slots and confirm with MRN matching, or AI agents offer best
-                slots based on patient intent with one-tap confirmation and
-                automatic EMR writeback.
+                Coordinators filter live EMR slots with MRN matching, or AI agents offer best slots with one-tap confirmation and EMR writeback.
               </p>
               <Link
                 to="/contact"
@@ -60,6 +64,13 @@ export function BookingsPage() {
         </div>
       </section>
 
+      {/* EMR Partners */}
+      <section className="py-10 lg:py-14 px-4 sm:px-6 lg:px-8">
+        <AnimatedSection className="max-w-[600px] mx-auto">
+          <LogoBar logos={emrPartners} title="Syncs with your EMR" />
+        </AnimatedSection>
+      </section>
+
       {/* Booking Features */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
@@ -68,20 +79,18 @@ export function BookingsPage() {
               Live EMR schedules with conflict protection
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              Filter by doctor, department, service, and branch. One-click
-              create, reschedule, or cancel with reason codes. Full two-way
-              EMR writeback and status parity.
+              Filter by doctor, department, service, and branch. One-click create, reschedule, or cancel with full two-way EMR writeback.
             </p>
           </AnimatedSection>
 
           <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
-              { icon: CalendarCheck, title: "Live EMR Schedules", desc: "Real-time availability by doctor, department, service, and branch with conflict protection." },
-              { icon: RefreshCw, title: "One-Click Create/Reschedule/Cancel", desc: "Full two-way writeback with reason codes for every change and conflict detection." },
-              { icon: Users, title: "MRN Matching", desc: "Phone and MRN matching prevents duplicate patients across systems automatically." },
-              { icon: Clock, title: "Status Parity with EMR", desc: "Zavis coordinators and front desk see the same appointment truth, in real time." },
-              { icon: Bell, title: "WhatsApp Confirmations & Reminders", desc: "Confirmations and reminders sent from the same conversation thread automatically." },
-              { icon: FileText, title: "Patient Profile with History", desc: "Contact 360 with booking history, preferences, and MRN visible during scheduling." },
+              { icon: CalendarCheck, title: "Live EMR Schedules", desc: "Real-time availability by doctor, department, service, and branch." },
+              { icon: RefreshCw, title: "One-Click Create/Reschedule/Cancel", desc: "Two-way writeback with reason codes and conflict detection." },
+              { icon: Users, title: "MRN Matching", desc: "Phone and MRN matching prevents duplicate patients automatically." },
+              { icon: Clock, title: "Status Parity with EMR", desc: "Coordinators and front desk see the same truth in real time." },
+              { icon: Bell, title: "WhatsApp Confirmations & Reminders", desc: "Sent from the same conversation thread automatically." },
+              { icon: FileText, title: "Patient Profile with History", desc: "Booking history, preferences, and MRN visible during scheduling." },
             ].map((f, i) => (
               <StaggerItem key={i}>
                 <div className="bg-white rounded-2xl p-6 border border-black/[0.06] hover:shadow-card hover:border-[#006828]/15 hover:-translate-y-0.5 transition-all duration-300 h-full">
@@ -151,10 +160,18 @@ export function BookingsPage() {
             <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-black tracking-tight mb-4 max-w-2xl mx-auto">
               From ad click to booked appointment
             </h2>
-            <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[480px] mx-auto">
-              The entire journey from ad impression to confirmed booking
-              happens seamlessly inside Zavis.
-            </p>
+          </AnimatedSection>
+
+          <AnimatedSection className="mb-10">
+            <VisualFlow
+              steps={[
+                { icon: Smartphone, label: "Ad click" },
+                { icon: MessageSquare, label: "WhatsApp chat" },
+                { icon: UserPlus, label: "Lead created" },
+                { icon: CalendarCheck, label: "AI books" },
+                { icon: Database, label: "EMR synced" },
+              ]}
+            />
           </AnimatedSection>
 
           <StaggerContainer className="space-y-3">

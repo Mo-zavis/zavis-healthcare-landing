@@ -1,8 +1,9 @@
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { Link } from "react-router";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, FileText, Brain, FlaskConical, Rocket } from "lucide-react";
 import { captainFeatures, captainCapabilities } from "@/data/captain";
+import { VisualFlow } from "@/app/components/VisualFlow";
 
 export function CaptainPage() {
   return (
@@ -22,9 +23,8 @@ export function CaptainPage() {
                 <span className="text-[#006828]">your brand</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto lg:mx-0 mb-8">
-                Auto-generate FAQs from resolved conversations, upload documents
-                for deep training, and test everything in the playground before
-                going live.
+                Auto-generate FAQs, upload documents for training, and test
+                everything in the playground before going live.
               </p>
               <Link
                 to="/contact"
@@ -55,8 +55,7 @@ export function CaptainPage() {
               Everything you need to train your AI
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              From FAQ generation to document ingestion, Captain gives you
-              full control over what your AI knows and how it responds.
+              Full control over what your AI knows and how it responds.
             </p>
           </AnimatedSection>
 
@@ -80,6 +79,22 @@ export function CaptainPage() {
         </div>
       </section>
 
+      {/* Training Flow */}
+      <section className="px-4 sm:px-6 lg:px-8 pb-8">
+        <div className="max-w-[1200px] mx-auto">
+          <AnimatedSection>
+            <VisualFlow
+              steps={[
+                { icon: FileText, label: "Upload Docs" },
+                { icon: Brain, label: "Captain Learns" },
+                { icon: FlaskConical, label: "Test in Playground" },
+                { icon: Rocket, label: "Deploy Live" },
+              ]}
+            />
+          </AnimatedSection>
+        </div>
+      </section>
+
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-[#1c1c1c] to-[#111]">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="text-center mb-12">
@@ -87,8 +102,7 @@ export function CaptainPage() {
               How Captain learns
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-white/50 max-w-[480px] mx-auto">
-              Advanced capabilities that make your AI Agent smarter, safer, and
-              more helpful with every interaction.
+              Capabilities that make your AI Agent smarter and safer with every interaction.
             </p>
           </AnimatedSection>
 

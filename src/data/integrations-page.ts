@@ -14,38 +14,38 @@ import {
 export const integrationCategories = [
   {
     title: "Communication Channels",
-    desc: "Connect every patient touchpoint into one inbox. Unified routing ensures no duplicate staffing and no leads lost between disconnected tools.",
+    desc: "Every patient touchpoint in one inbox with unified routing.",
     items: [
-      { name: "WhatsApp Business API", desc: "Official API integration with template management" },
-      { name: "Instagram DMs", desc: "Direct messages from your business profile" },
-      { name: "Facebook Messenger", desc: "Page messages with full conversation history" },
-      { name: "LinkedIn Messages", desc: "Professional network patient communication" },
+      { name: "WhatsApp Business API", desc: "Official API with template management" },
+      { name: "Instagram DMs", desc: "Direct messages from your profile" },
+      { name: "Facebook Messenger", desc: "Page messages with full history" },
+      { name: "LinkedIn Messages", desc: "Professional network messaging" },
       { name: "Snapchat", desc: "Snap-based patient outreach" },
-      { name: "TikTok Lead Forms", desc: "Capture leads from TikTok campaigns" },
-      { name: "SMS (Twilio)", desc: "Two-way SMS with template support" },
-      { name: "Email", desc: "Email conversations in the same timeline" },
-      { name: "Website Live Chat", desc: "Embedded chat widget for your site" },
+      { name: "TikTok Lead Forms", desc: "Capture leads from campaigns" },
+      { name: "SMS (Twilio)", desc: "Two-way SMS with templates" },
+      { name: "Email", desc: "Email in the same timeline" },
+      { name: "Website Live Chat", desc: "Embedded chat for your site" },
     ],
   },
   {
     title: "Healthcare Systems",
-    desc: "Two-way EMR sync eliminates double entry, reduces errors, and gives your team one source of truth for every patient interaction.",
+    desc: "Two-way EMR sync eliminates double entry and data errors.",
     items: [
-      { name: "EMR / PMS Integration", desc: "Live schedules, booking writeback, and MRN matching with zero double entry" },
-      { name: "Lab & Imaging Systems", desc: "Order tracking and result notifications that inform patients automatically" },
-      { name: "Billing & Invoicing", desc: "Payment link generation and revenue tracking with every dirham attributed to its source" },
-      { name: "Pharmacy Systems", desc: "Prescription notifications and refill reminders that drive better adherence and more visits" },
+      { name: "EMR / PMS Integration", desc: "Live schedules and booking writeback" },
+      { name: "Lab & Imaging Systems", desc: "Order tracking and result notifications" },
+      { name: "Billing & Invoicing", desc: "Payment links with revenue attribution" },
+      { name: "Pharmacy Systems", desc: "Prescription and refill reminders" },
     ],
   },
   {
     title: "Ad & Marketing Platforms",
-    desc: "Full attribution from click to revenue. Trace every booking back to its campaign, keyword, and channel so you know exactly what drives results.",
+    desc: "Full attribution from ad click to collected revenue.",
     items: [
-      { name: "Google Ads", desc: "Lead forms, GCLID tracking, conversion events" },
-      { name: "Meta Ads (Facebook & Instagram)", desc: "Lead forms, FBCLID, Click-to-WhatsApp (CTWA)" },
+      { name: "Google Ads", desc: "Lead forms and GCLID tracking" },
+      { name: "Meta Ads (Facebook & Instagram)", desc: "Lead forms and CTWA support" },
       { name: "LinkedIn Ads", desc: "Lead form auto-ingestion" },
-      { name: "Snapchat Ads", desc: "Lead form capture with attribution" },
-      { name: "TikTok Ads", desc: "Lead form integration and tracking" },
+      { name: "Snapchat Ads", desc: "Lead capture with attribution" },
+      { name: "TikTok Ads", desc: "Lead form integration" },
     ],
   },
 ];
@@ -54,32 +54,32 @@ export const nativeIntegrations = [
   {
     icon: Webhook,
     title: "Webhooks",
-    desc: "Real-time event notifications to your systems. Subscribe to conversation, contact, and booking events with no middleware needed, lowering integration cost.",
+    desc: "Real-time event notifications with no middleware needed.",
   },
   {
     icon: LayoutDashboard,
     title: "Dashboard Apps",
-    desc: "Embed custom applications that display patient information, orders, or payment history directly in Zavis. One screen for everything eliminates tab-switching and context loss.",
+    desc: "Embed custom apps displaying patient data directly in Zavis.",
   },
   {
     icon: Bot,
     title: "OpenAI",
-    desc: "Power reply suggestions, message rephrasing, smart summaries, and label classification. Staff respond faster and more accurately, improving patient experience with less effort.",
+    desc: "Reply suggestions, rephrasing, summaries, and smart labels.",
   },
   {
     icon: MessageSquare,
     title: "Dialogflow",
-    desc: "Build custom chatbot flows and integrate them into your Zavis inbox. Structured conversation handling for complex workflows reduces manual triage and speeds up resolution.",
+    desc: "Custom chatbot flows integrated into your Zavis inbox.",
   },
   {
     icon: Languages,
     title: "Google Translate",
-    desc: "Real-time message translation lets agents respond in their language while patients receive messages in theirs. Every patient communicates comfortably with no language barriers.",
+    desc: "Real-time message translation across any language pair.",
   },
   {
     icon: Video,
     title: "Dyte Video",
-    desc: "Start video and voice calls directly from Zavis conversations. In-platform telehealth appointments reduce no-shows and offer more flexible care delivery.",
+    desc: "Video and voice calls directly from Zavis conversations.",
   },
 ];
 
@@ -87,21 +87,21 @@ export const integrationHighlights = [
   {
     icon: Stethoscope,
     title: "EMR Writeback",
-    desc: "Every booking, cancellation, and reschedule syncs bidirectionally with your EMR in real time. Zero double entry means fewer errors, less admin time, and one source of truth.",
+    desc: "Bidirectional sync with zero double entry.",
   },
   {
     icon: Megaphone,
     title: "Ad Attribution",
-    desc: "UTM, campaign, ad set, keyword, GCLID, and FBCLID preserved from click through to revenue. Full attribution from ad spend to collected payment ensures every marketing dirham is accountable.",
+    desc: "Full click-to-revenue tracking across all campaigns.",
   },
   {
     icon: CreditCard,
     title: "Payment Systems",
-    desc: "Generate and track payment links with revenue attributed to source, campaign, and service. Automated reminders reduce unpaid invoices and accelerate collection cycles.",
+    desc: "In-chat payment links with revenue attribution.",
   },
   {
     icon: Smartphone,
     title: "API-First Platform",
-    desc: "RESTful API for custom integrations. Build workflows that connect Zavis to any system directly, with no middleware vendors or consultants needed, keeping total integration cost low.",
+    desc: "RESTful API for custom integrations, no middleware.",
   },
 ];

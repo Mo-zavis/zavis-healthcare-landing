@@ -3,6 +3,8 @@ import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { crmFeatures, patient360Features, revenueFeatures } from "@/data/crm";
+import { ChannelIconGrid } from "@/app/components/ChannelIconGrid";
+import { channelPartners } from "@/data/brand-partners";
 
 export function CRMPage() {
   return (
@@ -24,10 +26,7 @@ export function CRMPage() {
                 <span className="text-[#006828]">built in</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-md mx-auto lg:mx-0 mb-8">
-                Automatic lead capture from every channel and ad platform.
-                Auto-enrichment, auto-segmentation, and auto-routing to the
-                right coordinator, with full pipeline tracking from first
-                inquiry to reactivation.
+                Automatic lead capture, enrichment, segmentation, and routing with full pipeline tracking from inquiry to reactivation.
               </p>
               <Link
                 to="/contact"
@@ -74,6 +73,16 @@ export function CRMPage() {
         </div>
       </section>
 
+      {/* Lead Capture Channels */}
+      <section className="py-10 lg:py-14 px-4 sm:px-6 lg:px-8">
+        <AnimatedSection className="max-w-[900px] mx-auto">
+          <p className="text-center font-['Geist',sans-serif] font-medium text-xs text-black/30 uppercase tracking-widest mb-6">
+            Leads captured from every channel
+          </p>
+          <ChannelIconGrid channels={channelPartners} />
+        </AnimatedSection>
+      </section>
+
       {/* Patient 360 */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
@@ -82,8 +91,7 @@ export function CRMPage() {
               One patient record, every interaction
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              Chat + calls + bookings + invoices + tasks on one timeline. Auto-capture
-              from CTWA, TikTok, Meta, and Google lead forms with full attribution.
+              Chat, calls, bookings, invoices, and tasks on one timeline with full attribution from every source.
             </p>
           </AnimatedSection>
 
@@ -114,8 +122,7 @@ export function CRMPage() {
             CRM stages, auto-tracked by triggers
           </h3>
           <p className="font-['Geist',sans-serif] font-medium text-sm text-black/40 text-center mb-8 max-w-[500px] mx-auto">
-            Stage moves triggered by replies, call outcomes, booking created,
-            payment link clicked, and visit status changes.
+            Stages auto-advance on replies, call outcomes, bookings, payments, and visit changes.
           </p>
           <div className="flex flex-wrap justify-center gap-2 sm:gap-3">
             {[
@@ -158,9 +165,7 @@ export function CRMPage() {
                 Revenue visibility, built in
               </h2>
               <p className="font-['Geist',sans-serif] font-medium text-sm text-white/70 mb-6 leading-relaxed">
-                Track revenue, collections, and outstanding balances, synced
-                with your EMR, so ops and leadership have one shared source of
-                truth.
+                Revenue, collections, and outstanding balances synced with your EMR in one shared source of truth.
               </p>
               <div className="space-y-2.5">
                 {revenueFeatures.map((f, i) => (

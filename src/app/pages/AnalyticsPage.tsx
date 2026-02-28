@@ -3,6 +3,8 @@ import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { reportCategories, appointmentMetrics, adsToRevenue, mockStats } from "@/data/analytics";
+import { LogoBar } from "@/app/components/LogoBar";
+import { adPlatforms } from "@/data/brand-partners";
 
 export function AnalyticsPage() {
   return (
@@ -24,9 +26,7 @@ export function AnalyticsPage() {
                 <span className="text-[#006828]">click to revenue</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-md mx-auto lg:mx-0 mb-8">
-                Funnel-to-revenue reporting by channel, clinic, doctor, and
-                service. Every data point connected from first touch to collected
-                revenue.
+                Funnel-to-revenue reporting by channel, clinic, doctor, and service, from first touch to collection.
               </p>
               <Link
                 to="/contact"
@@ -128,9 +128,7 @@ export function AnalyticsPage() {
                 Appointment analytics: demand, utilization, and leakage
               </h2>
               <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 mb-6 leading-relaxed">
-                Zavis syncs bookings from your EMR and surfaces doctor occupancy
-                heatmaps, peak hour analysis, and leakage tracking by source,
-                service, and doctor.
+                Doctor occupancy heatmaps, peak hour analysis, and leakage tracking synced from your EMR.
               </p>
               <div className="space-y-2.5">
                 {appointmentMetrics.map((m, i) => (
@@ -157,6 +155,13 @@ export function AnalyticsPage() {
         </div>
       </section>
 
+      {/* Ad Platform Attribution */}
+      <section className="py-10 lg:py-14 px-4 sm:px-6 lg:px-8">
+        <AnimatedSection className="max-w-[500px] mx-auto">
+          <LogoBar logos={adPlatforms} title="Attribution from every platform" />
+        </AnimatedSection>
+      </section>
+
       {/* Ads to Revenue */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-[#006828]">
         <div className="max-w-[1200px] mx-auto">
@@ -165,8 +170,7 @@ export function AnalyticsPage() {
               Ads-to-Revenue: full funnel attribution
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-white/70 max-w-[480px] mx-auto">
-              Connect Google Ads, Meta, LinkedIn, and Snapchat. Track click to
-              lead to qualified to booking to revenue with campaign ROI.
+              Track click to lead to booking to revenue with full campaign ROI across every ad platform.
             </p>
           </AnimatedSection>
 

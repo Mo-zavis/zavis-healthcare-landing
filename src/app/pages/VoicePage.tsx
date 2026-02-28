@@ -12,6 +12,8 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { ctiFeatures, coordinatorSteps, aiAssistSteps } from "@/data/voice";
+import { LogoBar } from "@/app/components/LogoBar";
+import { telephonyPartners } from "@/data/brand-partners";
 
 export function VoicePage() {
   return (
@@ -33,10 +35,7 @@ export function VoicePage() {
                 <span className="text-[#006828]">healthcare</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-md mx-auto lg:mx-0 mb-8">
-                Screen pop with patient profile and open tasks on every call.
-                Click-to-call from any thread, book into your EMR with live
-                schedules, and capture recordings in the same conversation
-                timeline.
+                Screen pop with patient profile on every call. Click-to-call, book into your EMR, and capture recordings in one timeline.
               </p>
               <Link
                 to="/contact"
@@ -96,9 +95,7 @@ export function VoicePage() {
               Native CTI controls, built into Zavis
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[500px] mx-auto">
-              Answer, hold, mute, transfer, conference, and wrap codes. No
-              third-party softphone required. Map call queues to clinics and
-              departments for routing and reporting.
+              Full call controls with no third-party softphone. Map queues to clinics for routing and reporting.
             </p>
           </AnimatedSection>
 
@@ -171,17 +168,16 @@ export function VoicePage() {
               AI assist on every call
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[480px] mx-auto">
-              Real-time transcripts, auto summaries, live translation, and
-              sentiment analysis, built into every call.
+              Transcripts, summaries, translation, and sentiment analysis built into every call.
             </p>
           </AnimatedSection>
 
           <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { label: "Real-time transcript", icon: Mic, desc: "Every word captured live as the call happens, with smart prompts for coordinators" },
-              { label: "Auto summary", icon: CheckCircle2, desc: "Key points, outcomes, and next steps extracted automatically after each call" },
-              { label: "Live translation", icon: Phone, desc: "Bilingual handling with on-the-fly Arabic-English translation during the call" },
-              { label: "Sentiment analysis (Beta)", icon: Volume2, desc: "Intent polarity, confidence score, and coach prompts saved to the timeline" },
+              { label: "Real-time transcript", icon: Mic, desc: "Every word captured live with smart prompts" },
+              { label: "Auto summary", icon: CheckCircle2, desc: "Key points and next steps extracted after each call" },
+              { label: "Live translation", icon: Phone, desc: "On-the-fly Arabic-English translation" },
+              { label: "Sentiment analysis (Beta)", icon: Volume2, desc: "Intent polarity and confidence scores on timeline" },
             ].map((item, i) => (
               <StaggerItem key={i}>
                 <div className="bg-white rounded-xl p-5 border border-black/[0.06] text-center hover:shadow-card hover:-translate-y-0.5 transition-all duration-300">
@@ -197,15 +193,10 @@ export function VoicePage() {
         </div>
       </section>
 
-      {/* Integration callout */}
+      {/* Telephony Partners */}
       <AnimatedSection className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[800px] mx-auto">
-          <div className="bg-white rounded-2xl p-6 sm:p-8 border border-black/[0.06] text-center">
-            <p className="font-['Geist',sans-serif] font-medium text-sm text-black/50 leading-relaxed">
-              <span className="text-black font-semibold">Already using Avaya, Twilio, or another telephony provider?</span>{" "}
-              Zavis supports hybrid setups. Keep your existing infrastructure while adding screen pop, AI transcription, sentiment analysis, and one-click booking on top.
-            </p>
-          </div>
+          <LogoBar logos={telephonyPartners} title="Works with your telephony provider" />
         </div>
       </AnimatedSection>
 

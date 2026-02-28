@@ -3,7 +3,10 @@ import { Link } from "react-router";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { Timeline } from "@/app/components/Timeline";
+import { LogoBar } from "@/app/components/LogoBar";
+import { IntegrationHub } from "@/app/components/IntegrationHub";
 import { homeTabs, homeTabContent, platformPillars } from "@/data/home";
+import { emrPartners, channelPartners, allIntegrationPartners } from "@/data/brand-partners";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 
 export function HomePage() {
@@ -114,6 +117,16 @@ export function HomePage() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Integration Logo Bar */}
+      <section className="px-4 sm:px-6 lg:px-8 pb-12">
+        <div className="max-w-[1200px] mx-auto">
+          <LogoBar
+            logos={[...channelPartners.slice(0, 5), ...emrPartners.slice(0, 3)]}
+            title="Trusted integrations"
+          />
         </div>
       </section>
 
@@ -261,12 +274,18 @@ export function HomePage() {
                   ))}
                 </div>
               </div>
-              <div className="lg:w-[50%] bg-gradient-to-br from-[#f8f9f4] to-[#f0f2ec] overflow-hidden border-t lg:border-t-0 lg:border-l border-black/[0.06]">
-                <ImageWithFallback
-                  src={homeTabContent[activeTab].image}
-                  alt={homeTabContent[activeTab].imageAlt}
-                  className="w-full h-full object-cover min-h-[240px] sm:min-h-[300px]"
-                />
+              <div className="lg:w-[50%] bg-gradient-to-br from-[#f8f9f4] to-[#f0f2ec] overflow-hidden border-t lg:border-t-0 lg:border-l border-black/[0.06] flex items-center justify-center">
+                {activeTab === 4 ? (
+                  <div className="p-6 sm:p-8 w-full">
+                    <IntegrationHub partners={allIntegrationPartners} />
+                  </div>
+                ) : (
+                  <ImageWithFallback
+                    src={homeTabContent[activeTab].image}
+                    alt={homeTabContent[activeTab].imageAlt}
+                    className="w-full h-full object-cover min-h-[240px] sm:min-h-[300px]"
+                  />
+                )}
               </div>
             </div>
           </div>

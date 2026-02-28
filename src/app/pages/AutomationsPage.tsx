@@ -1,8 +1,9 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { Link } from "react-router";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
-import { CheckCircle2, ArrowRight } from "lucide-react";
+import { CheckCircle2, ArrowRight, Zap, Search, Send, BarChart3 } from "lucide-react";
 import { automationCategories, useCases } from "@/data/automations";
+import { VisualFlow } from "@/app/components/VisualFlow";
 
 export function AutomationsPage() {
   return (
@@ -27,9 +28,7 @@ export function AutomationsPage() {
           </AnimatedSection>
           <AnimatedSection delay={0.2}>
             <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[560px] mx-auto mb-8">
-              Booking lifecycle, missed-call recovery, post-visit follow-ups,
-              after-care reactivation, and personalized campaigns, all
-              triggered automatically with full EMR writeback.
+              Booking lifecycle, missed-call recovery, follow-ups, reactivation, and campaigns triggered automatically with EMR writeback.
             </p>
           </AnimatedSection>
           <AnimatedSection delay={0.3}>
@@ -57,6 +56,23 @@ export function AutomationsPage() {
           </div>
         </div>
       </AnimatedSection>
+
+      {/* Automation Flow */}
+      <section className="py-10 lg:py-14 px-4 sm:px-6 lg:px-8">
+        <AnimatedSection className="max-w-[900px] mx-auto text-center">
+          <p className="font-['Geist',sans-serif] font-medium text-xs text-black/30 uppercase tracking-widest mb-6">
+            How every automation works
+          </p>
+          <VisualFlow
+            steps={[
+              { icon: Zap, label: "Trigger fires" },
+              { icon: Search, label: "Condition checked" },
+              { icon: Send, label: "Action executed" },
+              { icon: BarChart3, label: "Result tracked" },
+            ]}
+          />
+        </AnimatedSection>
+      </section>
 
       {/* Automation Categories */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">

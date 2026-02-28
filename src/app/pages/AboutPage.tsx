@@ -24,9 +24,8 @@ export function AboutPage() {
                 <span className="text-[#006828]">from day one</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-md mx-auto lg:mx-0 mb-6">
-                One timeline for every patient conversation, call, booking, and
-                outcome, connected to your systems. Built for healthcare
-                operations at scale.
+                One timeline for every conversation, booking, and outcome.
+                Connected to your systems, built for scale.
               </p>
               <div className="flex items-center gap-2 justify-center lg:justify-start">
                 <MapPin className="w-4 h-4 text-[#006828]" />
@@ -56,10 +55,8 @@ export function AboutPage() {
             Our Mission
           </h2>
           <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed">
-            Healthcare organizations lose patients to slow responses, fragmented
-            communication, and disconnected systems. We believe every patient
-            deserves instant, intelligent engagement across every channel,
-            and every healthcare team deserves tools that actually work together.
+            Every patient deserves instant, intelligent engagement across
+            every channel. Every healthcare team deserves tools that work together.
           </p>
         </AnimatedSection>
       </section>
@@ -141,9 +138,8 @@ export function AboutPage() {
                 Local, hands-on support
               </h2>
               <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 mb-6 leading-relaxed">
-                A dedicated Success team based in the UAE. Onsite when
-                needed, fast remote response, and structured training for your
-                entire team.
+                Dedicated UAE-based Success team. Onsite when needed, structured
+                training for your entire team.
               </p>
               <div className="space-y-2.5">
                 {supportFeatures.map((f, i) => (
