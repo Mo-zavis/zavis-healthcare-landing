@@ -17,12 +17,12 @@ const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
  * @param {string} prompt - Text description of the image to generate
  * @param {string} filename - Output filename (without extension)
  * @param {object} options
- * @param {"gemini-2.5-flash-image"|"gemini-3-pro-image-preview"} options.model
+ * @param {"gemini-3.1-flash-image-preview"|"gemini-3-pro-image-preview"|"gemini-2.5-flash-image"} options.model
  * @param {"1:1"|"2:3"|"3:2"|"3:4"|"4:3"|"4:5"|"5:4"|"9:16"|"16:9"|"21:9"} options.aspectRatio
  */
 export async function generateImage(prompt, filename, options = {}) {
   const {
-    model = "gemini-2.5-flash-image",
+    model = "gemini-3.1-flash-image-preview",
     aspectRatio = "16:9",
   } = options;
 
