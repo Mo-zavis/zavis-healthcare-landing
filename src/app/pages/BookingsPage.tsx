@@ -93,7 +93,7 @@ export function BookingsPage() {
               { icon: FileText, title: "Patient Profile with History", desc: "Booking history, preferences, and MRN visible during scheduling." },
             ].map((f, i) => (
               <StaggerItem key={i}>
-                <div className="bg-white rounded-2xl p-6 border border-black/[0.06] hover:shadow-card hover:border-[#006828]/15 hover:-translate-y-0.5 transition-all duration-300 h-full">
+                <div className="bg-white rounded-2xl p-6 border border-black/[0.06] hover:shadow-card hover:border-[#006828]/15 transition-all duration-300 h-full">
                   <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#006828]/10 to-[#006828]/5 flex items-center justify-center mb-3">
                     <f.icon className="w-5 h-5 text-[#006828]" />
                   </div>

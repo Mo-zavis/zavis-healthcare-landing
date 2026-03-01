@@ -1,4 +1,8 @@
 import { type FC, useState, useEffect, useRef } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 interface HubPartner {
   icon: FC<{ className?: string }>;
@@ -10,12 +14,6 @@ interface IntegrationHubProps {
   partners: HubPartner[];
   className?: string;
 }
-
-const DASH_FLOW_KEYFRAMES = `
-@keyframes dashFlow {
-  to { stroke-dashoffset: -20; }
-}
-`;
 
 export function IntegrationHub({ partners, className = "" }: IntegrationHubProps) {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -33,6 +31,104 @@ export function IntegrationHub({ partners, className = "" }: IntegrationHubProps
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
+  // GSAP animations: dash flow + scroll-triggered entrance
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+
+    // Wait one frame for SVG to render with correct size
+    const rafId = requestAnimationFrame(() => {
+      const lines = container.querySelectorAll<SVGLineElement>("[data-hub-line]");
+      const centerCircle = container.querySelector<SVGCircleElement>("[data-hub-center]");
+      const centerText = container.querySelector<SVGTextElement>("[data-hub-center-text]");
+      const partnerGroups = container.querySelectorAll<SVGGElement>("[data-hub-partner]");
+
+      const tweens: gsap.core.Tween[] = [];
+      let tl: gsap.core.Timeline | null = null;
+
+      // Animate dashed line strokeDashoffset continuously
+      if (lines.length) {
+        lines.forEach((line) => {
+          const tween = gsap.to(line, {
+            strokeDashoffset: -20,
+            repeat: -1,
+            ease: "none",
+            duration: 1.5,
+          });
+          tweens.push(tween);
+        });
+      }
+
+      // Scroll-triggered entrance timeline
+      if (centerCircle && partnerGroups.length) {
+        // Set initial states
+        gsap.set(centerCircle, { transformOrigin: "center center", scale: 0 });
+        if (centerText) {
+          gsap.set(centerText, { opacity: 0 });
+        }
+        gsap.set(partnerGroups, { transformOrigin: "center center", opacity: 0, scale: 0 });
+        gsap.set(lines, { opacity: 0 });
+
+        tl = gsap.timeline({
+          scrollTrigger: {
+            trigger: container,
+            start: "top 85%",
+            toggleActions: "play none none none",
+          },
+        });
+
+        // Step 1: Scale in center circle
+        tl.to(centerCircle, {
+          scale: 1,
+          duration: 0.5,
+          ease: "back.out(1.4)",
+        });
+
+        // Step 2: Fade in center text
+        if (centerText) {
+          tl.to(centerText, {
+            opacity: 1,
+            duration: 0.3,
+            ease: "power2.out",
+          }, "-=0.2");
+        }
+
+        // Step 3: Fade in connection lines
+        tl.to(lines, {
+          opacity: 1,
+          duration: 0.3,
+          stagger: 0.04,
+          ease: "power2.out",
+        }, "-=0.1");
+
+        // Step 4: Stagger partner nodes in
+        tl.to(partnerGroups, {
+          opacity: 1,
+          scale: 1,
+          duration: 0.5,
+          stagger: 0.08,
+          ease: "back.out(1.2)",
+        }, "-=0.15");
+      }
+
+      // Store cleanup refs on the container element
+      (container as any).__gsapCleanup = { tweens, tl };
+    });
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      const cleanup = (container as any).__gsapCleanup;
+      if (cleanup) {
+        cleanup.tweens?.forEach((t: gsap.core.Tween) => t.kill());
+        if (cleanup.tl) {
+          cleanup.tl.scrollTrigger?.kill();
+          cleanup.tl.kill();
+        }
+        delete (container as any).__gsapCleanup;
+      }
+    };
+  }, [size, partners]);
+
   const center = size / 2;
   const radius = size < 360 ? size * 0.32 : size * 0.35;
   const partnerCircleRadius = size < 360 ? 22 : 28;
@@ -42,7 +138,6 @@ export function IntegrationHub({ partners, className = "" }: IntegrationHubProps
 
   return (
     <div ref={containerRef} className={`relative w-full max-w-[480px] mx-auto ${className}`}>
-      <style>{DASH_FLOW_KEYFRAMES}</style>
       <svg
         viewBox={`0 0 ${size} ${size}`}
         width={size}
@@ -57,6 +152,7 @@ export function IntegrationHub({ partners, className = "" }: IntegrationHubProps
           return (
             <line
               key={`line-${i}`}
+              data-hub-line
               x1={center}
               y1={center}
               x2={x}
@@ -64,17 +160,22 @@ export function IntegrationHub({ partners, className = "" }: IntegrationHubProps
               stroke={partner.color}
               strokeWidth="1.5"
               strokeDasharray="4 4"
+              strokeDashoffset="0"
               strokeOpacity="0.35"
-              style={{
-                animation: "dashFlow 1.5s linear infinite",
-              }}
             />
           );
         })}
 
         {/* Center circle */}
-        <circle cx={center} cy={center} r={centerCircleRadius} fill="#006828" />
+        <circle
+          data-hub-center
+          cx={center}
+          cy={center}
+          r={centerCircleRadius}
+          fill="#006828"
+        />
         <text
+          data-hub-center-text
           x={center}
           y={center}
           textAnchor="middle"
@@ -95,7 +196,7 @@ export function IntegrationHub({ partners, className = "" }: IntegrationHubProps
           const PartnerIcon = partner.icon;
 
           return (
-            <g key={`partner-${i}`}>
+            <g key={`partner-${i}`} data-hub-partner>
               {/* Outer ring */}
               <circle
                 cx={x}
@@ -108,7 +209,7 @@ export function IntegrationHub({ partners, className = "" }: IntegrationHubProps
               />
               {/* Background circle */}
               <circle cx={x} cy={y} r={partnerCircleRadius} fill="#fff" />
-              {/* Icon — rendered via foreignObject for React component support */}
+              {/* Icon -- rendered via foreignObject for React component support */}
               <foreignObject
                 x={x - partnerCircleRadius * 0.5}
                 y={y - partnerCircleRadius * 0.5}

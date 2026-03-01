@@ -102,7 +102,7 @@ export function VoicePage() {
           <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             {ctiFeatures.map((f, i) => (
               <StaggerItem key={i}>
-                <div className="bg-white rounded-2xl p-6 border border-black/[0.06] hover:shadow-card hover:border-[#006828]/15 hover:-translate-y-0.5 transition-all duration-300 h-full">
+                <div className="bg-white rounded-2xl p-6 border border-black/[0.06] hover:shadow-card hover:border-[#006828]/15 transition-all duration-300 h-full">
                   <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#006828]/10 to-[#006828]/5 flex items-center justify-center mb-4">
                     <f.icon className="w-5 h-5 text-[#006828]" />
                   </div>
@@ -180,7 +180,7 @@ export function VoicePage() {
               { label: "Sentiment analysis (Beta)", icon: Volume2, desc: "Intent polarity and confidence scores on timeline" },
             ].map((item, i) => (
               <StaggerItem key={i}>
-                <div className="bg-white rounded-xl p-5 border border-black/[0.06] text-center hover:shadow-card hover:-translate-y-0.5 transition-all duration-300">
+                <div className="bg-white rounded-xl p-5 border border-black/[0.06] text-center hover:shadow-card transition-all duration-300">
                   <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-[#006828]/10 to-[#006828]/5 flex items-center justify-center mx-auto mb-3">
                     <item.icon className="w-5 h-5 text-[#006828]" />
                   </div>

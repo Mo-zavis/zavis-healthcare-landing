@@ -73,7 +73,7 @@ export function AboutPage() {
             {values.map((v, i) => (
               <StaggerItem key={i}>
                 <div
-                  className={`rounded-2xl p-6 border hover:shadow-card hover:-translate-y-0.5 transition-all duration-300 h-full ${
+                  className={`rounded-2xl p-6 border hover:shadow-card transition-all duration-300 h-full ${
                     i === 0
                       ? "bg-[#006828] text-white border-[#006828]"
                       : "bg-white border-black/[0.06]"

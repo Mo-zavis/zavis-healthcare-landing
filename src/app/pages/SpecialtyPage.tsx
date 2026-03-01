@@ -171,7 +171,7 @@ export function SpecialtyPage() {
           <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             {data.results.map((r, i) => (
               <StaggerItem key={i}>
-                <div className="bg-white rounded-2xl p-6 border border-black/[0.06] hover:shadow-card hover:-translate-y-0.5 transition-all duration-300">
+                <div className="bg-white rounded-2xl p-6 border border-black/[0.06] hover:shadow-card transition-all duration-300">
                   <div className="font-['Bricolage_Grotesque',sans-serif] font-medium text-xl sm:text-2xl text-[#006828] mb-2">
                     {r.metric}
                   </div>

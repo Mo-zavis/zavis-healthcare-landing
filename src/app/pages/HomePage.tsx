@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import { Link } from "react-router";
+import gsap from "gsap";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { Timeline } from "@/app/components/Timeline";
@@ -11,6 +12,33 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 
 export function HomePage() {
   const [activeTab, setActiveTab] = useState(0);
+  const marqueeRef = useRef<HTMLDivElement>(null);
+  const marqueeContainerRef = useRef<HTMLDivElement>(null);
+  const tweenRef = useRef<gsap.core.Tween | null>(null);
+
+  useEffect(() => {
+    if (!marqueeRef.current) return;
+
+    tweenRef.current = gsap.to(marqueeRef.current, {
+      xPercent: -50,
+      duration: 40,
+      ease: "none",
+      repeat: -1,
+    });
+
+    const container = marqueeContainerRef.current;
+    const handleMouseEnter = () => tweenRef.current?.pause();
+    const handleMouseLeave = () => tweenRef.current?.play();
+
+    container?.addEventListener("mouseenter", handleMouseEnter);
+    container?.addEventListener("mouseleave", handleMouseLeave);
+
+    return () => {
+      tweenRef.current?.kill();
+      container?.removeEventListener("mouseenter", handleMouseEnter);
+      container?.removeEventListener("mouseleave", handleMouseLeave);
+    };
+  }, []);
 
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
@@ -76,13 +104,8 @@ export function HomePage() {
             <p className="text-center font-['Geist',sans-serif] text-xs text-black/40 mb-8">
               Dental chains, dermatology clinics, wellness centers, and multi-specialty hospitals
             </p>
-            <style>{`
-              @keyframes logo-scroll {
-                from { transform: translateX(0); }
-                to { transform: translateX(-50%); }
-              }
-            `}</style>
             <div
+              ref={marqueeContainerRef}
               className="relative overflow-hidden max-w-[1100px] mx-auto"
               style={{
                 maskImage: "linear-gradient(to right, transparent, black 6%, black 94%, transparent)",
@@ -90,8 +113,8 @@ export function HomePage() {
               }}
             >
               <div
-                className="flex items-center gap-14 sm:gap-20 w-max hover:[animation-play-state:paused]"
-                style={{ animation: "logo-scroll 40s linear infinite" }}
+                ref={marqueeRef}
+                className="flex items-center gap-14 sm:gap-20 w-max"
               >
                 {[...Array(2)].flatMap((_, setIdx) =>
                   [
@@ -201,7 +224,7 @@ export function HomePage() {
               <StaggerItem key={p.title}>
                 <Link
                   to={p.to}
-                  className="group bg-white rounded-2xl p-4 sm:p-5 border border-black/[0.06] hover:shadow-card hover:border-[#006828]/20 hover:-translate-y-0.5 transition-all duration-300 block h-full"
+                  className="group bg-white rounded-2xl p-4 sm:p-5 border border-black/[0.06] hover:shadow-card hover:border-[#006828]/20 transition-all duration-300 block h-full"
                 >
                   <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#006828]/10 to-[#006828]/5 flex items-center justify-center mb-3 group-hover:from-[#006828]/20 group-hover:to-[#006828]/10 transition-all">
                     <p.icon className="w-5 h-5 text-[#006828]" />

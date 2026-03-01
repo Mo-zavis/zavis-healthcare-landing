@@ -1,5 +1,13 @@
-import { motion, useReducedMotion } from "motion/react";
-import { type ReactNode } from "react";
+import { useRef, useEffect, type ReactNode } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
+
+function prefersReducedMotion(): boolean {
+  if (typeof window === "undefined") return false;
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
 
 interface AnimatedSectionProps {
   children: ReactNode;
@@ -14,35 +22,47 @@ export function AnimatedSection({
   delay = 0,
   direction = "up",
 }: AnimatedSectionProps) {
-  const prefersReducedMotion = useReducedMotion();
+  const ref = useRef<HTMLDivElement>(null);
 
-  const directionMap = {
-    up: { y: 40, x: 0 },
-    left: { y: 0, x: -40 },
-    right: { y: 0, x: 40 },
-    none: { y: 0, x: 0 },
-  };
+  useEffect(() => {
+    const el = ref.current;
+    if (prefersReducedMotion() || !el) return;
 
-  const offset = directionMap[direction];
+    const directionMap = {
+      up: { y: 48, x: 0 },
+      left: { y: 0, x: -48 },
+      right: { y: 0, x: 48 },
+      none: { y: 0, x: 0 },
+    };
 
-  if (prefersReducedMotion) {
-    return <div className={className}>{children}</div>;
-  }
+    const offset = directionMap[direction];
+
+    gsap.set(el, { opacity: 0, ...offset });
+
+    const tween = gsap.to(el, {
+      opacity: 1,
+      y: 0,
+      x: 0,
+      duration: 0.9,
+      delay,
+      ease: "power3.out",
+      scrollTrigger: {
+        trigger: el,
+        start: "top 88%",
+        toggleActions: "play none none none",
+      },
+    });
+
+    return () => {
+      tween.scrollTrigger?.kill();
+      tween.kill();
+    };
+  }, [delay, direction]);
 
   return (
-    <motion.div
-      initial={{ opacity: 0, ...offset }}
-      whileInView={{ opacity: 1, y: 0, x: 0 }}
-      viewport={{ once: true, amount: 0.15 }}
-      transition={{
-        duration: 0.6,
-        delay,
-        ease: [0.25, 0.1, 0.25, 1],
-      }}
-      className={className}
-    >
+    <div ref={ref} className={className}>
       {children}
-    </motion.div>
+    </div>
   );
 }
 
@@ -53,25 +73,40 @@ export function StaggerContainer({
   children: ReactNode;
   className?: string;
 }) {
-  const prefersReducedMotion = useReducedMotion();
+  const ref = useRef<HTMLDivElement>(null);
 
-  if (prefersReducedMotion) {
-    return <div className={className}>{children}</div>;
-  }
+  useEffect(() => {
+    const container = ref.current;
+    if (prefersReducedMotion() || !container) return;
+
+    const items = container.querySelectorAll("[data-stagger-item]");
+    if (!items.length) return;
+
+    gsap.set(items, { opacity: 0, y: 28 });
+
+    const tween = gsap.to(items, {
+      opacity: 1,
+      y: 0,
+      duration: 0.7,
+      stagger: 0.06,
+      ease: "power3.out",
+      scrollTrigger: {
+        trigger: container,
+        start: "top 88%",
+        toggleActions: "play none none none",
+      },
+    });
+
+    return () => {
+      tween.scrollTrigger?.kill();
+      tween.kill();
+    };
+  }, []);
 
   return (
-    <motion.div
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, amount: 0.1 }}
-      variants={{
-        hidden: {},
-        visible: { transition: { staggerChildren: 0.1 } },
-      }}
-      className={className}
-    >
+    <div ref={ref} className={className}>
       {children}
-    </motion.div>
+    </div>
   );
 }
 
@@ -82,25 +117,9 @@ export function StaggerItem({
   children: ReactNode;
   className?: string;
 }) {
-  const prefersReducedMotion = useReducedMotion();
-
-  if (prefersReducedMotion) {
-    return <div className={className}>{children}</div>;
-  }
-
   return (
-    <motion.div
-      variants={{
-        hidden: { opacity: 0, y: 24 },
-        visible: {
-          opacity: 1,
-          y: 0,
-          transition: { duration: 0.5, ease: [0.25, 0.1, 0.25, 1] },
-        },
-      }}
-      className={className}
-    >
+    <div data-stagger-item className={className}>
       {children}
-    </motion.div>
+    </div>
   );
 }

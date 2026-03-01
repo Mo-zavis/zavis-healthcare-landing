@@ -132,7 +132,6 @@
   html {
     font-size: var(--font-size);
     font-family: 'Geist', sans-serif;
-    scroll-behavior: smooth;
   }
 
   /* Auto-apply font-variation-settings to all Bricolage Grotesque elements */
