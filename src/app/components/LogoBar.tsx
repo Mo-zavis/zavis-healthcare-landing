@@ -22,10 +22,10 @@ export function LogoBar({ logos, title, className = "" }: LogoBarProps) {
           return (
             <div
               key={logo.name}
-              className="flex flex-col items-center gap-1.5 flex-shrink-0 opacity-60 hover:opacity-100 transition-all duration-300 cursor-default"
+              className="flex flex-col items-center gap-1.5 flex-shrink-0"
               title={logo.name}
             >
-              <LogoIcon className="h-10 w-auto" />
+              <LogoIcon className="w-10 h-10" />
             </div>
           );
         })}
