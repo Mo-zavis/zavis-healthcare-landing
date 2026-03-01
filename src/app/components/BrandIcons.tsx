@@ -86,38 +86,19 @@ export const WebChatIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" 
 // ─── EMR / Healthcare Partners ──────────────────────────────────
 
 export const PractoIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <img src="/assets/logos/practo.png" alt="" className={className} draggable={false} />
+  <img src="/assets/emr-logos/Practo Logo.png" alt="" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 export const MeDASIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <svg viewBox="0 0 80 36" className={className} fill="none">
-    <path d="M8 2l6 10H2L8 2z" fill="#333" />
-    <path d="M8 12l-4 4h8l-4-4z" fill="#555" />
-    <text x="40" y="32" textAnchor="middle" fill="#333" fontSize="18" fontWeight="700" fontFamily="'Arial', sans-serif" letterSpacing="1">
-      M@DAS
-    </text>
-  </svg>
+  <img src="/assets/emr-logos/Medas Logo.png" alt="" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 export const UniteIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <svg viewBox="0 0 80 32" className={className} fill="none">
-    <text x="34" y="24" textAnchor="middle" fill="#1c1c1c" fontSize="22" fontWeight="300" fontFamily="'Arial', sans-serif" letterSpacing="1">
-      unite
-    </text>
-    <text x="64" y="16" textAnchor="middle" fill="#1c1c1c" fontSize="14" fontWeight="300" fontFamily="'Arial', sans-serif">
-      +
-    </text>
-  </svg>
+  <img src="/assets/emr-logos/unite-logo 1.png" alt="" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 export const HelixIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <svg viewBox="0 0 80 32" className={className} fill="none">
-    <path d="M10 4c0 6 12 8 12 16s-12 8-12 8" stroke="#D32F2F" strokeWidth="2" strokeLinecap="round" fill="none" />
-    <path d="M22 4c0 6-12 8-12 16s12 8 12 8" stroke="#D32F2F" strokeWidth="2" strokeLinecap="round" fill="none" />
-    <text x="52" y="22" textAnchor="middle" fill="#D32F2F" fontSize="16" fontWeight="700" fontFamily="'Arial', sans-serif">
-      Helix
-    </text>
-  </svg>
+  <img src="/assets/emr-logos/Helix EMR Logo.svg" alt="" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 // ─── Telephony Partners (react-icons Simple Icons) ──────────────
