@@ -81,7 +81,7 @@ export function IntegrationsPage() {
           </AnimatedSection>
 
           <AnimatedSection className="mb-8">
-            <LogoBar logos={emrPartners} title="Integrated EMR Partners" />
+            <LogoBar logos={emrPartners} title="Integrated EMR Partners" iconSize="h-10 w-36" />
           </AnimatedSection>
 
           <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 gap-3">

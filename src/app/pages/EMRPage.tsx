@@ -55,7 +55,7 @@ export function EMRPage() {
       <section className="px-4 sm:px-6 lg:px-8 pb-12">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection className="mb-8">
-            <LogoBar logos={emrPartners} title="Integrated EMR Partners" />
+            <LogoBar logos={emrPartners} title="Integrated EMR Partners" iconSize="h-10 w-36" />
           </AnimatedSection>
           <AnimatedSection>
             <VisualFlow

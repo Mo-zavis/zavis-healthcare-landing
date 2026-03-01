@@ -4,9 +4,10 @@ interface LogoBarProps {
   logos: { icon: FC<{ className?: string }>; name: string }[];
   title?: string;
   className?: string;
+  iconSize?: string;
 }
 
-export function LogoBar({ logos, title, className = "" }: LogoBarProps) {
+export function LogoBar({ logos, title, className = "", iconSize = "w-10 h-10" }: LogoBarProps) {
   return (
     <div
       className={`bg-white/50 rounded-2xl px-6 sm:px-8 py-5 sm:py-6 ring-1 ring-black/5 ${className}`}
@@ -25,7 +26,7 @@ export function LogoBar({ logos, title, className = "" }: LogoBarProps) {
               className="flex flex-col items-center gap-1.5 flex-shrink-0"
               title={logo.name}
             >
-              <LogoIcon className="w-10 h-10" />
+              <LogoIcon className={iconSize} />
             </div>
           );
         })}

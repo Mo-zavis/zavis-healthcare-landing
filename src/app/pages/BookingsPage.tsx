@@ -67,7 +67,7 @@ export function BookingsPage() {
       {/* EMR Partners */}
       <section className="py-10 lg:py-14 px-4 sm:px-6 lg:px-8">
         <AnimatedSection className="max-w-[600px] mx-auto">
-          <LogoBar logos={emrPartners} title="Syncs with your EMR" />
+          <LogoBar logos={emrPartners} title="Syncs with your EMR" iconSize="h-10 w-36" />
         </AnimatedSection>
       </section>
 

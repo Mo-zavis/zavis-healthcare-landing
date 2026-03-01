@@ -66,7 +66,7 @@ export function DentalPage() {
       {/* EMR Partners Logo Bar */}
       <section className="px-4 sm:px-6 lg:px-8 pb-8">
         <div className="max-w-[1200px] mx-auto">
-          <LogoBar logos={emrPartners} title="EMR Partners" />
+          <LogoBar logos={emrPartners} title="EMR Partners" iconSize="h-10 w-36" />
         </div>
       </section>
 
