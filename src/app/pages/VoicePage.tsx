@@ -179,13 +179,13 @@ export function VoicePage() {
                     <Globe className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
                   </div>
                 </div>
-                {/* Inner ring flags — MENA core */}
-                {[
-                  { emoji: "\u{1F1E6}\u{1F1EA}", label: "UAE", angle: -90 },
-                  { emoji: "\u{1F1F8}\u{1F1E6}", label: "Saudi", angle: 30 },
-                  { emoji: "\u{1F1F0}\u{1F1FC}", label: "Kuwait", angle: 150 },
-                ].map((f) => {
-                  const r = 82;
+                {/* Inner ring — MENA core */}
+                {([
+                  { code: "AE", label: "UAE", color: "#009639", angle: -90 },
+                  { code: "SA", label: "Saudi", color: "#006C35", angle: 30 },
+                  { code: "KW", label: "Kuwait", color: "#007A3D", angle: 150 },
+                ] as const).map((f) => {
+                  const r = 28;
                   const rad = (f.angle * Math.PI) / 180;
                   const x = 50 + r * Math.cos(rad);
                   const y = 50 + r * Math.sin(rad);
@@ -195,33 +195,39 @@ export function VoicePage() {
                       className="absolute flex flex-col items-center gap-1"
                       style={{ left: `${x}%`, top: `${y}%`, transform: "translate(-50%, -50%)" }}
                     >
-                      <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-white ring-1 ring-black/5 shadow-sm flex items-center justify-center text-xl sm:text-2xl">
-                        {f.emoji}
+                      <div
+                        className="w-11 h-11 sm:w-12 sm:h-12 rounded-full flex items-center justify-center ring-1 ring-black/5 shadow-sm"
+                        style={{ backgroundColor: f.color }}
+                      >
+                        <span className="font-['Geist',sans-serif] font-bold text-xs text-white">{f.code}</span>
                       </div>
                       <span className="font-['Geist',sans-serif] text-[10px] text-black/40 font-medium">{f.label}</span>
                     </div>
                   );
                 })}
-                {/* Outer ring flags — Global */}
-                {[
-                  { emoji: "\u{1F1EC}\u{1F1E7}", label: "UK", angle: -60 },
-                  { emoji: "\u{1F1FA}\u{1F1F8}", label: "USA", angle: 0 },
-                  { emoji: "\u{1F1EE}\u{1F1F3}", label: "India", angle: 60 },
-                  { emoji: "\u{1F1F9}\u{1F1F7}", label: "Turkey", angle: 132 },
-                  { emoji: "\u{1F1EB}\u{1F1F7}", label: "France", angle: -132 },
-                ].map((f) => {
-                  const r = 130;
+                {/* Outer ring — Global */}
+                {([
+                  { code: "UK", label: "UK", color: "#012169", angle: -60 },
+                  { code: "US", label: "USA", color: "#3C3B6E", angle: 0 },
+                  { code: "IN", label: "India", color: "#FF9933", angle: 60 },
+                  { code: "TR", label: "Turkey", color: "#E30A17", angle: 132 },
+                  { code: "FR", label: "France", color: "#002395", angle: -132 },
+                ] as const).map((f) => {
+                  const r = 44;
                   const rad = (f.angle * Math.PI) / 180;
-                  const x = 50 + (r / 190) * 100 * Math.cos(rad);
-                  const y = 50 + (r / 190) * 100 * Math.sin(rad);
+                  const x = 50 + r * Math.cos(rad);
+                  const y = 50 + r * Math.sin(rad);
                   return (
                     <div
                       key={f.label}
                       className="absolute flex flex-col items-center gap-1"
                       style={{ left: `${x}%`, top: `${y}%`, transform: "translate(-50%, -50%)" }}
                     >
-                      <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white ring-1 ring-black/5 shadow-sm flex items-center justify-center text-lg sm:text-xl">
-                        {f.emoji}
+                      <div
+                        className="w-10 h-10 sm:w-11 sm:h-11 rounded-full flex items-center justify-center ring-1 ring-black/5 shadow-sm"
+                        style={{ backgroundColor: f.color }}
+                      >
+                        <span className="font-['Geist',sans-serif] font-bold text-[10px] text-white">{f.code}</span>
                       </div>
                       <span className="font-['Geist',sans-serif] text-[10px] text-black/40 font-medium">{f.label}</span>
                     </div>
