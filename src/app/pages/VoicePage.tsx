@@ -3,10 +3,7 @@ import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components
 import { Link } from "react-router";
 import {
   Phone,
-  PhoneOff,
   Mic,
-  MicOff,
-  Pause,
   Volume2,
   CheckCircle2,
   ArrowRight,
@@ -58,34 +55,6 @@ export function VoicePage() {
           </div>
         </div>
       </section>
-
-      {/* Call UI Mock */}
-      <AnimatedSection className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-[380px] mx-auto">
-          <div className="bg-gradient-to-b from-[#1c1c1c] to-[#111] rounded-3xl p-8 text-center shadow-2xl ring-1 ring-white/10">
-            <div className="w-20 h-20 rounded-full bg-white/[0.06] mx-auto mb-4 flex items-center justify-center ring-1 ring-white/10">
-              <Phone className="w-8 h-8 text-white" />
-            </div>
-            <p className="font-['Bricolage_Grotesque',sans-serif] font-medium text-white text-lg mb-1">Patient #12123</p>
-            <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8">connecting...</p>
-            <div className="flex justify-center gap-5">
-              {[
-                { Icon: PhoneOff, label: "End", color: "bg-red-500" },
-                { Icon: MicOff, label: "Mute", color: "bg-white/[0.06]" },
-                { Icon: Pause, label: "Hold", color: "bg-white/[0.06]" },
-                { Icon: Volume2, label: "Speaker", color: "bg-white/[0.06]" },
-              ].map(({ Icon, label, color }) => (
-                <div key={label} className="flex flex-col items-center gap-1">
-                  <div className={`w-12 h-12 rounded-full ${color} flex items-center justify-center ring-1 ring-white/10`}>
-                    <Icon className="w-5 h-5 text-white" />
-                  </div>
-                  <span className="text-white/40 text-xs font-['Geist',sans-serif]">{label}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </AnimatedSection>
 
       {/* CTI Features */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
@@ -196,7 +165,7 @@ export function VoicePage() {
       {/* Telephony Partners */}
       <AnimatedSection className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[800px] mx-auto">
-          <LogoBar logos={telephonyPartners} title="Works with your telephony provider" />
+          <LogoBar logos={telephonyPartners} title="Works with your telephony provider" iconSize="h-10 w-36" />
         </div>
       </AnimatedSection>
 

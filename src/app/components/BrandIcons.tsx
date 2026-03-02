@@ -1,6 +1,5 @@
 import { type FC, type ReactNode } from "react";
 import {
-  SiTwilio,
   SiGoogleads,
   SiMeta,
   SiOpenai,
@@ -104,16 +103,11 @@ export const HelixIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" })
 // ─── Telephony Partners (react-icons Simple Icons) ──────────────
 
 export const TwilioIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <BrandCircle bg="#F22F46" className={className}>
-    <SiTwilio className="w-[50%] h-[50%] text-white" />
-  </BrandCircle>
+  <img src="/assets/Twilio-logo-red.svg" alt="" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 export const AvayaIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <svg viewBox="0 0 24 24" className={className} fill="none">
-    <circle cx="12" cy="12" r="12" fill="#DA291C" />
-    <path d="M8 16l4-10 4 10M9.5 13.5h5" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-  </svg>
+  <img src="/assets/Avaya Logo.svg" alt="" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 // ─── Ad Platforms (react-icons Simple Icons) ────────────────────

@@ -149,6 +149,7 @@ export function HomePage() {
           <LogoBar
             logos={[...channelPartners.slice(0, 5), ...emrPartners.slice(0, 3)]}
             title="Trusted integrations"
+            iconSize="h-10 w-28"
           />
         </div>
       </section>

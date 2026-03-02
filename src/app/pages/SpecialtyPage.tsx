@@ -86,6 +86,7 @@ export function SpecialtyPage() {
           <LogoBar
             logos={[...emrPartners, ...channelPartners.slice(0, 4)]}
             title="Integrated with your tools"
+            iconSize="h-10 w-28"
           />
         </div>
       </AnimatedSection>
