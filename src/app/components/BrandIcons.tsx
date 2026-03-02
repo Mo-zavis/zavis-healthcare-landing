@@ -103,11 +103,11 @@ export const HelixIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" })
 // ─── Telephony Partners (react-icons Simple Icons) ──────────────
 
 export const TwilioIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <img src="/assets/Twilio-logo-red.svg" alt="" className={className} style={{ objectFit: "contain" }} draggable={false} />
+  <img src="/assets/twilio-logo.svg" alt="" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 export const AvayaIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <img src="/assets/Avaya Logo.svg" alt="" className={className} style={{ objectFit: "contain" }} draggable={false} />
+  <img src="/assets/avaya-logo.svg" alt="" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 // ─── Ad Platforms (react-icons Simple Icons) ────────────────────

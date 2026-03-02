@@ -7,6 +7,7 @@ import {
   Volume2,
   CheckCircle2,
   ArrowRight,
+  Globe,
 } from "lucide-react";
 import { ctiFeatures, coordinatorSteps, aiAssistSteps } from "@/data/voice";
 import { LogoBar } from "@/app/components/LogoBar";
@@ -159,6 +160,93 @@ export function VoicePage() {
               </StaggerItem>
             ))}
           </StaggerContainer>
+        </div>
+      </section>
+
+      {/* Multilingual Support */}
+      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1200px] mx-auto">
+          <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
+            <AnimatedSection className="flex-1 flex justify-center" direction="left">
+              <div className="relative w-[320px] h-[320px] sm:w-[380px] sm:h-[380px]">
+                {/* Outer ring */}
+                <div className="absolute inset-0 rounded-full border border-dashed border-[#006828]/10" />
+                {/* Inner ring */}
+                <div className="absolute inset-[60px] sm:inset-[72px] rounded-full border border-dashed border-[#006828]/15" />
+                {/* Center */}
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#006828] flex items-center justify-center shadow-lg">
+                    <Globe className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
+                  </div>
+                </div>
+                {/* Inner ring flags — MENA core */}
+                {[
+                  { emoji: "\u{1F1E6}\u{1F1EA}", label: "UAE", angle: -90 },
+                  { emoji: "\u{1F1F8}\u{1F1E6}", label: "Saudi", angle: 30 },
+                  { emoji: "\u{1F1F0}\u{1F1FC}", label: "Kuwait", angle: 150 },
+                ].map((f) => {
+                  const r = 82;
+                  const rad = (f.angle * Math.PI) / 180;
+                  const x = 50 + r * Math.cos(rad);
+                  const y = 50 + r * Math.sin(rad);
+                  return (
+                    <div
+                      key={f.label}
+                      className="absolute flex flex-col items-center gap-1"
+                      style={{ left: `${x}%`, top: `${y}%`, transform: "translate(-50%, -50%)" }}
+                    >
+                      <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-white ring-1 ring-black/5 shadow-sm flex items-center justify-center text-xl sm:text-2xl">
+                        {f.emoji}
+                      </div>
+                      <span className="font-['Geist',sans-serif] text-[10px] text-black/40 font-medium">{f.label}</span>
+                    </div>
+                  );
+                })}
+                {/* Outer ring flags — Global */}
+                {[
+                  { emoji: "\u{1F1EC}\u{1F1E7}", label: "UK", angle: -60 },
+                  { emoji: "\u{1F1FA}\u{1F1F8}", label: "USA", angle: 0 },
+                  { emoji: "\u{1F1EE}\u{1F1F3}", label: "India", angle: 60 },
+                  { emoji: "\u{1F1F9}\u{1F1F7}", label: "Turkey", angle: 132 },
+                  { emoji: "\u{1F1EB}\u{1F1F7}", label: "France", angle: -132 },
+                ].map((f) => {
+                  const r = 130;
+                  const rad = (f.angle * Math.PI) / 180;
+                  const x = 50 + (r / 190) * 100 * Math.cos(rad);
+                  const y = 50 + (r / 190) * 100 * Math.sin(rad);
+                  return (
+                    <div
+                      key={f.label}
+                      className="absolute flex flex-col items-center gap-1"
+                      style={{ left: `${x}%`, top: `${y}%`, transform: "translate(-50%, -50%)" }}
+                    >
+                      <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white ring-1 ring-black/5 shadow-sm flex items-center justify-center text-lg sm:text-xl">
+                        {f.emoji}
+                      </div>
+                      <span className="font-['Geist',sans-serif] text-[10px] text-black/40 font-medium">{f.label}</span>
+                    </div>
+                  );
+                })}
+              </div>
+            </AnimatedSection>
+
+            <AnimatedSection className="flex-1 text-center lg:text-left" direction="right">
+              <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[44px] leading-[1.1] text-[#1c1c1c] tracking-tight mb-5">
+                Speak to patients in{" "}
+                <span className="text-[#006828]">their language</span>
+              </h2>
+              <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-md mx-auto lg:mx-0 mb-8">
+                Native Arabic dialect support with real-time English translation. Your coordinators handle calls in any language while the system translates, transcribes, and logs everything.
+              </p>
+              <Link
+                to="/contact"
+                className="inline-flex items-center gap-2 bg-black text-white px-8 py-3 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium hover:bg-gray-800 transition-all hover:gap-3"
+              >
+                Book a Demo
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </AnimatedSection>
+          </div>
         </div>
       </section>
 
