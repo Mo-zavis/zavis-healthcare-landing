@@ -120,11 +120,11 @@ export function HomePage() {
                   [
                     { src: "/assets/clients/client-logo-1.png", name: "Dental Nation" },
                     { src: "/assets/clients/kent-healthcare.png", name: "Kent Healthcare" },
-                    { src: "/assets/clients/main-logo.png", name: "ECLA" },
-                    { src: "/assets/clients/neurosolution-center-dubai.png", name: "Neurosolution Center" },
+                    // { src: "/assets/clients/main-logo.png", name: "ECLA" },
+                    // { src: "/assets/clients/neurosolution-center-dubai.png", name: "Neurosolution Center" },
                     { src: "/assets/clients/flowspace-logo.png", name: "Flow Space" },
                     { src: "/assets/clients/client-image-3157.png", name: "GS Poly Clinic" },
-                    { src: "/assets/clients/client-image-3161.png", name: "Dr. Leila Soudah Clinic" },
+                    // { src: "/assets/clients/client-image-3161.png", name: "Dr. Leila Soudah Clinic" },
                     { src: "/assets/clients/client-image-3162.png", name: "My London Skin Clinic" },
                     { src: "/assets/clients/client-image-3163.png", name: "Modern Aesthetics" },
                   ].map((logo, i) => (
