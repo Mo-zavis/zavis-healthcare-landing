@@ -31,7 +31,7 @@ export const homeTabContent = [
   },
   {
     title: "AI Agents That Handle Patient Operations Around the Clock",
-    subtitle: "60 to 90 percent of routine patient queries handled without staff involvement.",
+    subtitle: "Most routine patient queries handled without staff involvement.",
     image: "/assets/ai-agents-hero.png",
     imageAlt: "AI agents handling patient operations",
     features: [

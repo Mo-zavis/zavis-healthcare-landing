@@ -165,6 +165,16 @@ export const ZapierIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }
   </BrandCircle>
 );
 
+// ─── BNPL Payment Partners (SVG wordmarks) ─────────────────────
+
+export const TabbyIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
+  <img src="/assets/logos/tabby.svg" alt="" className={className} draggable={false} />
+);
+
+export const TamaraIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
+  <img src="/assets/logos/tamara.svg" alt="" className={className} draggable={false} />
+);
+
 // ─── Status & Action Icons ──────────────────────────────────────
 
 export const DoubleTickIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (

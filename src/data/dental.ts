@@ -2,7 +2,7 @@ export const dentalFeatures = [
   {
     label: "Omnichannel Patient Inbox",
     title: "Unified Patient Communication Across Every Channel",
-    subtitle: "One inbox for WhatsApp, Instagram, phone, and web chat. Every inquiry captured in a single patient timeline.",
+    subtitle: "Every channel, one patient timeline",
     description: "WhatsApp, Instagram, phone, and web chat consolidated into one inbox. One coordinator handles all channels with full context. No lost leads, no tool switching.",
     image: "/assets/shared-omnichannel-inbox.png",
     align: "right" as const,
@@ -10,7 +10,7 @@ export const dentalFeatures = [
   {
     label: "AI-Powered Booking Engine",
     title: "Intelligent Appointment Booking with Real-Time EMR Sync",
-    subtitle: "AI qualifies intent, checks live availability, and books directly into your EMR. Confirmations and reminders sent automatically.",
+    subtitle: "From inquiry to confirmed appointment in seconds",
     description: "AI qualifies intent, checks live availability, and confirms appointments in your EMR. Automated WhatsApp reminders with one-tap reschedule cut no-shows and eliminate manual entry.",
     image: "/assets/shared-patient-booking.png",
     align: "left" as const,
@@ -18,7 +18,7 @@ export const dentalFeatures = [
   {
     label: "Smart Recall & Follow-Up",
     title: "Automated Patient Reactivation and Lifecycle Engagement",
-    subtitle: "Lifecycle campaigns for recall, follow-up, and reactivation run automatically through WhatsApp, with zero staff involvement.",
+    subtitle: "Bring dormant patients back on autopilot",
     description: "Post-visit follow-ups, 6-month hygiene recalls, and dormant patient reactivation fire automatically via WhatsApp. Revenue from your existing patient base, zero manual effort.",
     image: "/assets/shared-patient-followup.png",
     align: "right" as const,
@@ -26,7 +26,7 @@ export const dentalFeatures = [
   {
     label: "Revenue & Attribution Analytics",
     title: "Full Revenue Attribution from Ad Click to Collected Payment",
-    subtitle: "Every lead tracked from Google Ads, Meta, or walk-in through to booked appointment and collected payment, with real-time dashboards.",
+    subtitle: "Know exactly what your marketing spend delivers",
     description: "Every lead traced from ad click to collected revenue. Real CAC, ROAS, and conversion rates by doctor, service, and campaign. Fully accountable marketing spend.",
     image: "/assets/shared-analytics-dashboard.png",
     align: "left" as const,
@@ -34,7 +34,7 @@ export const dentalFeatures = [
   {
     label: "Native CRM & Pipeline",
     title: "Complete Patient Profiles with Unified History",
-    subtitle: "Staff sees chat history, call recordings, bookings, invoices, and preferences in one profile. Patients never repeat themselves.",
+    subtitle: "Full patient context at a glance",
     description: "Chat history, call recordings, bookings, invoices, and preferences in one profile. AI-generated summaries help your team respond faster. Patients never repeat themselves.",
     image: "/assets/shared-team-collaboration.png",
     align: "right" as const,
@@ -42,7 +42,7 @@ export const dentalFeatures = [
   {
     label: "EMR & System Integration",
     title: "Bidirectional EMR Integration with Zero Double Entry",
-    subtitle: "Two-way sync with your EMR, payment systems, and ad platforms. No middleware, no consultants needed.",
+    subtitle: "Enter data once, it flows everywhere",
     description: "Bidirectional sync with your EMR, payments, and ad platforms. Data entered once propagates everywhere. One platform, one contract, zero middleware.",
     image: "/assets/dental-emr-integration.png",
     align: "left" as const,

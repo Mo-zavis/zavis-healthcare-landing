@@ -52,7 +52,7 @@ export function HomePage() {
           <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
             <AnimatedSection className="flex-1 text-center lg:text-left z-10" direction="left">
               <div className="inline-flex items-center gap-2 bg-[#006828]/[0.08] rounded-full px-4 py-1.5 mb-6">
-                <span className="w-2 h-2 rounded-full bg-[#006828] animate-pulse" />
+                <span className="w-2 h-2 rounded-full bg-[#006828]" />
                 <span className="font-['Geist',sans-serif] font-medium text-[#006828] text-sm">
                   AI-Powered Patient Engagement Platform
                 </span>
@@ -179,7 +179,7 @@ export function HomePage() {
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-2xl mx-auto">
               AI agents that respond instantly and book appointments 24/7.
-              Automated reminders that cut no-show rates by up to 70%.
+              Automated reminders that reduce no-shows consistently.
               Seamless omnichannel communication that makes patients feel
               known and cared for at every touchpoint.
             </p>
@@ -190,9 +190,9 @@ export function HomePage() {
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
               {[
                 { value: "24/7", label: "AI agents booking appointments around the clock" },
-                { value: "60-90%", label: "Routine patient queries handled without staff" },
+                { value: "Most", label: "Routine patient queries handled without staff" },
                 { value: "Day 3", label: "First AI workflow live and booking patients" },
-                { value: "100%", label: "Ad spend attributed to collected revenue" },
+                { value: "Full", label: "Ad spend attributed to collected revenue" },
               ].map((stat, i) => (
                 <div
                   key={i}

@@ -17,7 +17,7 @@ export function AIAgentsPage() {
         <div className="max-w-[1200px] mx-auto text-center relative">
           <AnimatedSection>
             <div className="inline-flex items-center gap-2 bg-[#006828]/[0.08] rounded-full px-4 py-1.5 mb-6">
-              <span className="w-2 h-2 rounded-full bg-[#006828] animate-pulse" />
+              <span className="w-2 h-2 rounded-full bg-[#006828]" />
               <span className="font-['Geist',sans-serif] font-medium text-[#006828] text-sm">
                 AI Agents
               </span>
@@ -68,7 +68,7 @@ export function AIAgentsPage() {
               What your AI agents can do
             </h2>
             <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 max-w-[480px] mx-auto">
-              Handle 60-90% of routine operations. Complex cases escalate to humans with full context in under 10 seconds.
+              Handle the majority of routine operations. Complex cases escalate to humans with full context instantly.
             </p>
           </AnimatedSection>
 

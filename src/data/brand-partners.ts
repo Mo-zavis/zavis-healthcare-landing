@@ -21,6 +21,8 @@ import {
   DyteIcon,
   GoogleTranslateIcon,
   StripeIcon,
+  TabbyIcon,
+  TamaraIcon,
   ZapierIcon,
 } from "@/app/components/BrandIcons";
 
@@ -62,6 +64,8 @@ export const nativeToolPartners = [
 
 export const paymentPartners = [
   { icon: StripeIcon, name: "Stripe", color: "#635BFF" },
+  { icon: TabbyIcon, name: "Tabby", color: "#292929" },
+  { icon: TamaraIcon, name: "Tamara", color: "#0066FF" },
 ];
 
 export const automationPartners = [
