@@ -60,7 +60,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Instagram, WhatsApp, and calls in one view",
         description:
           "Every inquiry captured into a single timeline with full context. Your team never loses a lead across any channel.",
-        image: "/assets/dermatology-1.png",
+        image: "/assets/dermatology-omnichannel-patient-inbox.png",
         align: "right",
       },
       {
@@ -69,7 +69,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "AI qualifies and routes to the right doctor",
         description:
           "AI asks about skin concerns and history, then routes to the right dermatologist with pre-qualified details. Staff focuses on complex cases.",
-        image: "/assets/dermatology-2.png",
+        image: "/assets/dermatology-ai-triage-qualification.png",
         align: "left",
       },
       {
@@ -78,7 +78,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Live EMR slots with one-tap confirmation",
         description:
           "Patients pick their time, confirm in one tap, and get WhatsApp reminders. Automated recall for peels, laser sessions, and follow-ups.",
-        image: "/assets/dermatology-3.png",
+        image: "/assets/dermatology-smart-booking-recall.png",
         align: "right",
       },
       {
@@ -87,7 +87,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "From Instagram ad to collected payment",
         description:
           "Track every ad and referral from click to collected revenue. Real CAC, ROAS, and conversion rates by procedure and doctor.",
-        image: "/assets/dermatology-4.png",
+        image: "/assets/dermatology-revenue-attribution.png",
         align: "left",
       },
     ],
@@ -123,7 +123,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "WhatsApp reminders with one-tap booking",
         description:
           "Patients due for exams get automated WhatsApp reminders with one-tap booking. Recall rates improve significantly.",
-        image: "/assets/optometry-1.png",
+        image: "/assets/optometry-automated-annual-recall.png",
         align: "right",
       },
       {
@@ -132,7 +132,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Equipment-aware slot management",
         description:
           "Exams, contact fittings, and pediatric screenings all book correctly with the right equipment and duration. Zero conflicts.",
-        image: "/assets/optometry-2.png",
+        image: "/assets/optometry-smart-scheduling.png",
         align: "left",
       },
       {
@@ -141,7 +141,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Catch patients before they lapse",
         description:
           "Automated outreach when lens supply runs low. Direct booking for fitting or pickup keeps patients with your practice.",
-        image: "/assets/optometry-3.png",
+        image: "/assets/optometry-contact-lens-management.png",
         align: "right",
       },
       {
@@ -150,7 +150,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Full patient journey in one timeline",
         description:
           "Exam history, prescriptions, lens preferences, and insurance in one profile. Post-exam follow-ups and annual reminders run automatically.",
-        image: "/assets/optometry-4.png",
+        image: "/assets/optometry-patient-lifecycle-tracking.png",
         align: "left",
       },
     ],
@@ -186,7 +186,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "One timeline across every department",
         description:
           "Track patients across consult, imaging, surgery, and recovery in one timeline. No switching between systems.",
-        image: "/assets/orthopedics-1.png",
+        image: "/assets/orthopedics-multi-visit-journey-management.png",
         align: "right",
       },
       {
@@ -195,7 +195,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Automated instructions and clearances",
         description:
           "Pre-op instructions, lab reminders, and clearance follow-ups sent automatically. Patients arrive prepared, procedures stay on schedule.",
-        image: "/assets/orthopedics-2.png",
+        image: "/assets/orthopedics-surgical-prep-automation.png",
         align: "left",
       },
       {
@@ -204,7 +204,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Series booking with automated reminders",
         description:
           "PT series booked directly in your EMR. WhatsApp reminders keep patients on their rehab plan. Missed sessions drop significantly.",
-        image: "/assets/orthopedics-3.png",
+        image: "/assets/orthopedics-pt-rehab-scheduling.png",
         align: "right",
       },
       {
@@ -213,7 +213,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "AI qualifies urgency and books instantly",
         description:
           "AI responds within seconds to sports injury and joint pain inquiries, qualifies the case, and books the first available consult.",
-        image: "/assets/orthopedics-4.png",
+        image: "/assets/orthopedics-instant-lead-response.png",
         align: "left",
       },
     ],
@@ -249,7 +249,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "AI absorbs volume during peak periods",
         description:
           "AI qualifies allergies vs. infections, books the right appointment type, and routes urgent cases to staff during seasonal surges.",
-        image: "/assets/ent-1.png",
+        image: "/assets/ent-ai-seasonal-surge-capacity.png",
         align: "right",
       },
       {
@@ -258,7 +258,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Audiometry rooms always available",
         description:
           "Equipment-aware scheduling ensures audiometry rooms and tools are booked correctly. No conflicts, no manual coordination.",
-        image: "/assets/ent-2.png",
+        image: "/assets/ent-equipment-aware-booking.png",
         align: "left",
       },
       {
@@ -267,7 +267,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Procedure-specific check-ins automated",
         description:
           "Tonsillectomy, sinus surgery, and septoplasty recovery follow-ups run automatically with structured sequences for every procedure type.",
-        image: "/assets/ent-3.png",
+        image: "/assets/ent-post-surgical-follow-up.png",
         align: "right",
       },
       {
@@ -276,7 +276,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Automated reminders for every injection",
         description:
           "Automated reminders track injection adherence and alert for missed doses. Series completion rates improve consistently.",
-        image: "/assets/ent-4.png",
+        image: "/assets/ent-allergy-shot-series-tracking.png",
         align: "left",
       },
     ],
@@ -312,7 +312,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "AI qualifies urgency and books 24/7",
         description:
           "AI responds instantly via web chat or WhatsApp, qualifies urgency, and books visits or directs to ER for emergencies.",
-        image: "/assets/urgent-care-1.png",
+        image: "/assets/urgent-care-ai-triage-24-7.png",
         align: "right",
       },
       {
@@ -321,7 +321,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Automated follow-up builds loyalty",
         description:
           "Every walk-in is captured. Automated 48-hour follow-up offers ongoing care, turning one-time visits into returning patients.",
-        image: "/assets/urgent-care-2.png",
+        image: "/assets/urgent-care-walk-in-conversion.png",
         align: "left",
       },
       {
@@ -330,7 +330,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Virtual queue and real-time estimates",
         description:
           "WhatsApp wait-time updates and virtual queue let patients plan their visit. Less lobby congestion, higher satisfaction.",
-        image: "/assets/urgent-care-3.png",
+        image: "/assets/urgent-care-wait-time-communication.png",
         align: "right",
       },
       {
@@ -339,7 +339,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Unified dashboard for all centers",
         description:
           "Patient volume, wait times, and staff utilization across all locations. Seasonal campaigns built in.",
-        image: "/assets/urgent-care-4.png",
+        image: "/assets/urgent-care-multi-site-operations.png",
         align: "left",
       },
     ],
@@ -375,7 +375,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "AI handles outreach with caring language",
         description:
           "AI collects concerns, insurance, and preferences privately, then matches patients to the right therapist by specialization and availability.",
-        image: "/assets/mental-health-1.png",
+        image: "/assets/mental-health-sensitive-intake-automation.png",
         align: "right",
       },
       {
@@ -384,7 +384,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Weekly, biweekly, or monthly with gap-fill",
         description:
           "Recurring appointments with automated reminders and easy rescheduling. Gap-fill on cancellations keeps your calendar full.",
-        image: "/assets/mental-health-2.png",
+        image: "/assets/mental-health-recurring-session-management.png",
         align: "left",
       },
       {
@@ -393,7 +393,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Flagged keywords trigger instant escalation",
         description:
           "Immediate escalation to clinical staff with full patient context. Crisis response times drop dramatically.",
-        image: "/assets/mental-health-3.png",
+        image: "/assets/mental-health-crisis-escalation-protocols.png",
         align: "right",
       },
       {
@@ -402,7 +402,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Automated medication review prompts",
         description:
           "Proactive prompts for patients due for medication reviews. Track adherence automatically. Compliance improves measurably.",
-        image: "/assets/mental-health-4.png",
+        image: "/assets/mental-health-medication-review-management.png",
         align: "left",
       },
     ],
@@ -438,7 +438,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Reminders for every vaccine due date",
         description:
           "Pet owners get WhatsApp reminders with one-tap booking for shots. Vaccination compliance improves significantly.",
-        image: "/assets/veterinary-1.png",
+        image: "/assets/veterinary-vaccination-automation.png",
         align: "right",
       },
       {
@@ -447,7 +447,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Multiple pets, one owner profile",
         description:
           "Coordinate appointments and send combined reminders across all pets. Families book everyone in one conversation.",
-        image: "/assets/veterinary-2.png",
+        image: "/assets/veterinary-multi-pet-management.png",
         align: "left",
       },
       {
@@ -456,7 +456,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Procedure-specific care instructions",
         description:
           "Post-op instructions and recovery check-ins for every procedure type. Structured follow-up catches complications early.",
-        image: "/assets/veterinary-3.png",
+        image: "/assets/veterinary-post-surgery-care.png",
         align: "right",
       },
       {
@@ -465,7 +465,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Targeted outreach for wellness packages",
         description:
           "Wellness packages and senior screenings promoted via WhatsApp. AI answers common questions, escalating medical concerns to vets.",
-        image: "/assets/veterinary-4.png",
+        image: "/assets/veterinary-wellness-campaigns.png",
         align: "left",
       },
     ],
@@ -501,7 +501,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Live availability, automated confirmations",
         description:
           "Real-time clinician availability with direct booking. WhatsApp confirmations include visit time and what to prepare. No phone tag.",
-        image: "/assets/homecare-1.png",
+        image: "/assets/homecare-visit-scheduling-coordination.png",
         align: "right",
       },
       {
@@ -510,7 +510,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Updates to patients and caregivers",
         description:
           "Visit reminders, arrival notifications, and care instructions sent automatically to patients and caregivers via WhatsApp. No update calls needed.",
-        image: "/assets/homecare-2.png",
+        image: "/assets/homecare-patient-caregiver-communication.png",
         align: "left",
       },
       {
@@ -519,7 +519,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Automated check-ins and satisfaction surveys",
         description:
           "Post-visit check-ins assess status, collect feedback, and flag issues. Medication reminders and next-visit scheduling run automatically.",
-        image: "/assets/homecare-3.png",
+        image: "/assets/homecare-post-visit-follow-up.png",
         align: "right",
       },
       {
@@ -528,7 +528,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "One dashboard for all regions and teams",
         description:
           "Visit volume, clinician utilization, and scheduling gaps across all branches. Spot inefficiencies and fill more visits per day.",
-        image: "/assets/homecare-4.png",
+        image: "/assets/homecare-multi-branch-operations.png",
         align: "left",
       },
     ],
@@ -564,7 +564,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Instagram, WhatsApp, TikTok leads captured",
         description:
           "Every DM, comment inquiry, and ad click captured in one timeline. AI responds instantly before the lead goes cold.",
-        image: "/assets/aesthetic-1.png",
+        image: "/assets/aesthetic-social-lead-capture.png",
         align: "right",
       },
       {
@@ -573,7 +573,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "AI collects concerns and budget upfront",
         description:
           "AI pre-qualifies leads with treatment interest, budget, and timing. Consultants get full context. The majority of inquiries handled without staff.",
-        image: "/assets/aesthetic-2.png",
+        image: "/assets/aesthetic-ai-consultation-qualification.png",
         align: "left",
       },
       {
@@ -582,7 +582,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Automated recall for multi-session treatments",
         description:
           "Botox, laser, peels, and filler schedules stay on track with automated WhatsApp reminders. Series completion drives revenue.",
-        image: "/assets/aesthetic-3.png",
+        image: "/assets/aesthetic-treatment-series-recall.png",
         align: "right",
       },
       {
@@ -591,7 +591,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "From social ad to treatment payment",
         description:
           "Track every ad and referral from click to collected payment. Know your CAC and ROAS by treatment type.",
-        image: "/assets/aesthetic-4.png",
+        image: "/assets/aesthetic-campaign-promotion-roi.png",
         align: "left",
       },
     ],
@@ -627,7 +627,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Multi-session packages tracked automatically",
         description:
           "IV therapy, hormone cycles, and executive health packages tracked with automated scheduling and reminders. Revenue per patient climbs.",
-        image: "/assets/longevity-wellness-1.png",
+        image: "/assets/longevity-wellness-program-management.png",
         align: "right",
       },
       {
@@ -636,7 +636,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Automated wellness check-ins between visits",
         description:
           "Post-treatment checks, supplement reminders, and quarterly prompts via WhatsApp. Premium concierge-level care, no added headcount.",
-        image: "/assets/longevity-wellness-2.png",
+        image: "/assets/longevity-wellness-proactive-health-check-ins.png",
         align: "left",
       },
       {
@@ -645,7 +645,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Segment by program, spend, and engagement",
         description:
           "Identify top patients by lifetime spend and engagement. Targeted outreach for new services and VIP experiences drives retention.",
-        image: "/assets/longevity-wellness-3.png",
+        image: "/assets/longevity-wellness-patient-segmentation.png",
         align: "right",
       },
       {
@@ -654,7 +654,7 @@ export const specialties: Record<string, SpecialtyData> = {
         subtitle: "Renewal reminders and churn prevention",
         description:
           "Automated renewal reminders, in-chat payment collection, and churn-risk alerts. Proactive outreach keeps retention high and revenue predictable.",
-        image: "/assets/longevity-wellness-4.png",
+        image: "/assets/longevity-wellness-membership-subscription-tracking.png",
         align: "left",
       },
     ],

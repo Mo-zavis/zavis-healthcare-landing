@@ -71,7 +71,7 @@ downstream.
 Based on context, build the generation parameters:
 
 **Model selection:**
-- Use `gemini-3-pro-image-preview` (Nano Banana Pro) for anything requiring text rendering,
+- Use `gemini-3.1-flash-image-preview` (Nano Banana Pro) for anything requiring text rendering,
   complex composition, brand precision, or professional quality
 - Use `gemini-2.5-flash-image` only for rapid iteration on simple visuals where speed matters
   more than polish
@@ -80,7 +80,7 @@ Based on context, build the generation parameters:
 Your prompts must bake in the Zavis visual identity. Every prompt should include:
 
 1. **Scene description** (narrative, not keywords — describe what the viewer sees)
-2. **Zavis color grounding** — explicitly mention the warm cream (#faf3eb) background, natural
+2. **Zavis color grounding** — explicitly mention the off-white (#f8f8f6) background, natural
    warm tones, and where the green accent (#006828) appears if relevant
 3. **Photography direction** — "professional, warm, approachable healthcare setting" not
    "stock photo". Natural expressions, mid-action, never staring at camera
@@ -113,7 +113,7 @@ Use the generation script:
 ```bash
 python $SKILL_DIR/scripts/generate_image.py \
   --prompt "Your carefully crafted prompt" \
-  --model gemini-3-pro-image-preview \
+  --model gemini-3.1-flash-image-preview \
   --aspect-ratio "16:9" \
   --resolution "2K" \
   --output /path/to/output.png
@@ -123,7 +123,7 @@ python $SKILL_DIR/scripts/generate_image.py \
 ```bash
 python $SKILL_DIR/scripts/generate_image.py \
   --prompt "Your prompt" \
-  --model gemini-3-pro-image-preview \
+  --model gemini-3.1-flash-image-preview \
   --aspect-ratio "16:9" \
   --resolution "2K" \
   --reference-images /path/to/ref1.png /path/to/ref2.png \
@@ -162,7 +162,7 @@ python $SKILL_DIR/scripts/qa_evaluate.py \
 The QA script uses Claude's vision capability to evaluate the image against four weighted
 criteria (see Rating System below). It returns a structured JSON report.
 
-**You must also evaluate the image yourself.** Look at it. Does it feel like Zavis? Is the
+**Self-QA is mandatory before presenting any image.** Look at it critically. Does it feel like Zavis? Would you ship this? Is the
 text readable? Would you be proud to ship this? The script is a safety net, not a
 replacement for your judgment.
 
@@ -173,7 +173,7 @@ Images are scored on four dimensions, weighted by priority:
 | Dimension | Weight | What It Measures |
 |-----------|--------|-----------------|
 | **Text Legibility** | 35% | All rendered text is spelled correctly, fully readable, properly styled, and not clipped or distorted. If no text was intended, this scores automatically as PASS. |
-| **Brand Consistency** | 30% | Colors match the Zavis palette (warm cream, off-black, green accent). Visual tone is warm and professional, not cold or generic. Photography direction is followed. |
+| **Brand Consistency** | 30% | Colors match the Zavis palette (off-white, off-black, green accent). Visual tone is warm and professional, not cold or generic. Photography direction is followed. |
 | **Visual Quality** | 20% | Image is sharp, well-composed, realistic (if photorealistic was intended), free of artifacts, distortion, or uncanny-valley elements. |
 | **Contextual Fit** | 15% | Image is appropriate for its delivery context — correct composition for the container, right mood for the section, proper negative space for text overlay if needed. |
 
@@ -230,7 +230,7 @@ This skill operates under a strict honesty protocol:
 - **If the image has text errors**, flag every single one. Don't say "text looks great" when
   there's a misspelling.
 - **If brand colors are off**, say specifically how (e.g., "the background reads as cool gray
-  rather than the warm cream #faf3eb").
+  rather than the off-white #f8f8f6").
 - **If you're uncertain** about whether something passes, err on the side of flagging it.
   False negatives (flagging something that's actually fine) are far less harmful than false
   positives (shipping something broken).
@@ -268,20 +268,26 @@ Nano Banana Pro supports up to 14 reference images. Use them for:
 ## What This Skill Does NOT Do
 
 - It does not build UI components or write CSS (that's the codebase's job)
-- It does not create animations or video (Zavis uses motion/react for that)
+- It does not create animations or video (Zavis uses GSAP for that)
 - It does not replace the Figma design process — it generates photographic/illustrative
   assets that go *into* the design
 - It does not have access to Zavis's Figma files or codebase directly — it produces image
   files that the developer integrates
 
+## Known Limitations
+
+- **AI image generation cannot produce precise UI composites with readable text.** Gemini models cannot reliably render clean, pixel-perfect UI elements (buttons, input fields, navigation bars) with correctly spelled, legible text. For images requiring exact UI mockups, create them programmatically or in Figma and composite manually. Use AI generation for photography bases and simple visual compositions.
+- **Layer-by-layer prompting is recommended for complex scenes.** When generating images with multiple elements, describe each layer separately in the prompt: (1) background/environment, (2) subjects and their positioning, (3) UI elements with sizes and placement, (4) lighting and color direction. This produces better results than a single narrative description.
+- **No emojis in any output.** Generated images, captions, descriptions, QA reports, and any associated text must never contain emoji characters. Use descriptive text or icon references instead.
+
 ## Quick Reference
 
-- **Nano Banana Pro model**: `gemini-3-pro-image-preview`
+- **Nano Banana 2 model**: `gemini-3.1-flash-image-preview`
 - **Nano Banana Flash model**: `gemini-2.5-flash-image`
 - **API endpoint**: `https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent`
 - **API key env var**: `GEMINI_API_KEY`
 - **Pass threshold**: 3.5 composite score
 - **Max retries**: 3
-- **Brand colors**: Warm Cream #faf3eb, Off-Black #1c1c1c, True Black #000, White #fff, Zavis Green #006828
+- **Brand colors**: Off-White #f8f8f6, Off-Black #1c1c1c, True Black #000, White #fff, Zavis Green #006828
 - **Fonts (for prompt descriptions)**: "geometric grotesque sans-serif" (Bricolage), "clean humanist sans-serif" (Geist)
 - **Photography tone**: Professional, warm, approachable healthcare — never cold, clinical, or stock-photo-generic

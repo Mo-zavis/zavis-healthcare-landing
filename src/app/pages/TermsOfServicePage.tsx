@@ -1,6 +1,9 @@
+import { SEO } from "@/app/components/SEO";
+
 export function TermsOfServicePage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen">
+      <SEO title="Terms of Service" description="Zavis terms of service for using our AI-powered healthcare patient engagement platform." />
       {/* Header */}
       <section className="pt-32 pb-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[800px] mx-auto text-center">

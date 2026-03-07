@@ -1,6 +1,7 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { LogoBar } from "@/app/components/LogoBar";
+import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import svgPaths from "@/imports/svg-w8pwpn6t1p";
@@ -10,6 +11,7 @@ import { emrPartners } from "@/data/brand-partners";
 export function DentalPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="Dental Practice Patient Engagement" description="Automate dental patient booking, recalls, and communication via WhatsApp. AI-powered scheduling, EMR integration, and campaign management for dental clinics." />
       {/* Hero Section */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -54,7 +56,7 @@ export function DentalPage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
                   src="/assets/dental-hero.png"
-                  alt="Modern dental practice with Zavis platform"
+                  alt="Dental team treating patient in modern clinic with WhatsApp booking confirmation chat overlay"
                   className="w-full h-auto object-cover aspect-[16/9]"
                 />
               </div>

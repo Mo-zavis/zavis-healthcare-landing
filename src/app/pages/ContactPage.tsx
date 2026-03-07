@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { AnimatedSection } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import { CheckCircle2, Loader2, CalendarCheck, UserCheck, TrendingUp, Sparkles } from "lucide-react";
 
@@ -90,6 +91,7 @@ export function ContactPage() {
 
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="Book a Demo" description="Schedule a personalized 1-on-1 demo of Zavis. See how AI-powered patient engagement can transform your healthcare practice." />
       <iframe name="hidden-iframe" style={{ display: "none" }} />
       {/* Hero */}
       <section className="relative pt-12 sm:pt-16 pb-12 lg:pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden">

@@ -1,4 +1,5 @@
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { mobileFeatures, mobileCapabilities, mobileHighlights } from "@/data/mobile";
@@ -8,6 +9,7 @@ import { channelPartners } from "@/data/brand-partners";
 export function MobilePage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="Mobile App for Healthcare Teams" description="Manage patient conversations, bookings, and team tasks on the go with the Zavis mobile app for iOS and Android." />
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
 

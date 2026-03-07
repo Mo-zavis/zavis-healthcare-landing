@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { reportCategories, appointmentMetrics, adsToRevenue, mockStats } from "@/data/analytics";
 import { LogoBar } from "@/app/components/LogoBar";
@@ -9,6 +10,7 @@ import { adPlatforms } from "@/data/brand-partners";
 export function AnalyticsPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="Healthcare Analytics & Reporting" description="Track patient flow, campaign ROI, channel performance, and team productivity with real-time healthcare analytics dashboards." />
       {/* Hero */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -41,7 +43,7 @@ export function AnalyticsPage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
                   src="/assets/analytics-hero.png"
-                  alt="Analytics and reporting dashboard"
+                  alt="Clinic operations manager reviewing patient flow funnel and channel breakdown analytics on large screen"
                   className="w-full h-auto object-cover aspect-[4/3]"
                 />
               </div>
@@ -146,7 +148,7 @@ export function AnalyticsPage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
                   src="/assets/analytics-section.png"
-                  alt="Zavis analytics dashboard"
+                  alt="Boardroom meeting with campaign performance overview presentation on screen for healthcare team"
                   className="w-full h-auto object-cover aspect-[4/3]"
                 />
               </div>

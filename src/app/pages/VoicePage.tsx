@@ -1,5 +1,6 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import {
   Phone,
@@ -16,6 +17,7 @@ import { telephonyPartners } from "@/data/brand-partners";
 export function VoicePage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="Healthcare Voice & Call Center Platform" description="Cloud-based voice platform for healthcare with live call transcription, AI-powered call scoring, and seamless integration with Twilio and Avaya." />
       {/* Hero */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -48,7 +50,7 @@ export function VoicePage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
                   src="/assets/voice-hero.png"
-                  alt="Healthcare voice platform"
+                  alt="Call center agent with headset at dual-monitor workstation handling live patient call with transcript overlay"
                   className="w-full h-auto object-cover aspect-[4/3]"
                 />
               </div>

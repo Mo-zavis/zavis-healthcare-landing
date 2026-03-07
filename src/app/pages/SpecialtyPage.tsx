@@ -1,6 +1,7 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { LogoBar } from "@/app/components/LogoBar";
+import { SEO } from "@/app/components/SEO";
 import { Link, useLocation } from "react-router";
 import { ArrowRight } from "lucide-react";
 import { specialties } from "@/data/specialties";
@@ -28,6 +29,7 @@ export function SpecialtyPage() {
 
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title={`${data.name} Patient Engagement Platform`} description={data.heroDescription} />
       {/* Hero Section */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -71,7 +73,7 @@ export function SpecialtyPage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
                   src={data.heroImage}
-                  alt={`${data.name} practice with Zavis`}
+                  alt={`${data.name} healthcare practice using AI patient engagement platform`}
                   className="w-full h-auto object-cover aspect-[16/9]"
                 />
               </div>

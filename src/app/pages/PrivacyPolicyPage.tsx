@@ -1,6 +1,9 @@
+import { SEO } from "@/app/components/SEO";
+
 export function PrivacyPolicyPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen">
+      <SEO title="Privacy Policy" description="Zavis privacy policy — how we collect, use, and protect your data. HIPAA compliant and SOC 2 certified." />
       {/* Header */}
       <section className="pt-32 pb-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[800px] mx-auto text-center">

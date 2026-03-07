@@ -1,4 +1,5 @@
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import { ArrowRight, Stethoscope, Link2, MessageSquare, CreditCard, CheckCircle2 } from "lucide-react";
 import { paymentFeatures, paymentWorkflow, paymentStats } from "@/data/payments";
@@ -9,6 +10,7 @@ import { paymentPartners } from "@/data/brand-partners";
 export function PaymentsPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="Healthcare Payment Processing" description="Accept payments via WhatsApp, website, and front desk with Tabby, Tamara, Stripe, and PayPal integration." />
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
 

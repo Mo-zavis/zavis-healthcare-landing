@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { crmFeatures, patient360Features, revenueFeatures } from "@/data/crm";
 import { ChannelIconGrid } from "@/app/components/ChannelIconGrid";
@@ -9,6 +10,7 @@ import { channelPartners } from "@/data/brand-partners";
 export function CRMPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="Healthcare CRM & Patient Management" description="Unified patient profiles with full conversation history, booking records, and revenue analytics. Built for healthcare operations teams." />
       {/* Hero */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-gradient-to-br from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -41,7 +43,7 @@ export function CRMPage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
                   src="/assets/crm-hero.png"
-                  alt="Zavis healthcare CRM"
+                  alt="Front desk coordinator on phone with unified patient profile displayed on healthcare CRM screen"
                   className="w-full h-auto object-cover aspect-[4/3]"
                 />
               </div>
@@ -183,7 +185,7 @@ export function CRMPage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-white/20">
                 <ImageWithFallback
                   src="/assets/crm-revenue-analytics.png"
-                  alt="Revenue analytics dashboard"
+                  alt="Clinic manager viewing monthly revenue analytics and patient metrics on laptop dashboard"
                   className="w-full h-auto object-cover"
                 />
               </div>

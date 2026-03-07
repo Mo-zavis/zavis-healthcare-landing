@@ -1,5 +1,6 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import { MessageSquare, Phone, CheckCircle2, ArrowRight, Target, CalendarCheck, RefreshCw } from "lucide-react";
 import { chatAgentFeatures, voiceAgentFeatures, agentCapabilities as capabilities } from "@/data/ai-agents";
@@ -10,6 +11,7 @@ import { channelPartners } from "@/data/brand-partners";
 export function AIAgentsPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="AI Agents for Patient Communication" description="24/7 AI-powered agents that handle patient inquiries, book appointments, and manage follow-ups on WhatsApp — no human intervention needed." />
       {/* Hero */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-gradient-to-br from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -53,7 +55,7 @@ export function AIAgentsPage() {
           <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
             <ImageWithFallback
               src="/assets/ai-agents-hero.png"
-              alt="Zavis AI agents platform"
+              alt="Healthcare clinic storefront at night with WhatsApp AI booking conversation and 24/7 availability"
               className="w-full h-auto object-cover aspect-[16/9]"
             />
           </div>

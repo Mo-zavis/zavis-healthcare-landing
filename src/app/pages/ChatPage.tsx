@@ -1,5 +1,6 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { channels, chatFeatures } from "@/data/chat";
@@ -8,6 +9,7 @@ import { ChannelIconGrid } from "@/app/components/ChannelIconGrid";
 export function ChatPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="Omnichannel Patient Inbox" description="Manage WhatsApp, Instagram, Facebook, and web chat patient conversations in one unified inbox. AI-assisted replies and smart routing for healthcare teams." />
       {/* Hero */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-gradient-to-br from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -40,7 +42,7 @@ export function ChatPage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
                   src="/assets/shared-omnichannel-inbox.png"
-                  alt="Omnichannel patient inbox"
+                  alt="Clinic coordinator at dental reception managing WhatsApp, Instagram, and web chat messages in unified inbox"
                   className="w-full h-auto object-cover aspect-[4/3]"
                 />
               </div>
@@ -129,7 +131,7 @@ export function ChatPage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-white/20">
                 <ImageWithFallback
                   src="/assets/shared-team-collaboration.png"
-                  alt="AI-powered patient communication"
+                  alt="Woman at home receiving automated patient recall WhatsApp message on her phone from healthcare clinic"
                   className="w-full h-auto object-cover aspect-[4/3]"
                 />
               </div>

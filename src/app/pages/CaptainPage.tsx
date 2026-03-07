@@ -1,5 +1,6 @@
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
+import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import { ArrowRight, FileText, Brain, FlaskConical, Rocket } from "lucide-react";
 import { captainFeatures, captainCapabilities } from "@/data/captain";
@@ -8,6 +9,7 @@ import { VisualFlow } from "@/app/components/VisualFlow";
 export function CaptainPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="Captain AI Operations Co-Pilot" description="AI-powered operations assistant that provides daily briefings, flags urgent issues, and recommends actions for healthcare managers." />
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
         <div className="max-w-[1200px] mx-auto relative">
@@ -39,7 +41,7 @@ export function CaptainPage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
                   src="/assets/captain-hero.png"
-                  alt="Captain AI knowledge base"
+                  alt="Clinic director in hallway checking Captain AI morning briefing and insights on mobile phone"
                   className="w-full h-auto object-cover aspect-[4/3]"
                 />
               </div>

@@ -1,4 +1,5 @@
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import { ArrowRight } from "lucide-react";
 import { nativeIntegrations, integrationHighlights, integrationCategories } from "@/data/integrations-page";
@@ -16,6 +17,7 @@ import {
 export function IntegrationsPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="Healthcare Integrations & EMR Sync" description="Connect Zavis with your EMR, payment gateway, and communication tools. Bidirectional sync with zero middleware." />
       {/* Hero with IntegrationHub visual */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />

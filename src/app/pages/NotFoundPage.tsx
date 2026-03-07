@@ -1,10 +1,12 @@
 import { Link } from "react-router";
 import { AnimatedSection } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { ArrowLeft } from "lucide-react";
 
 export function NotFoundPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-[80vh] flex items-center justify-center px-4">
+      <SEO title="Page Not Found" description="The page you're looking for doesn't exist." />
       <AnimatedSection className="text-center max-w-md">
         <p className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[80px] sm:text-[120px] leading-none text-[#006828]/10 mb-4">
           404

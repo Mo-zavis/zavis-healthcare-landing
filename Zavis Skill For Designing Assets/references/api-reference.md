@@ -4,12 +4,11 @@ Quick reference for the Gemini image generation API used by this skill.
 
 ## Models
 
-| Model | ID | Best For |
-|-------|-----|---------|
-| Nano Banana Pro | `gemini-3-pro-image-preview` | Professional assets, text rendering, complex prompts, multi-reference |
-| Nano Banana (Flash) | `gemini-2.5-flash-image` | Fast iteration, simple visuals, no text needed |
-
-**Default to Pro** for all Zavis work. Flash is only for rapid prototyping.
+| Model | ID | Notes |
+|-------|-----|-------|
+| Nano Banana 2 (DEFAULT) | `gemini-3.1-flash-image-preview` | Best balance of speed and quality. Use for all standard generation. |
+| Nano Banana Pro | `gemini-3-pro-image-preview` | Higher detail for complex scenes. Slower. |
+| Nano Banana Flash (legacy) | `gemini-2.5-flash-image` | Quick drafts only. Lower quality. |
 
 ## API Basics
 
@@ -67,6 +66,12 @@ thought images before the final output. These thought images are not billed.
 - Rate limits apply — the script includes retry logic with backoff
 - Response `parts` array may contain only text (no image) — always check for `inline_data`
 - The `finish_reason` field indicates if generation completed normally
+
+## Known Limitations
+
+- **No precise UI composites.** The API cannot reliably generate pixel-perfect UI mockups with correctly spelled, legible text. Use for photography and simple compositions only.
+- **Text rendering is unreliable.** Rendered text may be misspelled, clipped, distorted, or illegible. Always QA text in generated images.
+- **Layer-by-layer prompting recommended.** For complex scenes, describe each visual layer separately rather than using a single narrative prompt.
 
 ## SDK Setup (Python)
 

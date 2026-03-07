@@ -37,7 +37,7 @@ feeling should be "a premium tool you'd trust with your patients."
 
 | Name | Hex | RGB | Usage |
 |------|-----|-----|-------|
-| Warm Cream | #faf3eb | 250, 243, 235 | Page background — the dominant color of the brand. Warm, not clinical. |
+| Off-White | #f8f8f6 | 250, 243, 235 | Page background — the dominant color of the brand. Warm, not clinical. |
 | Off-Black | #1c1c1c | 28, 28, 28 | Primary headings, card titles. Softer than pure black. |
 | True Black | #000000 | 0, 0, 0 | Logo, buttons, strong UI elements. |
 | White | #ffffff | 255, 255, 255 | Card surfaces, button text, footer text on dark. |
@@ -52,7 +52,7 @@ feeling should be "a premium tool you'd trust with your patients."
 | Frosted Glass | rgba(217,217,217,0.2) | Navbar glass bar background. |
 
 ### Green Accent System
-- **Pill background**: rgba(0,104,40,0.07) — a 7% tint of brand green on warm cream
+- **Pill background**: rgba(0,104,40,0.07) — a 7% tint of brand green on off-white
 - **Pill/accent text**: #006828 — the full brand green
 
 ### Text Colors (Opacity-Based)
@@ -69,10 +69,10 @@ undertone of the cream showing through.
 | 48% | rgba(0,0,0,0.48) | Inactive tab text |
 
 ### Key Color Rules for Image Generation
-- **Backgrounds** in generated images should feel like they belong on the #faf3eb cream page
+- **Backgrounds** in generated images should feel like they belong on the #f8f8f6 cream page
 - **Never use cool grays, blues, or purples** as dominant tones — keep everything warm
 - **The green accent** (#006828) should be used sparingly — it's a highlight, not a dominant color
-- **Contrast**: Off-black text on warm cream surfaces provides ~87% contrast — readable and warm
+- **Contrast**: Off-black text on off-white surfaces provides ~87% contrast — readable and warm
 - When generating images with text overlays, ensure sufficient contrast against the background
 
 ---
@@ -119,26 +119,26 @@ This is the most critical section for image generation quality.
 - Real healthcare environments — treatment rooms, reception areas, consultation rooms
 
 ### What to Avoid (Critical)
-- ❌ Cold, sterile, blue-tinted clinical photography
-- ❌ Overly posed stock photography with fake smiles
-- ❌ Generic office environments (glass towers, open plan offices)
-- ❌ Floating devices or technology shown in isolation without context
-- ❌ People staring directly at camera with frozen expressions
-- ❌ Cool/blue color grading
-- ❌ Dark, moody, dramatic lighting
-- ❌ Neon or vibrant accent colors
+- AVOID: Cold, sterile, blue-tinted clinical photography
+- AVOID: Overly posed stock photography with fake smiles
+- AVOID: Generic office environments (glass towers, open plan offices)
+- AVOID: Floating devices or technology shown in isolation without context
+- AVOID: People staring directly at camera with frozen expressions
+- AVOID: Cool/blue color grading
+- AVOID: Dark, moody, dramatic lighting
+- AVOID: Neon or vibrant accent colors
 
 ### What to Embrace
-- ✅ Natural warm tones that feel at home on the #faf3eb cream background
-- ✅ Golden hour or soft diffused natural lighting
-- ✅ Confident, natural expressions — mid-action, mid-conversation
-- ✅ Real healthcare settings with authentic details
-- ✅ Diverse patients and healthcare professionals represented naturally
-- ✅ Technology shown being used by real people in real settings
-- ✅ Warm color grading with slight cream/amber cast
+- EMBRACE: Natural warm tones that feel at home on the #f8f8f6 off-white background
+- EMBRACE: Golden hour or soft diffused natural lighting
+- EMBRACE: Confident, natural expressions — mid-action, mid-conversation
+- EMBRACE: Real healthcare settings with authentic details
+- EMBRACE: Diverse patients and healthcare professionals represented naturally
+- EMBRACE: Technology shown being used by real people in real settings
+- EMBRACE: Warm color grading with slight cream/amber cast
 
 ### People in Images
-- **Hero sections**: Background-removed person cutouts overlaid on warm cream background,
+- **Hero sections**: Background-removed person cutouts overlaid on off-white background,
   large scale (~50% of hero height)
 - **Feature cards**: Contextual photos showing real interactions (doctor-patient, team
   collaboration)
@@ -203,7 +203,7 @@ sit in:
 |---------|-------------|-------|
 | Email header | 3:1 (crop from 3:2) | Must work at small sizes |
 | Pitch deck slide | 16:9 | High contrast for projector viewing |
-| Print brochure | 3:4 or custom | CMYK-safe colors (warm cream maps well) |
+| Print brochure | 3:4 or custom | CMYK-safe colors (off-white maps well) |
 
 ---
 
@@ -238,11 +238,17 @@ These are common failure modes in AI image generation. Watch for them:
    Counter with: "natural skin texture, slight asymmetry, realistic material surfaces"
 2. **Wrong color temperature** — AI models default to cool/neutral tones. Counter with:
    "warm color grading, amber undertones, golden natural lighting"
-3. **Text garbling** — AI text generation is imperfect. Use Nano Banana Pro (not Flash) for
-   any text, keep text simple and short, and always verify every character in QA
+3. **Text garbling** — AI text generation is imperfect. Use Nano Banana 2 (gemini-3.1-flash-image-preview) as the default model. Use Pro (gemini-3-pro-image-preview) for complex scenes requiring extra detail.
+   Keep text simple and short, and always verify every character in QA
 4. **Stock photo energy** — diverse group standing in V-formation smiling at camera. Counter
    with: "candid moment, mid-conversation, natural body language, not posed"
 5. **Floating technology** — devices shown against blank backgrounds. Counter with:
    "device held by a person / resting on a desk in a real environment"
 6. **Generic healthcare** — stethoscope-on-white imagery. Counter with specific environmental
    details from the dental/healthcare settings described above
+
+## Known Limitations
+
+- AI image generation cannot produce precise UI composites with readable text. For exact UI mockups, create them in Figma or programmatically.
+- The blended photography + UI overlay style works best with simple overlay elements (chat bubbles, notification badges) rather than full dashboard recreations.
+- Always use kebab-case for filenames (e.g., `dental-hero.png`, not `Dental Hero.png`). Spaces in filenames break web paths.

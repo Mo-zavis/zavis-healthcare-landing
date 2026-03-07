@@ -1,5 +1,6 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import { CheckCircle2, MapPin, Shield, ArrowRight } from "lucide-react";
 import { values, supportFeatures, complianceFeatures } from "@/data/about";
@@ -7,6 +8,7 @@ import { values, supportFeatures, complianceFeatures } from "@/data/about";
 export function AboutPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="About Zavis" description="Zavis is an AI-first patient success platform built in Dubai, helping healthcare organizations automate operations and grow." />
       {/* Hero */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -39,7 +41,7 @@ export function AboutPage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
                   src="/assets/about-hero.png"
-                  alt="Zavis team collaboration"
+                  alt="Diverse team collaborating around table in modern office with product roadmap on screen"
                   className="w-full h-auto object-cover aspect-[4/3]"
                 />
               </div>
@@ -118,7 +120,7 @@ export function AboutPage() {
           <div className="relative rounded-2xl lg:rounded-[40px] overflow-hidden ring-1 ring-black/10 shadow-lg">
             <ImageWithFallback
               src="/assets/shared-dubai-office.png"
-              alt="Zavis office in Dubai"
+              alt="Zavis headquarters office with Dubai skyline view and two team members working at desks"
               className="w-full h-auto object-cover"
             />
           </div>
@@ -157,7 +159,7 @@ export function AboutPage() {
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-lg">
                 <ImageWithFallback
                   src="/assets/about-support.png"
-                  alt="Healthcare team meeting"
+                  alt="Support agent on video call with healthcare customer showing dedicated success manager overlay"
                   className="w-full h-auto object-cover"
                 />
               </div>
@@ -193,7 +195,7 @@ export function AboutPage() {
               <div className="relative rounded-2xl overflow-hidden ring-1 ring-white/10">
                 <ImageWithFallback
                   src="/assets/about-compliance.png"
-                  alt="Healthcare compliance and security"
+                  alt="Two professionals reviewing security architecture diagram with HIPAA and SOC2 compliance badges"
                   className="w-full h-auto object-cover"
                 />
               </div>

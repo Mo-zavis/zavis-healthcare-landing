@@ -1,6 +1,7 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { Link } from "react-router";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { SEO } from "@/app/components/SEO";
 import { CheckCircle2, ArrowRight, Zap, Search, Send, BarChart3 } from "lucide-react";
 import { automationCategories, useCases } from "@/data/automations";
 import { VisualFlow } from "@/app/components/VisualFlow";
@@ -8,6 +9,7 @@ import { VisualFlow } from "@/app/components/VisualFlow";
 export function AutomationsPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="Patient Journey Automations" description="Build no-code automation workflows for patient recalls, follow-ups, appointment reminders, and re-engagement campaigns." />
       {/* Hero */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-gradient-to-br from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -50,7 +52,7 @@ export function AutomationsPage() {
           <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
             <ImageWithFallback
               src="/assets/automations-hero.png"
-              alt="Zavis workflow automations"
+              alt="Presenter in boardroom explaining patient journey automation workflow on whiteboard to clinic staff"
               className="w-full h-auto object-cover aspect-[16/9]"
             />
           </div>

@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from "react";
+import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import gsap from "gsap";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
@@ -42,6 +43,7 @@ export function HomePage() {
 
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <SEO title="AI-First Patient Success Platform for Healthcare" description="Zavis helps healthcare organizations automate patient engagement across WhatsApp, voice, and web with AI-powered booking, CRM, and campaign management." />
       {/* Hero */}
       <section className="relative px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 lg:pt-20 pb-16 lg:pb-28 overflow-hidden">
         {/* Subtle decorative gradient */}
@@ -58,7 +60,7 @@ export function HomePage() {
                 </span>
               </div>
               <h1 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[34px] sm:text-[46px] lg:text-[60px] leading-[1.05] text-[#1c1c1c] tracking-[-0.04em] mb-6">
-                The AI-Powered Patient Success Platform{" "}
+                The AI-First Patient Success Platform{" "}
                 <span className="text-[#006828]">for Healthcare</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-base sm:text-lg text-black/50 leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8">
@@ -88,7 +90,7 @@ export function HomePage() {
                 <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden shadow-2xl ring-1 ring-black/10">
                   <ImageWithFallback
                     src="/assets/hero-platform-graphic.png"
-                    alt="Zavis AI Patient Success Platform"
+                    alt="Doctor in clinic reviewing Zavis patient inbox on laptop with floating chat and notification UI elements"
                     className="w-full h-auto object-cover aspect-[4/3]"
                   />
                 </div>
@@ -118,15 +120,15 @@ export function HomePage() {
               >
                 {[...Array(2)].flatMap((_, setIdx) =>
                   [
-                    { src: "/assets/clients/client-logo-1.png", name: "Dental Nation" },
+                    { src: "/assets/clients/dental-nation-logo.png", name: "Dental Nation" },
                     { src: "/assets/clients/kent-healthcare.png", name: "Kent Healthcare" },
                     // { src: "/assets/clients/main-logo.png", name: "ECLA" },
                     // { src: "/assets/clients/neurosolution-center-dubai.png", name: "Neurosolution Center" },
                     { src: "/assets/clients/flowspace-logo.png", name: "Flow Space" },
-                    { src: "/assets/clients/client-image-3157.png", name: "GS Poly Clinic" },
-                    // { src: "/assets/clients/client-image-3161.png", name: "Dr. Leila Soudah Clinic" },
-                    { src: "/assets/clients/client-image-3162.png", name: "My London Skin Clinic" },
-                    { src: "/assets/clients/client-image-3163.png", name: "Modern Aesthetics" },
+                    { src: "/assets/clients/gs-poly-clinic-logo.png", name: "GS Poly Clinic" },
+                    // { src: "/assets/clients/dr-leila-soudah-clinic-logo.png", name: "Dr. Leila Soudah Clinic" },
+                    { src: "/assets/clients/my-london-skin-clinic-logo.png", name: "My London Skin Clinic" },
+                    { src: "/assets/clients/modern-aesthetics-logo.png", name: "Modern Aesthetics" },
                   ].map((logo, i) => (
                     <img
                       key={`${setIdx}-${i}`}
@@ -162,7 +164,7 @@ export function HomePage() {
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden ring-1 ring-black/10 shadow-[0px_20px_50px_-12px_rgba(0,0,0,0.25)]">
               <ImageWithFallback
                 src="/assets/home-dashboard-preview.png"
-                alt="Zavis dashboard preview"
+                alt="Clinic manager viewing Zavis healthcare analytics dashboard with patient metrics on monitor"
                 className="w-full h-auto object-cover"
               />
             </div>
