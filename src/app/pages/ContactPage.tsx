@@ -1,32 +1,96 @@
 import { useState } from "react";
-import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection } from "@/app/components/AnimatedSection";
-import { MapPin, Phone, Mail, Clock, Send, CheckCircle2, Loader2 } from "lucide-react";
+import { Link } from "react-router";
+import { CheckCircle2, Loader2, CalendarCheck, UserCheck, TrendingUp, Sparkles } from "lucide-react";
+
+const GOOGLE_SCRIPT_URL = import.meta.env.VITE_GOOGLE_SCRIPT_URL || "";
+
+const teamOptions = [
+  "Marketing",
+  "Sales",
+  "Support",
+  "Admin / Founder / Business Owner",
+  "IT / Developer / Product Manager",
+  "HR",
+  "Others",
+  "Interested in Zavis Partnership",
+];
+
+const demoBenefits = [
+  { icon: UserCheck, text: "Personalized 1-on-1 guided tour, not a group webinar" },
+  { icon: CalendarCheck, text: "See how Zavis fits your specific workflows" },
+  { icon: Sparkles, text: "Get expert guidance from our healthcare ops team" },
+  { icon: TrendingUp, text: "Discover growth opportunities for your practice" },
+];
 
 export function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState("");
+  const [agreedToTerms, setAgreedToTerms] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     company: "",
+    website: "",
     phone: "",
-    message: "",
+    team: "",
   });
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    setError("");
+
+    if (!agreedToTerms) {
+      setError("Please agree to the Terms & Conditions and Privacy Policy to continue.");
+      return;
+    }
+
+    if (!GOOGLE_SCRIPT_URL) {
+      setError("Form submission is not configured. Please contact us at hello@zavis.ai.");
+      return;
+    }
+
     setSubmitting(true);
+
+    // Submit via hidden form targeting a hidden iframe — most reliable
+    // method for cross-origin Google Apps Script POST from the browser
+    const form = document.createElement("form");
+    form.method = "POST";
+    form.action = GOOGLE_SCRIPT_URL;
+    form.target = "hidden-iframe";
+    form.style.display = "none";
+
+    const payload = {
+      name: formData.name,
+      email: formData.email,
+      team: formData.team,
+      phone: formData.phone,
+      company: formData.company,
+      website: formData.website,
+    };
+
+    // Send as a single JSON field that the Apps Script can parse
+    const input = document.createElement("input");
+    input.type = "hidden";
+    input.name = "payload";
+    input.value = JSON.stringify(payload);
+    form.appendChild(input);
+
+    document.body.appendChild(form);
+    form.submit();
+    document.body.removeChild(form);
+
+    // Give the iframe time to submit, then show success
     setTimeout(() => {
       setSubmitting(false);
       setSubmitted(true);
-    }, 800);
+    }, 1500);
   };
-
-  const whatsappUrl = "https://wa.me/971501234567?text=Hi%2C%20I%27d%20like%20to%20learn%20more%20about%20Zavis.";
 
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
+      <iframe name="hidden-iframe" style={{ display: "none" }} />
       {/* Hero */}
       <section className="relative pt-12 sm:pt-16 pb-12 lg:pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 left-0 w-[400px] h-[400px] bg-gradient-to-br from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -35,61 +99,56 @@ export function ContactPage() {
           <AnimatedSection>
             <div className="inline-flex items-center gap-2 bg-[#006828]/[0.08] rounded-full px-4 py-1.5 mb-6">
               <span className="font-['Geist',sans-serif] font-medium text-[#006828] text-sm">
-                Get in Touch
+                Book a Demo
               </span>
             </div>
             <h1 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[32px] sm:text-[44px] lg:text-[58px] leading-[1.05] text-[#1c1c1c] tracking-[-0.04em] mb-5 max-w-3xl mx-auto">
-              Let's talk about your{" "}
-              <span className="text-[#006828]">healthcare operations</span>
+              Enjoy a personalized{" "}
+              <span className="text-[#006828]">guided tour</span>
             </h1>
             <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-[500px] mx-auto">
-              Whether you're running a single clinic or a multi-location
-              healthcare brand, we'd love to show you how Zavis can help.
+              Not a group webinar. A 1-on-1 walkthrough tailored to your
+              practice, your workflows, and your growth goals.
             </p>
           </AnimatedSection>
         </div>
       </section>
 
-      {/* Contact Info + Form */}
+      {/* Benefits + Form */}
       <section className="py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-[1200px] mx-auto">
           <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
-            {/* Left - Info */}
+            {/* Left - Benefits */}
             <AnimatedSection className="w-full lg:w-[40%]" direction="left">
-              <div className="space-y-5 mb-8">
-                {[
-                  { icon: MapPin, title: "Visit Us", lines: ["Dubai, United Arab Emirates"] },
-                  { icon: Mail, title: "Email", lines: ["hello@zavis.ai"] },
-                  { icon: Phone, title: "Phone", lines: ["+971 4 123 4567"] },
-                  { icon: Clock, title: "Business Hours", lines: ["Sun – Thu: 9am – 6pm GST"] },
-                ].map((c, i) => (
+              <div className="space-y-5">
+                {demoBenefits.map((b, i) => (
                   <div key={i} className="flex items-start gap-4">
                     <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#006828]/10 to-[#006828]/5 flex items-center justify-center flex-shrink-0">
-                      <c.icon className="w-5 h-5 text-[#006828]" />
+                      <b.icon className="w-5 h-5 text-[#006828]" />
                     </div>
-                    <div>
-                      <p className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[#1c1c1c] mb-0.5">
-                        {c.title}
-                      </p>
-                      {c.lines.map((line, j) => (
-                        <p key={j} className="font-['Geist',sans-serif] font-medium text-sm text-black/45">
-                          {line}
-                        </p>
-                      ))}
-                    </div>
+                    <p className="font-['Geist',sans-serif] font-medium text-sm text-black/60 leading-relaxed pt-2.5">
+                      {b.text}
+                    </p>
                   </div>
                 ))}
               </div>
 
-              <div className="relative">
-                <div className="absolute -inset-1 bg-gradient-to-b from-black/10 to-transparent rounded-[20px] blur-sm" />
-                <div className="relative rounded-2xl overflow-hidden ring-1 ring-black/10">
-                  <ImageWithFallback
-                    src="/assets/shared-dubai-office.png"
-                    alt="Zavis office in Dubai"
-                    className="w-full h-auto object-cover"
-                  />
-                </div>
+              <div className="mt-10 bg-white rounded-2xl p-6 border border-black/[0.06]">
+                <p className="font-['Bricolage_Grotesque',sans-serif] font-medium text-lg text-[#1c1c1c] mb-3">
+                  Prefer to chat directly?
+                </p>
+                <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 mb-4">
+                  Reach out on WhatsApp for a quick conversation about how Zavis
+                  fits your practice.
+                </p>
+                <a
+                  href="https://wa.me/971501234567?text=Hi%2C%20I%27d%20like%20to%20learn%20more%20about%20Zavis."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-2.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium text-sm hover:bg-[#20bd5a] transition-all"
+                >
+                  Chat on WhatsApp
+                </a>
               </div>
             </AnimatedSection>
 
@@ -101,20 +160,21 @@ export function ContactPage() {
                     <CheckCircle2 className="w-8 h-8 text-[#006828]" />
                   </div>
                   <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-2xl text-[#1c1c1c] mb-3">
-                    Thank You!
+                    Demo Scheduled!
                   </h3>
                   <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 mb-6">
-                    We've received your message. A member of our team will get
-                    back to you within 24 hours.
+                    Thank you for your interest in Zavis. A member of our team
+                    will reach out to you within 24 hours to confirm your demo.
                   </p>
                   <button
                     onClick={() => {
                       setSubmitted(false);
-                      setFormData({ name: "", email: "", company: "", phone: "", message: "" });
+                      setAgreedToTerms(false);
+                      setFormData({ name: "", email: "", company: "", website: "", phone: "", team: "" });
                     }}
                     className="text-[#006828] font-['Geist',sans-serif] font-medium text-sm underline hover:text-[#004d1c] transition-colors"
                   >
-                    Send another message
+                    Submit another request
                   </button>
                 </div>
               ) : (
@@ -123,84 +183,148 @@ export function ContactPage() {
                   className="bg-white rounded-2xl p-6 sm:p-8 border border-black/[0.06] shadow-sm"
                 >
                   <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-xl sm:text-2xl text-[#1c1c1c] mb-6">
-                    Book a Demo
+                    Schedule Your Demo
                   </h3>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
-                    <div>
-                      <label htmlFor="contact-name" className="block font-['Geist',sans-serif] font-medium text-sm text-black/60 mb-1.5">
-                        Full Name *
-                      </label>
-                      <input
-                        id="contact-name"
-                        type="text"
-                        required
-                        value={formData.name}
-                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full px-4 py-2.5 rounded-xl border border-black/10 bg-[#f8f8f6]/40 font-['Geist',sans-serif] text-sm focus:outline-none focus:ring-2 focus:ring-[#006828]/20 focus:border-[#006828]/40 transition-all"
-                        placeholder="Dr. Sarah Ahmed"
-                      />
-                    </div>
-                    <div>
-                      <label htmlFor="contact-email" className="block font-['Geist',sans-serif] font-medium text-sm text-black/60 mb-1.5">
-                        Work Email *
-                      </label>
-                      <input
-                        id="contact-email"
-                        type="email"
-                        required
-                        value={formData.email}
-                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        className="w-full px-4 py-2.5 rounded-xl border border-black/10 bg-[#f8f8f6]/40 font-['Geist',sans-serif] text-sm focus:outline-none focus:ring-2 focus:ring-[#006828]/20 focus:border-[#006828]/40 transition-all"
-                        placeholder="sarah@clinic.ae"
-                      />
-                    </div>
+                  {/* Name */}
+                  <div className="mb-4">
+                    <label htmlFor="demo-name" className="block font-['Geist',sans-serif] font-medium text-sm text-black/60 mb-1.5">
+                      Name *
+                    </label>
+                    <input
+                      id="demo-name"
+                      type="text"
+                      required
+                      value={formData.name}
+                      onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                      className="w-full px-4 py-2.5 rounded-xl border border-black/10 bg-[#f8f8f6]/40 font-['Geist',sans-serif] text-sm focus:outline-none focus:ring-2 focus:ring-[#006828]/20 focus:border-[#006828]/40 transition-all"
+                      placeholder="Your full name"
+                    />
                   </div>
 
+                  {/* Business Email */}
+                  <div className="mb-4">
+                    <label htmlFor="demo-email" className="block font-['Geist',sans-serif] font-medium text-sm text-black/60 mb-1.5">
+                      Business Email *
+                    </label>
+                    <input
+                      id="demo-email"
+                      type="email"
+                      required
+                      value={formData.email}
+                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                      className="w-full px-4 py-2.5 rounded-xl border border-black/10 bg-[#f8f8f6]/40 font-['Geist',sans-serif] text-sm focus:outline-none focus:ring-2 focus:ring-[#006828]/20 focus:border-[#006828]/40 transition-all"
+                      placeholder="you@company.com"
+                    />
+                    <p className="mt-1 font-['Geist',sans-serif] text-xs text-black/30">
+                      To book a 1-on-1 demo, please use your business email
+                    </p>
+                  </div>
+
+                  {/* Company Name + Website */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
                     <div>
-                      <label htmlFor="contact-company" className="block font-['Geist',sans-serif] font-medium text-sm text-black/60 mb-1.5">
-                        Company / Clinic *
+                      <label htmlFor="demo-company" className="block font-['Geist',sans-serif] font-medium text-sm text-black/60 mb-1.5">
+                        Company Name *
                       </label>
                       <input
-                        id="contact-company"
+                        id="demo-company"
                         type="text"
                         required
                         value={formData.company}
                         onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                         className="w-full px-4 py-2.5 rounded-xl border border-black/10 bg-[#f8f8f6]/40 font-['Geist',sans-serif] text-sm focus:outline-none focus:ring-2 focus:ring-[#006828]/20 focus:border-[#006828]/40 transition-all"
-                        placeholder="Smile Dental Clinic"
+                        placeholder="Your company or clinic"
                       />
                     </div>
                     <div>
-                      <label htmlFor="contact-phone" className="block font-['Geist',sans-serif] font-medium text-sm text-black/60 mb-1.5">
-                        Phone Number
+                      <label htmlFor="demo-website" className="block font-['Geist',sans-serif] font-medium text-sm text-black/60 mb-1.5">
+                        Company Website
                       </label>
                       <input
-                        id="contact-phone"
-                        type="tel"
-                        value={formData.phone}
-                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                        id="demo-website"
+                        type="url"
+                        value={formData.website}
+                        onChange={(e) => setFormData({ ...formData, website: e.target.value })}
                         className="w-full px-4 py-2.5 rounded-xl border border-black/10 bg-[#f8f8f6]/40 font-['Geist',sans-serif] text-sm focus:outline-none focus:ring-2 focus:ring-[#006828]/20 focus:border-[#006828]/40 transition-all"
-                        placeholder="+971 50 123 4567"
+                        placeholder="https://yourcompany.com"
                       />
                     </div>
                   </div>
 
-                  <div className="mb-6">
-                    <label htmlFor="contact-message" className="block font-['Geist',sans-serif] font-medium text-sm text-black/60 mb-1.5">
-                      Tell us about your needs
+                  {/* WhatsApp Number */}
+                  <div className="mb-4">
+                    <label htmlFor="demo-phone" className="block font-['Geist',sans-serif] font-medium text-sm text-black/60 mb-1.5">
+                      Your WhatsApp Number *
                     </label>
-                    <textarea
-                      id="contact-message"
-                      rows={4}
-                      value={formData.message}
-                      onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      className="w-full px-4 py-2.5 rounded-xl border border-black/10 bg-[#f8f8f6]/40 font-['Geist',sans-serif] text-sm focus:outline-none focus:ring-2 focus:ring-[#006828]/20 focus:border-[#006828]/40 transition-all resize-none"
-                      placeholder="How many locations? Which EMR? What's your biggest bottleneck?"
+                    <input
+                      id="demo-phone"
+                      type="tel"
+                      required
+                      value={formData.phone}
+                      onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                      className="w-full px-4 py-2.5 rounded-xl border border-black/10 bg-[#f8f8f6]/40 font-['Geist',sans-serif] text-sm focus:outline-none focus:ring-2 focus:ring-[#006828]/20 focus:border-[#006828]/40 transition-all"
+                      placeholder="+971 50 123 4567"
                     />
+                    <p className="mt-1 font-['Geist',sans-serif] text-xs text-black/30">
+                      We'll reach out to you here
+                    </p>
                   </div>
 
+                  {/* Team Dropdown */}
+                  <div className="mb-6">
+                    <label htmlFor="demo-team" className="block font-['Geist',sans-serif] font-medium text-sm text-black/60 mb-1.5">
+                      Which team or function will primarily use Zavis? *
+                    </label>
+                    <select
+                      id="demo-team"
+                      required
+                      value={formData.team}
+                      onChange={(e) => setFormData({ ...formData, team: e.target.value })}
+                      className="w-full px-4 py-2.5 rounded-xl border border-black/10 bg-[#f8f8f6]/40 font-['Geist',sans-serif] text-sm focus:outline-none focus:ring-2 focus:ring-[#006828]/20 focus:border-[#006828]/40 transition-all appearance-none"
+                      style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")`, backgroundRepeat: "no-repeat", backgroundPosition: "right 16px center" }}
+                    >
+                      <option value="" disabled>Select your team</option>
+                      {teamOptions.map((opt) => (
+                        <option key={opt} value={opt}>{opt}</option>
+                      ))}
+                    </select>
+                  </div>
+
+                  {/* Terms & Conditions Checkbox */}
+                  <div className="mb-6">
+                    <label className="flex items-start gap-3 cursor-pointer group">
+                      <input
+                        type="checkbox"
+                        checked={agreedToTerms}
+                        onChange={(e) => {
+                          setAgreedToTerms(e.target.checked);
+                          if (e.target.checked) setError("");
+                        }}
+                        className="mt-1 w-4 h-4 rounded border-black/20 text-[#006828] focus:ring-[#006828]/30 accent-[#006828] flex-shrink-0"
+                      />
+                      <span className="font-['Geist',sans-serif] text-xs text-black/45 leading-relaxed">
+                        By signing up, you agree to the{" "}
+                        <Link to="/terms-of-service" className="text-[#006828] underline hover:text-[#004d1c]">
+                          Terms &amp; Conditions
+                        </Link>{" "}
+                        and{" "}
+                        <Link to="/privacy-policy" className="text-[#006828] underline hover:text-[#004d1c]">
+                          Privacy Policy
+                        </Link>
+                        , and consent to receive marketing communications from Zavis.
+                      </span>
+                    </label>
+                  </div>
+
+                  {/* Error Message */}
+                  {error && (
+                    <div className="mb-4 px-4 py-3 bg-red-50 border border-red-200 rounded-xl">
+                      <p className="font-['Geist',sans-serif] text-sm text-red-600">{error}</p>
+                    </div>
+                  )}
+
+                  {/* Submit */}
                   <button
                     type="submit"
                     disabled={submitting}
@@ -209,13 +333,10 @@ export function ContactPage() {
                     {submitting ? (
                       <>
                         <Loader2 className="w-4 h-4 animate-spin" />
-                        Sending...
+                        Submitting...
                       </>
                     ) : (
-                      <>
-                        <Send className="w-4 h-4" />
-                        Request Demo
-                      </>
+                      "Schedule Demo"
                     )}
                   </button>
 
@@ -227,29 +348,6 @@ export function ContactPage() {
             </AnimatedSection>
           </div>
         </div>
-      </section>
-
-      {/* WhatsApp CTA */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
-        <AnimatedSection>
-          <div className="max-w-[600px] mx-auto text-center">
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[24px] sm:text-[32px] lg:text-[36px] leading-[1.1] text-black tracking-tight mb-4">
-              Prefer to chat directly?
-            </h2>
-            <p className="font-['Geist',sans-serif] font-medium text-sm text-black/45 mb-8">
-              Reach out on WhatsApp for a quick conversation about how Zavis
-              fits your practice.
-            </p>
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#25D366] text-white px-8 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium hover:bg-[#20bd5a] transition-all shadow-md"
-            >
-              Chat on WhatsApp
-            </a>
-          </div>
-        </AnimatedSection>
       </section>
     </div>
   );

@@ -59,6 +59,7 @@ export const router = createBrowserRouter([
       // Company
       { path: "about", Component: AboutPage },
       { path: "contact", Component: ContactPage },
+      { path: "book-a-demo", Component: ContactPage },
       // Legal
       { path: "privacy-policy", Component: PrivacyPolicyPage },
       { path: "terms-of-service", Component: TermsOfServicePage },
