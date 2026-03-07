@@ -66,8 +66,8 @@ export function TermsOfServicePage() {
               To use our Services, you must register for an account and provide accurate, complete
               information. You are responsible for maintaining the confidentiality of your login
               credentials and for all activity under your account. You must promptly notify{" "}
-              <a href="mailto:support@zavis.ai" className="text-[#006828] underline">
-                support@zavis.ai
+              <a href="mailto:syed@zavis.ai" className="text-[#006828] underline">
+                syed@zavis.ai
               </a>{" "}
               of any unauthorized access or security breach.
             </p>
@@ -310,8 +310,8 @@ export function TermsOfServicePage() {
               HASH INFORMATION TECHNOLOGY CO. L.L.C, Dubai, UAE
               <br />
               Email:{" "}
-              <a href="mailto:support@zavis.ai" className="text-[#006828] underline">
-                support@zavis.ai
+              <a href="mailto:syed@zavis.ai" className="text-[#006828] underline">
+                syed@zavis.ai
               </a>
             </p>
           </div>

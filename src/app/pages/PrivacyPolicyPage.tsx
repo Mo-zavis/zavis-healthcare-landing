@@ -250,8 +250,8 @@ export function PrivacyPolicyPage() {
             </ul>
             <p>
               Submit requests via{" "}
-              <a href="mailto:support@zavis.ai" className="text-[#006828] underline">
-                support@zavis.ai
+              <a href="mailto:syed@zavis.ai" className="text-[#006828] underline">
+                syed@zavis.ai
               </a>
               ; we'll respond within applicable legal timeframes.
             </p>
@@ -344,8 +344,8 @@ export function PrivacyPolicyPage() {
             </h2>
             <p className="mb-3">
               If you have questions or concerns, email{" "}
-              <a href="mailto:support@zavis.ai" className="text-[#006828] underline">
-                support@zavis.ai
+              <a href="mailto:syed@zavis.ai" className="text-[#006828] underline">
+                syed@zavis.ai
               </a>{" "}
               or write to HASH INFORMATION TECHNOLOGY CO. L.L.C., Dubai, UAE.
             </p>

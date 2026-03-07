@@ -1,5 +1,9 @@
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
-import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import {
+  AnimatedSection,
+  StaggerContainer,
+  StaggerItem,
+} from "@/app/components/AnimatedSection";
 import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
 import { CheckCircle2, MapPin, Shield, ArrowRight } from "lucide-react";
@@ -8,14 +12,20 @@ import { values, supportFeatures, complianceFeatures } from "@/data/about";
 export function AboutPage() {
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
-      <SEO title="About Zavis" description="Zavis is an AI-first patient success platform built in Dubai, helping healthcare organizations automate operations and grow." />
+      <SEO
+        title="About Zavis"
+        description="Zavis is an AI-first patient success platform built in Dubai, helping healthcare organizations automate operations and grow."
+      />
       {/* Hero */}
       <section className="relative pt-12 sm:pt-16 pb-16 lg:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-[1200px] mx-auto relative">
           <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
-            <AnimatedSection className="flex-1 text-center lg:text-left" direction="left">
+            <AnimatedSection
+              className="flex-1 text-center lg:text-left"
+              direction="left"
+            >
               <div className="inline-flex items-center gap-2 bg-[#006828]/[0.08] rounded-full px-4 py-1.5 mb-6">
                 <span className="font-['Geist',sans-serif] font-medium text-[#006828] text-sm">
                   About Zavis
@@ -57,8 +67,8 @@ export function AboutPage() {
             Our Mission
           </h2>
           <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed">
-            Every patient deserves instant, intelligent engagement across
-            every channel. Every healthcare team deserves tools that work together.
+            Every patient deserves instant, intelligent engagement across every
+            channel. Every healthcare team deserves tools that work together.
           </p>
         </AnimatedSection>
       </section>
@@ -114,7 +124,7 @@ export function AboutPage() {
       </section>
 
       {/* UAE Image */}
-      <AnimatedSection className="px-4 sm:px-6 lg:px-8 py-8">
+      {/* <AnimatedSection className="px-4 sm:px-6 lg:px-8 py-8">
         <div className="max-w-[1000px] mx-auto relative">
           <div className="absolute -inset-1 bg-gradient-to-b from-black/10 to-transparent rounded-[44px] blur-md" />
           <div className="relative rounded-2xl lg:rounded-[40px] overflow-hidden ring-1 ring-black/10 shadow-lg">
@@ -125,7 +135,7 @@ export function AboutPage() {
             />
           </div>
         </div>
-      </AnimatedSection>
+      </AnimatedSection> */}
 
       {/* Support */}
       <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
@@ -212,7 +222,8 @@ export function AboutPage() {
               Ready to transform your healthcare operations?
             </h2>
             <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8 max-w-md mx-auto">
-              See how Zavis can help your organization deliver better patient outcomes.
+              See how Zavis can help your organization deliver better patient
+              outcomes.
             </p>
             <Link
               to="/contact"

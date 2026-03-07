@@ -219,7 +219,7 @@ const megaMenus: MegaMenuData[] = [
         type: "mixed",
         items: [
           { label: "Help Center", href: "#", external: true, dimmed: true },
-          { label: "Email Us", href: "mailto:hello@zavis.ai" },
+          { label: "Email Us", href: "mailto:syed@zavis.ai" },
         ],
       },
     ],
