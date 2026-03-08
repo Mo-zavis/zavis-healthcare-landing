@@ -110,6 +110,10 @@ export const AvayaIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" })
   <img src="/assets/avaya-logo.svg" alt="Avaya" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
+export const ThreeCXIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
+  <img src="/assets/logos/3cx Logo.png" alt="3CX" className={className} style={{ objectFit: "contain" }} draggable={false} />
+);
+
 // ─── Ad Platforms (react-icons Simple Icons) ────────────────────
 
 export const GoogleAdsIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (

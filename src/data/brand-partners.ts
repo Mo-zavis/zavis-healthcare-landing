@@ -14,6 +14,7 @@ import {
   HelixIcon,
   TwilioIcon,
   AvayaIcon,
+  ThreeCXIcon,
   GoogleAdsIcon,
   MetaAdsIcon,
   OpenAIIcon,
@@ -48,6 +49,7 @@ export const channelPartners = [
 export const telephonyPartners = [
   { icon: TwilioIcon, name: "Twilio", color: "#F22F46" },
   { icon: AvayaIcon, name: "Avaya", color: "#DA291C" },
+  { icon: ThreeCXIcon, name: "3CX", color: "#F8981D" },
 ];
 
 export const adPlatforms = [
