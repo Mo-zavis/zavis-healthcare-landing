@@ -11,7 +11,8 @@ import {
   Sparkles,
 } from "lucide-react";
 
-const GOOGLE_SCRIPT_URL = import.meta.env.VITE_GOOGLE_SCRIPT_URL || "";
+const ZAVIS_API_URL = import.meta.env.VITE_ZAVIS_API_URL || "https://zavis-onboarding.vercel.app";
+const LEADS_WEBHOOK_SECRET = import.meta.env.VITE_LEADS_WEBHOOK_SECRET || "";
 
 const teamOptions = [
   "Marketing",
@@ -59,48 +60,35 @@ export function ContactPage() {
       return;
     }
 
-    if (!GOOGLE_SCRIPT_URL) {
-      setError(
-        "Form submission is not configured. Please contact us at syed@zavis.ai.",
-      );
-      return;
-    }
-
     setSubmitting(true);
 
-    // Submit via hidden form targeting a hidden iframe — most reliable
-    // method for cross-origin Google Apps Script POST from the browser
-    const form = document.createElement("form");
-    form.method = "POST";
-    form.action = GOOGLE_SCRIPT_URL;
-    form.target = "hidden-iframe";
-    form.style.display = "none";
-
-    const payload = {
-      name: formData.name,
-      email: formData.email,
-      team: formData.team,
-      phone: formData.phone,
-      company: formData.company,
-      website: formData.website,
-    };
-
-    // Send as a single JSON field that the Apps Script can parse
-    const input = document.createElement("input");
-    input.type = "hidden";
-    input.name = "payload";
-    input.value = JSON.stringify(payload);
-    form.appendChild(input);
-
-    document.body.appendChild(form);
-    form.submit();
-    document.body.removeChild(form);
-
-    // Give the iframe time to submit, then show success
-    setTimeout(() => {
-      setSubmitting(false);
-      setSubmitted(true);
-    }, 1500);
+    fetch(`${ZAVIS_API_URL}/api/leads/website`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "x-webhook-secret": LEADS_WEBHOOK_SECRET,
+      },
+      body: JSON.stringify({
+        name: formData.name,
+        email: formData.email,
+        company: formData.company,
+        website: formData.website || null,
+        team: formData.team,
+        phone: formData.phone,
+      }),
+    })
+      .then((res) => {
+        if (!res.ok) throw new Error("Submission failed");
+        return res.json();
+      })
+      .then(() => {
+        setSubmitting(false);
+        setSubmitted(true);
+      })
+      .catch(() => {
+        setSubmitting(false);
+        setError("Something went wrong. Please try again or email us at syed@zavis.ai.");
+      });
   };
 
   return (
@@ -109,7 +97,6 @@ export function ContactPage() {
         title="Book a Demo"
         description="Schedule a personalized 1-on-1 demo of Zavis. See how AI-powered patient engagement can transform your healthcare practice."
       />
-      <iframe name="hidden-iframe" style={{ display: "none" }} />
       {/* Hero */}
       <section className="relative pt-12 sm:pt-16 pb-12 lg:pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute top-0 left-0 w-[400px] h-[400px] bg-gradient-to-br from-[#006828]/[0.04] via-transparent to-transparent rounded-full blur-3xl pointer-events-none" />
