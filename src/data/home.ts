@@ -52,8 +52,8 @@ export const homeTabContent = [
   {
     title: "Unified Healthcare Data with Full Revenue Attribution",
     subtitle: "EMR sync, ad platform ingestion, and end-to-end revenue tracking in one platform.",
-    image: "/assets/integrations-hero.png",
-    imageAlt: "IT administrator at multi-monitor workstation with Zavis integration hub connecting EMR, payment, and communication systems",
+    image: "/assets/integration-data-tab.png",
+    imageAlt: "Healthcare administrator viewing Zavis unified integration dashboard connecting EMR, payment, and communication systems",
     features: [
       { heading: "Bidirectional EMR Sync", text: "Bookings, cancellations, and patient data sync in real time with your EMR. One source of truth, no double entry, no middleware." },
       { heading: "Ad-to-Revenue Attribution", text: "Google Ads, Meta, LinkedIn, and TikTok lead forms auto-ingest with full UTM data. Complete funnel visibility from click to collected revenue." },

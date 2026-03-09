@@ -1,6 +1,7 @@
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
+import { ShimmerLink } from "@/app/components/ui/shimmer-button";
 import { ArrowRight, Stethoscope, Link2, MessageSquare, CreditCard, CheckCircle2 } from "lucide-react";
 import { paymentFeatures, paymentWorkflow, paymentStats } from "@/data/payments";
 import { LogoBar } from "@/app/components/LogoBar";
@@ -35,13 +36,10 @@ export function PaymentsPage() {
             </p>
           </AnimatedSection>
           <AnimatedSection delay={0.3}>
-            <Link
-              to="/contact"
-              className="inline-flex items-center gap-2 bg-black text-white px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium shadow-hero-btn hover:bg-gray-800 transition-all hover:gap-3"
-            >
+            <ShimmerLink to="/contact" className="px-10 py-3.5 font-['Bricolage_Grotesque',sans-serif] font-medium gap-2 shadow-[0_0_24px_rgba(0,104,40,0.45)]">
               Book a Demo
               <ArrowRight className="w-4 h-4" />
-            </Link>
+            </ShimmerLink>
           </AnimatedSection>
         </div>
       </section>
@@ -167,13 +165,10 @@ export function PaymentsPage() {
             <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8 max-w-md mx-auto">
               See how Zavis can streamline your payment collection workflow.
             </p>
-            <Link
-              to="/contact"
-              className="inline-flex items-center gap-2 bg-white text-black px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium hover:bg-white/90 transition-all hover:gap-3"
-            >
+            <ShimmerLink to="/contact" background="rgba(255,255,255,1)" className="text-black px-10 py-3.5 font-['Bricolage_Grotesque',sans-serif] font-medium gap-2 shadow-[0_0_24px_rgba(0,104,40,0.35)]">
               Book a Demo
               <ArrowRight className="w-4 h-4" />
-            </Link>
+            </ShimmerLink>
           </div>
         </AnimatedSection>
       </section>

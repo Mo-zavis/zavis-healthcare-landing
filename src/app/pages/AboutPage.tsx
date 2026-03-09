@@ -6,6 +6,7 @@ import {
 } from "@/app/components/AnimatedSection";
 import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
+import { ShimmerLink } from "@/app/components/ui/shimmer-button";
 import { CheckCircle2, MapPin, Shield, ArrowRight } from "lucide-react";
 import { values, supportFeatures, complianceFeatures } from "@/data/about";
 
@@ -225,13 +226,10 @@ export function AboutPage() {
               See how Zavis can help your organization deliver better patient
               outcomes.
             </p>
-            <Link
-              to="/contact"
-              className="inline-flex items-center gap-2 bg-white text-black px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium hover:bg-white/90 transition-all hover:gap-3"
-            >
+            <ShimmerLink to="/contact" background="rgba(255,255,255,1)" className="text-black px-10 py-3.5 font-['Bricolage_Grotesque',sans-serif] font-medium gap-2 shadow-[0_0_24px_rgba(0,104,40,0.35)]">
               Book a Demo
               <ArrowRight className="w-4 h-4" />
-            </Link>
+            </ShimmerLink>
           </div>
         </AnimatedSection>
       </section>

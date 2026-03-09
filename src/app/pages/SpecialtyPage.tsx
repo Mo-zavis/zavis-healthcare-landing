@@ -4,6 +4,7 @@ import { LogoBar } from "@/app/components/LogoBar";
 import { SEO } from "@/app/components/SEO";
 import { Link, useLocation } from "react-router";
 import { ArrowRight } from "lucide-react";
+import { ShimmerLink } from "@/app/components/ui/shimmer-button";
 import { specialties } from "@/data/specialties";
 import { emrPartners, channelPartners } from "@/data/brand-partners";
 
@@ -57,13 +58,10 @@ export function SpecialtyPage() {
           </AnimatedSection>
 
           <AnimatedSection delay={0.3}>
-            <Link
-              to="/contact"
-              className="inline-flex items-center gap-2 bg-black text-white px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium shadow-hero-btn hover:bg-gray-800 transition-all hover:gap-3 mb-12"
-            >
+            <ShimmerLink to="/contact" className="px-10 py-3.5 font-['Bricolage_Grotesque',sans-serif] font-medium gap-2 shadow-[0_0_24px_rgba(0,104,40,0.45)] mb-12">
               Book a Demo
               <ArrowRight className="w-4 h-4" />
-            </Link>
+            </ShimmerLink>
           </AnimatedSection>
 
           {/* Hero Image */}
@@ -198,13 +196,10 @@ export function SpecialtyPage() {
             <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8 max-w-md mx-auto">
               {data.ctaDescription}
             </p>
-            <Link
-              to="/contact"
-              className="inline-flex items-center gap-2 bg-white text-black px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium hover:bg-white/90 transition-all hover:gap-3"
-            >
+            <ShimmerLink to="/contact" background="rgba(255,255,255,1)" className="text-black px-10 py-3.5 font-['Bricolage_Grotesque',sans-serif] font-medium gap-2 shadow-[0_0_24px_rgba(0,104,40,0.35)]">
               Book a Demo
               <ArrowRight className="w-4 h-4" />
-            </Link>
+            </ShimmerLink>
           </div>
         </AnimatedSection>
       </section>

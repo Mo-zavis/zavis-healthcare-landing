@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
+import { ShimmerLink } from "@/app/components/ui/shimmer-button";
 import { SEO } from "@/app/components/SEO";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { reportCategories, appointmentMetrics, adsToRevenue, mockStats } from "@/data/analytics";
@@ -30,13 +31,10 @@ export function AnalyticsPage() {
               <p className="font-['Geist',sans-serif] font-medium text-sm sm:text-base text-black/50 leading-relaxed max-w-md mx-auto lg:mx-0 mb-8">
                 Funnel-to-revenue reporting by channel, clinic, doctor, and service, from first touch to collection.
               </p>
-              <Link
-                to="/contact"
-                className="inline-flex items-center gap-2 bg-black text-white px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium shadow-hero-btn hover:bg-gray-800 transition-all hover:gap-3"
-              >
+              <ShimmerLink to="/contact" className="px-10 py-3.5 font-['Bricolage_Grotesque',sans-serif] font-medium gap-2 shadow-[0_0_24px_rgba(0,104,40,0.45)]">
                 Book a Demo
                 <ArrowRight className="w-4 h-4" />
-              </Link>
+              </ShimmerLink>
             </AnimatedSection>
             <AnimatedSection className="flex-1 relative" direction="right">
               <div className="absolute -inset-3 bg-gradient-to-br from-[#006828]/8 via-transparent to-[#006828]/4 rounded-[36px] blur-xl" />
@@ -206,13 +204,10 @@ export function AnalyticsPage() {
             <p className="font-['Geist',sans-serif] text-white/50 text-sm mb-8 max-w-md mx-auto">
               See how Zavis analytics can give you full funnel visibility.
             </p>
-            <Link
-              to="/contact"
-              className="inline-flex items-center gap-2 bg-white text-black px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium hover:bg-white/90 transition-all hover:gap-3"
-            >
+            <ShimmerLink to="/contact" background="rgba(255,255,255,1)" className="text-black px-10 py-3.5 font-['Bricolage_Grotesque',sans-serif] font-medium gap-2 shadow-[0_0_24px_rgba(0,104,40,0.35)]">
               Book a Demo
               <ArrowRight className="w-4 h-4" />
-            </Link>
+            </ShimmerLink>
           </div>
         </AnimatedSection>
       </section>

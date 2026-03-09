@@ -6,10 +6,10 @@ import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components/AnimatedSection";
 import { Timeline } from "@/app/components/Timeline";
 import { LogoBar } from "@/app/components/LogoBar";
-import { IntegrationHub } from "@/app/components/IntegrationHub";
 import { homeTabs, homeTabContent, platformPillars } from "@/data/home";
-import { emrPartners, channelPartners, allIntegrationPartners } from "@/data/brand-partners";
+import { emrPartners, channelPartners } from "@/data/brand-partners";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ShimmerLink } from "@/app/components/ui/shimmer-button";
 
 export function HomePage() {
   const [activeTab, setActiveTab] = useState(0);
@@ -71,13 +71,13 @@ export function HomePage() {
                 and measurably higher satisfaction scores.
               </p>
               <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
-                <Link
+                <ShimmerLink
                   to="/contact"
-                  className="inline-flex items-center gap-2 bg-black text-white px-8 sm:px-10 py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium shadow-hero-btn hover:bg-gray-800 transition-all hover:gap-3"
+                  className="px-8 sm:px-10 py-3.5 font-['Bricolage_Grotesque',sans-serif] font-medium gap-2 shadow-[0_0_24px_rgba(0,104,40,0.45)]"
                 >
                   Book a Demo
                   <ArrowRight className="w-4 h-4" />
-                </Link>
+                </ShimmerLink>
                 <span className="font-['Geist',sans-serif] text-sm text-black/40">
                   First AI workflow live by Day 3
                 </span>
@@ -301,17 +301,11 @@ export function HomePage() {
                 </div>
               </div>
               <div className="lg:w-[50%] bg-gradient-to-br from-[#f8f9f4] to-[#f0f2ec] overflow-hidden border-t lg:border-t-0 lg:border-l border-black/[0.06] flex items-center justify-center">
-                {activeTab === 4 ? (
-                  <div className="p-6 sm:p-8 w-full">
-                    <IntegrationHub partners={allIntegrationPartners} />
-                  </div>
-                ) : (
-                  <ImageWithFallback
-                    src={homeTabContent[activeTab].image}
-                    alt={homeTabContent[activeTab].imageAlt}
-                    className="w-full h-full object-cover min-h-[240px] sm:min-h-[300px]"
-                  />
-                )}
+                <ImageWithFallback
+                  src={homeTabContent[activeTab].image}
+                  alt={homeTabContent[activeTab].imageAlt}
+                  className="w-full h-full object-cover min-h-[240px] sm:min-h-[300px]"
+                />
               </div>
             </div>
           </div>

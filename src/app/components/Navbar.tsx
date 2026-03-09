@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect, useCallback } from "react";
 import { Link, useLocation } from "react-router";
+import { ShimmerLink } from "@/app/components/ui/shimmer-button";
 import {
   Menu,
   X,
@@ -611,9 +612,117 @@ export function Navbar() {
             <div className="hidden lg:block">
               <Link
                 to="/contact"
-                className="bg-black text-white px-6 py-2.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium text-[16px] hover:bg-gray-800 transition-colors inline-block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006828]"
+                className="group relative z-0 inline-flex items-center justify-center overflow-hidden rounded-full bg-[#0a0a0a] px-6 py-2.5 font-['Bricolage_Grotesque',sans-serif] font-medium text-[16px] text-white transition-all duration-500 hover:text-[#004a1c] hover:shadow-[0_0_32px_rgba(0,104,40,0.45)]"
+                style={{
+                  "--spread": "90deg",
+                  "--shimmer-color": "#006828",
+                  "--radius": "100px",
+                  "--speed": "2.5s",
+                  "--cut": "1.5px",
+                  "--bg": "rgba(0,0,0,1)",
+                } as React.CSSProperties}
               >
-                Book a Demo
+                {/* Shimmer border spark — same as other buttons */}
+                <div
+                  className="absolute inset-0 overflow-visible [container-type:size]"
+                  style={{ zIndex: -30 }}
+                >
+                  <div
+                    className="absolute inset-0 h-[100cqh] [aspect-ratio:1] [border-radius:0] [mask:none]"
+                    style={{ animation: "shimmer-slide var(--speed) ease-in-out infinite alternate" }}
+                  >
+                    <div
+                      className="absolute -inset-full w-auto rotate-0 [translate:0_0]"
+                      style={{
+                        background: "conic-gradient(from calc(270deg - (var(--spread) * 0.5)), transparent 0, var(--shimmer-color) var(--spread), transparent var(--spread))",
+                        animation: "spin-around calc(var(--speed) * 2) infinite linear",
+                      }}
+                    />
+                  </div>
+                </div>
+                {/* Shimmer border glow */}
+                <div
+                  className="pointer-events-none absolute overflow-visible [container-type:size]"
+                  style={{ inset: "-8px", zIndex: -31, filter: "blur(12px)", opacity: 0.6 }}
+                >
+                  <div
+                    className="absolute inset-0 h-[100cqh] [aspect-ratio:1] [border-radius:0] [mask:none]"
+                    style={{ animation: "shimmer-slide var(--speed) ease-in-out infinite alternate" }}
+                  >
+                    <div
+                      className="absolute -inset-full w-auto rotate-0 [translate:0_0]"
+                      style={{
+                        background: "conic-gradient(from calc(270deg - (var(--spread) * 0.5)), transparent 0, var(--shimmer-color) var(--spread), transparent var(--spread))",
+                        animation: "spin-around calc(var(--speed) * 2) infinite linear",
+                      }}
+                    />
+                  </div>
+                </div>
+                {/* Backdrop — solid bg inset by shimmer border width */}
+                <div
+                  className="absolute [background:var(--bg)] rounded-full transition-colors duration-500 group-hover:[background:#e0f2e7]"
+                  style={{ inset: "var(--cut)", zIndex: -20 }}
+                />
+                {/* Gradient mesh — fully covers button on hover, green + white */}
+                <div
+                  className="pointer-events-none absolute rounded-full opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                  style={{ inset: "var(--cut)", zIndex: -19 }}
+                  aria-hidden="true"
+                >
+                  <div className="absolute inset-0 rounded-full overflow-hidden">
+                    {/* Base fill */}
+                    <div className="absolute inset-0 bg-[#e0f2e7]" />
+                    {/* Blob 1 — deep Zavis green */}
+                    <div
+                      className="absolute rounded-full"
+                      style={{
+                        width: "150%", height: "150%", top: "-25%", left: "-25%",
+                        background: "radial-gradient(circle, rgba(0,104,40,0.7) 0%, transparent 55%)",
+                        animation: "mesh-blob-1 6s ease-in-out infinite",
+                        filter: "blur(16px)",
+                      }}
+                    />
+                    {/* Blob 2 — bright emerald */}
+                    <div
+                      className="absolute rounded-full"
+                      style={{
+                        width: "130%", height: "130%", top: "-15%", left: "10%",
+                        background: "radial-gradient(circle, rgba(0,166,62,0.65) 0%, transparent 50%)",
+                        animation: "mesh-blob-2 7s ease-in-out infinite",
+                        filter: "blur(14px)",
+                      }}
+                    />
+                    {/* Blob 3 — light mint */}
+                    <div
+                      className="absolute rounded-full"
+                      style={{
+                        width: "140%", height: "140%", top: "-20%", left: "-10%",
+                        background: "radial-gradient(circle, rgba(74,222,128,0.6) 0%, transparent 50%)",
+                        animation: "mesh-blob-3 5s ease-in-out infinite",
+                        filter: "blur(18px)",
+                      }}
+                    />
+                    {/* Blob 4 — white highlight */}
+                    <div
+                      className="absolute rounded-full"
+                      style={{
+                        width: "100%", height: "100%", top: "0%", left: "5%",
+                        background: "radial-gradient(circle, rgba(255,255,255,0.85) 0%, transparent 55%)",
+                        animation: "mesh-blob-4 8s ease-in-out infinite",
+                        filter: "blur(12px)",
+                      }}
+                    />
+                    {/* Grain overlay */}
+                    <div
+                      className="absolute inset-0 mix-blend-overlay opacity-30"
+                      style={{
+                        backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E")`,
+                        backgroundSize: "128px 128px",
+                      }}
+                    />
+                  </div>
+                </div>
+                <span className="relative z-10 transition-colors duration-500">Book a Demo</span>
               </Link>
             </div>
 
@@ -687,13 +796,13 @@ export function Navbar() {
             />
           ))}
           <div className="mt-6">
-            <Link
+            <ShimmerLink
               to="/contact"
               onClick={() => setMobileOpen(false)}
-              className="block bg-black text-white py-3.5 rounded-full font-['Bricolage_Grotesque',sans-serif] font-medium text-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006828]"
+              className="w-full py-3.5 font-['Bricolage_Grotesque',sans-serif] font-medium shadow-[0_0_20px_rgba(0,104,40,0.4)]"
             >
               Book a Demo
-            </Link>
+            </ShimmerLink>
           </div>
         </div>
       </div>
