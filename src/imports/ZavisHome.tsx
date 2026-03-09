@@ -93,7 +93,7 @@ function T6RfeGuo878BvkZhiBfYtMgEf9AJpg() {
   return (
     <div className="absolute inset-0 rounded-[29px]" data-name="t6rfeGuo878BVKZhiBFYtMgEf9A.jpg">
       <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[29px]">
-        <img alt="" className="absolute h-full left-[-1.36%] max-w-none top-0 w-[102.73%]" src={imgT6RfeGuo878BvkZhiBfYtMgEf9AJpg} />
+        <img alt="" className="absolute h-full left-[-1.36%] max-w-none top-0 w-[102.73%]" src={imgT6RfeGuo878BvkZhiBfYtMgEf9AJpg} loading="eager" />
       </div>
     </div>
   );
@@ -103,7 +103,7 @@ function VTRumE1VXjJcUKjMVdo6YZh6NaPng() {
   return (
     <div className="absolute inset-[44px_47px_42.99px_47px]" data-name="vTRumE1vXjJcUKjMVdo6yZH6NA.png">
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <img alt="" className="absolute h-full left-[0.04%] max-w-none top-0 w-[112.48%]" src={imgVTRumE1VXjJcUKjMVdo6YZh6NaPng} />
+        <img alt="" className="absolute h-full left-[0.04%] max-w-none top-0 w-[112.48%]" src={imgVTRumE1VXjJcUKjMVdo6YZh6NaPng} loading="eager" />
       </div>
     </div>
   );
@@ -289,7 +289,7 @@ function Visual() {
   return (
     <div className="-translate-y-1/2 absolute bg-[#fdfef8] h-[600px] left-[45.12%] overflow-clip right-[4.31%] rounded-[30px] top-1/2" data-name="Visual">
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <img alt="" className="absolute h-[99.67%] left-0 max-w-none top-[0.16%] w-full" src={imgVisual} />
+        <img alt="" className="absolute h-[99.67%] left-0 max-w-none top-[0.16%] w-full" src={imgVisual} loading="lazy" />
       </div>
       <div className="absolute border border-[rgba(0,0,0,0.15)] border-solid inset-0 rounded-[30px]" data-name="Border" />
     </div>
@@ -444,7 +444,7 @@ function Pill() {
 function Fill() {
   return (
     <div className="-translate-y-1/2 absolute h-[450px] left-0 right-0 top-[calc(50%+2736px)]" data-name="Fill">
-      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} />
+      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} loading="lazy" />
     </div>
   );
 }
@@ -493,7 +493,7 @@ function ImageLgie6WGCtSb5Ug77Nqc97JpevPiPng() {
   return (
     <div className="absolute inset-[0_0_59.72px_400px] rounded-[40px]" data-name="Image → LGIE6wGCtSb5UG77Nqc97JpevPI.png">
       <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[40px]">
-        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImageLgie6WGCtSb5Ug77Nqc97JpevPiPng} />
+        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImageLgie6WGCtSb5Ug77Nqc97JpevPiPng} loading="lazy" />
       </div>
     </div>
   );
@@ -533,7 +533,7 @@ function TimelineRow() {
 function Fill1() {
   return (
     <div className="-translate-y-1/2 absolute h-[450px] left-0 right-0 top-[calc(50%+2464px)]" data-name="Fill">
-      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} />
+      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} loading="lazy" />
     </div>
   );
 }
@@ -582,7 +582,7 @@ function Image2PDto2IzdUb8HRzmOxVthLvonpqPng() {
   return (
     <div className="absolute inset-[0_0_59.72px_400px] rounded-[40px]" data-name="Image → 2PDto2IzdUb8hRZMOxVthLVONPQ.png">
       <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[40px]">
-        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImage2PDto2IzdUb8HRzmOxVthLvonpqPng} />
+        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImage2PDto2IzdUb8HRzmOxVthLvonpqPng} loading="lazy" />
       </div>
     </div>
   );
@@ -621,7 +621,7 @@ function TimelineRow1() {
 function Fill2() {
   return (
     <div className="absolute h-[450px] left-0 right-0 top-[2099px]" data-name="Fill">
-      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} />
+      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} loading="lazy" />
     </div>
   );
 }
@@ -670,7 +670,7 @@ function Image2QRmvsGnXlYb67C5WuvyHwr6WPng() {
   return (
     <div className="absolute inset-[0_0_59.72px_400px] rounded-[40px]" data-name="Image → 2qRMVSGnXLYb67c5WuvyHwr6w.png">
       <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[40px]">
-        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImage2QRmvsGnXlYb67C5WuvyHwr6WPng} />
+        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImage2QRmvsGnXlYb67C5WuvyHwr6WPng} loading="lazy" />
       </div>
     </div>
   );
@@ -747,7 +747,7 @@ function ImageP5TWrF18Jn0LualTlWqnwW2OIPng() {
   return (
     <div className="absolute inset-[0_0_-0.28px_400px] rounded-[40px]" data-name="Image → P5TWrF18JN0LUALTlWqnwW2oI.png">
       <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[40px]">
-        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImageP5TWrF18Jn0LualTlWqnwW2OIPng} />
+        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImageP5TWrF18Jn0LualTlWqnwW2OIPng} loading="lazy" />
       </div>
     </div>
   );
@@ -787,7 +787,7 @@ export default function ZavisHome() {
   return (
     <div className="bg-[#faf3eb] relative size-full" data-name="Zavis Home">
       <div className="absolute left-[345px] size-[651px] top-[45px]" data-name="freepik__in-the-exact-style-as-img1-create-a-male-mid-20s-v__46972 Background Removed 1">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFreepikInTheExactStyleAsImg1CreateAMaleMid20SV46972BackgroundRemoved1} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFreepikInTheExactStyleAsImg1CreateAMaleMid20SV46972BackgroundRemoved1} loading="lazy" />
       </div>
       <div className="-translate-y-1/2 absolute flex flex-col font-['Bricolage_Grotesque:Medium',sans-serif] font-medium h-[157px] justify-center leading-[0] left-[137px] text-[58px] text-black top-[210.5px] tracking-[-2.9px] w-[418px]" style={{ fontVariationSettings: "'opsz' 14, 'wdth' 100" }}>
         <p className="leading-[63.8px] whitespace-pre-wrap">AI Powered Patient Success Platform.</p>
@@ -887,7 +887,7 @@ export default function ZavisHome() {
       <Zavis />
       <div className="absolute h-[76px] left-[104px] mix-blend-multiply top-[1696px] w-[1232px]" data-name="Screenshot 2026-02-07 at 9.37.19 PM 1">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <img alt="" className="absolute h-[509.21%] left-0 max-w-none top-[-92.11%] w-full" src={imgScreenshot20260207At93719Pm1} />
+          <img alt="" className="absolute h-[509.21%] left-0 max-w-none top-[-92.11%] w-full" src={imgScreenshot20260207At93719Pm1} loading="lazy" />
         </div>
       </div>
       <div className="-translate-y-1/2 absolute flex flex-col font-['Bricolage_Grotesque:Regular',sans-serif] font-normal justify-center leading-[0] left-[calc(50%-63px)] text-[24px] text-[rgba(0,0,0,0.6)] top-[1647px] whitespace-nowrap" style={{ fontVariationSettings: "'opsz' 14, 'wdth' 100" }}>

@@ -39,9 +39,10 @@ export function ChatPage() {
               <div className="absolute -inset-3 bg-gradient-to-br from-[#006828]/8 via-transparent to-[#006828]/4 rounded-[36px] blur-xl" />
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
-                  src="/assets/shared-omnichannel-inbox.png"
+                  src="/assets/shared-omnichannel-inbox.webp"
                   alt="Clinic coordinator at dental reception managing WhatsApp, Instagram, and web chat messages in unified inbox"
                   className="w-full h-auto object-cover aspect-[4/3]"
+                  loading="eager"
                 />
               </div>
             </AnimatedSection>
@@ -128,7 +129,7 @@ export function ChatPage() {
               <div className="absolute -inset-2 bg-white/10 rounded-[36px] blur-lg" />
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-white/20">
                 <ImageWithFallback
-                  src="/assets/shared-team-collaboration.png"
+                  src="/assets/shared-team-collaboration.webp"
                   alt="Woman at home receiving automated patient recall WhatsApp message on her phone from healthcare clinic"
                   className="w-full h-auto object-cover aspect-[4/3]"
                 />

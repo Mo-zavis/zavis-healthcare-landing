@@ -39,9 +39,10 @@ export function WidgetsPage() {
               <div className="absolute -inset-3 bg-gradient-to-br from-[#006828]/8 via-transparent to-[#006828]/4 rounded-[36px] blur-xl" />
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
-                  src="/assets/widgets-hero.png"
+                  src="/assets/widgets-hero.webp"
                   alt="Woman at home browsing clinic website on laptop with live chat widget booking conversation open"
                   className="w-full h-auto object-cover aspect-[4/3]"
+                  loading="eager"
                 />
               </div>
             </AnimatedSection>

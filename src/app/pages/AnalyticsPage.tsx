@@ -40,9 +40,10 @@ export function AnalyticsPage() {
               <div className="absolute -inset-3 bg-gradient-to-br from-[#006828]/8 via-transparent to-[#006828]/4 rounded-[36px] blur-xl" />
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
-                  src="/assets/analytics-hero.png"
+                  src="/assets/analytics-hero.webp"
                   alt="Clinic operations manager reviewing patient flow funnel and channel breakdown analytics on large screen"
                   className="w-full h-auto object-cover aspect-[4/3]"
+                  loading="eager"
                 />
               </div>
             </AnimatedSection>
@@ -145,7 +146,7 @@ export function AnalyticsPage() {
               <div className="absolute -inset-3 bg-gradient-to-br from-[#006828]/8 via-transparent to-[#006828]/4 rounded-[36px] blur-xl" />
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
-                  src="/assets/analytics-section.png"
+                  src="/assets/analytics-section.webp"
                   alt="Boardroom meeting with campaign performance overview presentation on screen for healthcare team"
                   className="w-full h-auto object-cover aspect-[4/3]"
                 />

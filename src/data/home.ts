@@ -12,7 +12,7 @@ export const homeTabContent = [
   {
     title: "Omnichannel Patient Communication Across Every Channel",
     subtitle: "WhatsApp, Instagram, phone, web chat, and more. One conversation thread per patient.",
-    image: "/assets/shared-omnichannel-inbox.png",
+    image: "/assets/shared-omnichannel-inbox.webp",
     imageAlt: "Clinic coordinator at dental reception managing WhatsApp, Instagram, and web chat patient messages in unified inbox",
     features: [
       { heading: "Unified Patient Inbox", text: "WhatsApp, Instagram, Facebook, LinkedIn, TikTok, and web chat in one patient timeline. Every inquiry captured, every team member on the same page." },
@@ -22,7 +22,7 @@ export const homeTabContent = [
   {
     title: "Intelligent Appointment Booking with Real-Time EMR Sync",
     subtitle: "From patient inquiry to confirmed appointment in seconds. Fully synced with your EMR.",
-    image: "/assets/shared-patient-booking.png",
+    image: "/assets/shared-patient-booking.webp",
     imageAlt: "Patient in waiting room smiling at phone with WhatsApp appointment booking confirmation overlay",
     features: [
       { heading: "Coordinator-Led Booking", text: "Filter live EMR slots by doctor, service, and branch. WhatsApp confirmation sent automatically. Zero double entry, zero scheduling conflicts." },
@@ -32,7 +32,7 @@ export const homeTabContent = [
   {
     title: "AI Agents That Handle Patient Operations Around the Clock",
     subtitle: "Most routine patient queries handled without staff involvement.",
-    image: "/assets/ai-agents-hero.png",
+    image: "/assets/ai-agents-hero.webp",
     imageAlt: "Healthcare clinic storefront at night with WhatsApp AI booking conversation and 24/7 availability badge",
     features: [
       { heading: "Chat AI Agent", text: "Responds instantly on WhatsApp, Instagram, and web, 24/7, in the patient's language. Qualifies intent, books via EMR, and recaptures no-shows." },
@@ -42,7 +42,7 @@ export const homeTabContent = [
   {
     title: "Automated Patient Reactivation and Campaign Management",
     subtitle: "Reach dormant patients, drive recall visits, and measure campaign ROI across every channel.",
-    image: "/assets/campaigns-hero.png",
+    image: "/assets/campaigns-hero.webp",
     imageAlt: "Marketing manager reviewing WhatsApp broadcast campaign performance analytics on presentation screen",
     features: [
       { heading: "Lifecycle Reactivation Campaigns", text: "6-month recall, inactive outreach, and post-visit follow-ups automated through WhatsApp. Revenue from your existing patient base, zero manual effort." },
@@ -52,7 +52,7 @@ export const homeTabContent = [
   {
     title: "Unified Healthcare Data with Full Revenue Attribution",
     subtitle: "EMR sync, ad platform ingestion, and end-to-end revenue tracking in one platform.",
-    image: "/assets/integration-data-tab.png",
+    image: "/assets/integration-data-tab.webp",
     imageAlt: "Healthcare administrator viewing Zavis unified integration dashboard connecting EMR, payment, and communication systems",
     features: [
       { heading: "Bidirectional EMR Sync", text: "Bookings, cancellations, and patient data sync in real time with your EMR. One source of truth, no double entry, no middleware." },

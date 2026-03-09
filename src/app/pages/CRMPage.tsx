@@ -40,9 +40,10 @@ export function CRMPage() {
               <div className="absolute -inset-3 bg-gradient-to-br from-[#006828]/8 via-transparent to-[#006828]/4 rounded-[36px] blur-xl" />
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
-                  src="/assets/crm-hero.png"
+                  src="/assets/crm-hero.webp"
                   alt="Front desk coordinator on phone with unified patient profile displayed on healthcare CRM screen"
                   className="w-full h-auto object-cover aspect-[4/3]"
+                  loading="eager"
                 />
               </div>
             </AnimatedSection>
@@ -182,7 +183,7 @@ export function CRMPage() {
               <div className="absolute -inset-2 bg-white/10 rounded-[36px] blur-lg" />
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-white/20">
                 <ImageWithFallback
-                  src="/assets/crm-revenue-analytics.png"
+                  src="/assets/crm-revenue-analytics.webp"
                   alt="Clinic manager viewing monthly revenue analytics and patient metrics on laptop dashboard"
                   className="w-full h-auto object-cover"
                 />

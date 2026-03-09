@@ -51,9 +51,10 @@ export function AboutPage() {
               <div className="absolute -inset-3 bg-gradient-to-br from-[#006828]/8 via-transparent to-[#006828]/4 rounded-[36px] blur-xl" />
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
-                  src="/assets/about-hero.png"
+                  src="/assets/about-hero.webp"
                   alt="Diverse team collaborating around table in modern office with product roadmap on screen"
                   className="w-full h-auto object-cover aspect-[4/3]"
+                  loading="eager"
                 />
               </div>
             </AnimatedSection>
@@ -130,7 +131,7 @@ export function AboutPage() {
           <div className="absolute -inset-1 bg-gradient-to-b from-black/10 to-transparent rounded-[44px] blur-md" />
           <div className="relative rounded-2xl lg:rounded-[40px] overflow-hidden ring-1 ring-black/10 shadow-lg">
             <ImageWithFallback
-              src="/assets/shared-dubai-office.png"
+              src="/assets/shared-dubai-office.webp"
               alt="Zavis headquarters office with Dubai skyline view and two team members working at desks"
               className="w-full h-auto object-cover"
             />
@@ -169,7 +170,7 @@ export function AboutPage() {
               <div className="absolute -inset-2 bg-gradient-to-br from-[#006828]/8 via-transparent to-transparent rounded-[36px] blur-lg" />
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-lg">
                 <ImageWithFallback
-                  src="/assets/about-support.png"
+                  src="/assets/about-support.webp"
                   alt="Support agent on video call with healthcare customer showing dedicated success manager overlay"
                   className="w-full h-auto object-cover"
                 />
@@ -205,7 +206,7 @@ export function AboutPage() {
               <div className="absolute -inset-2 bg-white/5 rounded-[36px] blur-lg" />
               <div className="relative rounded-2xl overflow-hidden ring-1 ring-white/10">
                 <ImageWithFallback
-                  src="/assets/about-compliance.png"
+                  src="/assets/about-compliance.webp"
                   alt="Two professionals reviewing security architecture diagram with HIPAA and SOC2 compliance badges"
                   className="w-full h-auto object-cover"
                 />

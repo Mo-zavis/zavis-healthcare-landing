@@ -43,7 +43,7 @@ function Frame3() {
   return (
     <div className="-translate-x-1/2 absolute h-[395px] left-1/2 overflow-clip rounded-[40px] top-[8px] w-[984px]">
       <div className="absolute h-[647px] left-[-83px] top-[-131px] w-[1159px]" data-name="hero-dental 1">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeroDental1} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeroDental1} loading="eager" />
       </div>
     </div>
   );
@@ -148,7 +148,7 @@ function Video() {
   return (
     <div className="-translate-y-1/2 absolute aspect-[568/446.54998779296875] bg-[rgba(255,255,255,0)] left-1/2 overflow-clip right-[2.67%] rounded-[20px] shadow-[0px_0.84px_0.84px_-0.313px_rgba(0,0,0,0.02),0px_1.99px_1.99px_-0.625px_rgba(0,0,0,0.02),0px_3.631px_3.631px_-0.938px_rgba(0,0,0,0.02),0px_6.036px_6.036px_-1.25px_rgba(0,0,0,0.02),0px_9.748px_9.748px_-1.563px_rgba(0,0,0,0.02),0px_15.957px_15.957px_-1.875px_rgba(0,0,0,0.02),0px_27.476px_27.476px_-2.188px_rgba(0,0,0,0.02),0px_50px_50px_-2.5px_rgba(0,0,0,0.02)] top-1/2" data-name="Video">
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <img alt="" className="absolute h-full left-[0.21%] max-w-none top-0 w-[99.58%]" src={imgVideo} />
+        <img alt="" className="absolute h-full left-[0.21%] max-w-none top-0 w-[99.58%]" src={imgVideo} loading="lazy" />
       </div>
       <div className="absolute border border-[rgba(0,0,0,0.25)] border-solid inset-0 rounded-[20px]" data-name="Border" />
     </div>
@@ -211,7 +211,7 @@ function Video1() {
   return (
     <div className="-translate-y-1/2 absolute aspect-[576/452.8299865722656] bg-[rgba(255,255,255,0)] left-[2.67%] overflow-clip right-[49.33%] rounded-[20px] shadow-[0px_0.84px_0.84px_-0.313px_rgba(0,0,0,0.02),0px_1.99px_1.99px_-0.625px_rgba(0,0,0,0.02),0px_3.631px_3.631px_-0.938px_rgba(0,0,0,0.02),0px_6.036px_6.036px_-1.25px_rgba(0,0,0,0.02),0px_9.748px_9.748px_-1.563px_rgba(0,0,0,0.02),0px_15.957px_15.957px_-1.875px_rgba(0,0,0,0.02),0px_27.476px_27.476px_-2.188px_rgba(0,0,0,0.02),0px_50px_50px_-2.5px_rgba(0,0,0,0.02)] top-1/2" data-name="Video">
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <img alt="" className="absolute h-full left-[0.1%] max-w-none top-0 w-[99.8%]" src={imgVideo1} />
+        <img alt="" className="absolute h-full left-[0.1%] max-w-none top-0 w-[99.8%]" src={imgVideo1} loading="lazy" />
       </div>
       <div className="absolute border border-[rgba(0,0,0,0.25)] border-solid inset-0 rounded-[20px]" data-name="Border" />
     </div>
@@ -272,7 +272,7 @@ function Video2() {
   return (
     <div className="-translate-y-1/2 absolute aspect-[568/446.54998779296875] bg-[rgba(255,255,255,0)] left-1/2 overflow-clip right-[2.67%] rounded-[20px] shadow-[0px_0.84px_0.84px_-0.313px_rgba(0,0,0,0.02),0px_1.99px_1.99px_-0.625px_rgba(0,0,0,0.02),0px_3.631px_3.631px_-0.938px_rgba(0,0,0,0.02),0px_6.036px_6.036px_-1.25px_rgba(0,0,0,0.02),0px_9.748px_9.748px_-1.563px_rgba(0,0,0,0.02),0px_15.957px_15.957px_-1.875px_rgba(0,0,0,0.02),0px_27.476px_27.476px_-2.188px_rgba(0,0,0,0.02),0px_50px_50px_-2.5px_rgba(0,0,0,0.02)] top-1/2" data-name="Video">
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <img alt="" className="absolute h-full left-[0.1%] max-w-none top-0 w-[99.8%]" src={imgVideo2} />
+        <img alt="" className="absolute h-full left-[0.1%] max-w-none top-0 w-[99.8%]" src={imgVideo2} loading="lazy" />
       </div>
       <div className="absolute border border-[rgba(0,0,0,0.25)] border-solid inset-0 rounded-[20px]" data-name="Border" />
     </div>
@@ -333,7 +333,7 @@ function Video3() {
   return (
     <div className="-translate-y-1/2 absolute aspect-[576/452.8299865722656] bg-[rgba(255,255,255,0)] left-[2.67%] overflow-clip right-[49.33%] rounded-[20px] shadow-[0px_0.84px_0.84px_-0.313px_rgba(0,0,0,0.02),0px_1.99px_1.99px_-0.625px_rgba(0,0,0,0.02),0px_3.631px_3.631px_-0.938px_rgba(0,0,0,0.02),0px_6.036px_6.036px_-1.25px_rgba(0,0,0,0.02),0px_9.748px_9.748px_-1.563px_rgba(0,0,0,0.02),0px_15.957px_15.957px_-1.875px_rgba(0,0,0,0.02),0px_27.476px_27.476px_-2.188px_rgba(0,0,0,0.02),0px_50px_50px_-2.5px_rgba(0,0,0,0.02)] top-1/2" data-name="Video">
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <img alt="" className="absolute h-full left-[0.25%] max-w-none top-0 w-[99.49%]" src={imgVideo3} />
+        <img alt="" className="absolute h-full left-[0.25%] max-w-none top-0 w-[99.49%]" src={imgVideo3} loading="lazy" />
       </div>
       <div className="absolute border border-[rgba(0,0,0,0.25)] border-solid inset-0 rounded-[20px]" data-name="Border" />
     </div>
@@ -395,7 +395,7 @@ function Video4() {
   return (
     <div className="-translate-y-1/2 absolute aspect-[568/446.54998779296875] bg-[rgba(255,255,255,0)] left-1/2 overflow-clip right-[2.67%] rounded-[20px] shadow-[0px_0.84px_0.84px_-0.313px_rgba(0,0,0,0.02),0px_1.99px_1.99px_-0.625px_rgba(0,0,0,0.02),0px_3.631px_3.631px_-0.938px_rgba(0,0,0,0.02),0px_6.036px_6.036px_-1.25px_rgba(0,0,0,0.02),0px_9.748px_9.748px_-1.563px_rgba(0,0,0,0.02),0px_15.957px_15.957px_-1.875px_rgba(0,0,0,0.02),0px_27.476px_27.476px_-2.188px_rgba(0,0,0,0.02),0px_50px_50px_-2.5px_rgba(0,0,0,0.02)] top-1/2" data-name="Video">
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <img alt="" className="absolute h-full left-[0.1%] max-w-none top-0 w-[99.8%]" src={imgVideo4} />
+        <img alt="" className="absolute h-full left-[0.1%] max-w-none top-0 w-[99.8%]" src={imgVideo4} loading="lazy" />
       </div>
       <div className="absolute border border-[rgba(0,0,0,0.25)] border-solid inset-0 rounded-[20px]" data-name="Border" />
     </div>
@@ -456,7 +456,7 @@ function Video5() {
   return (
     <div className="-translate-y-1/2 absolute aspect-[576/452.8299865722656] bg-[rgba(255,255,255,0)] left-[2.67%] overflow-clip right-[49.33%] rounded-[20px] shadow-[0px_0.84px_0.84px_-0.313px_rgba(0,0,0,0.02),0px_1.99px_1.99px_-0.625px_rgba(0,0,0,0.02),0px_3.631px_3.631px_-0.938px_rgba(0,0,0,0.02),0px_6.036px_6.036px_-1.25px_rgba(0,0,0,0.02),0px_9.748px_9.748px_-1.563px_rgba(0,0,0,0.02),0px_15.957px_15.957px_-1.875px_rgba(0,0,0,0.02),0px_27.476px_27.476px_-2.188px_rgba(0,0,0,0.02),0px_50px_50px_-2.5px_rgba(0,0,0,0.02)] top-1/2" data-name="Video">
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <img alt="" className="absolute h-full left-[0.1%] max-w-none top-0 w-[99.8%]" src={imgVideo5} />
+        <img alt="" className="absolute h-full left-[0.1%] max-w-none top-0 w-[99.8%]" src={imgVideo5} loading="lazy" />
       </div>
       <div className="absolute border border-[rgba(0,0,0,0.25)] border-solid inset-0 rounded-[20px]" data-name="Border" />
     </div>
@@ -1819,7 +1819,7 @@ function Pill3() {
 function Fill() {
   return (
     <div className="-translate-y-1/2 absolute h-[450px] left-0 right-0 top-[calc(50%+2736px)]" data-name="Fill">
-      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} />
+      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} loading="lazy" />
     </div>
   );
 }
@@ -1868,7 +1868,7 @@ function ImageLgie6WGCtSb5Ug77Nqc97JpevPiPng() {
   return (
     <div className="absolute inset-[0_0_59.72px_400px] rounded-[40px]" data-name="Image → LGIE6wGCtSb5UG77Nqc97JpevPI.png">
       <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[40px]">
-        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImageLgie6WGCtSb5Ug77Nqc97JpevPiPng} />
+        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImageLgie6WGCtSb5Ug77Nqc97JpevPiPng} loading="lazy" />
       </div>
     </div>
   );
@@ -1908,7 +1908,7 @@ function TimelineRow() {
 function Fill1() {
   return (
     <div className="-translate-y-1/2 absolute h-[450px] left-0 right-0 top-[calc(50%+2464px)]" data-name="Fill">
-      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} />
+      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} loading="lazy" />
     </div>
   );
 }
@@ -1957,7 +1957,7 @@ function Image2PDto2IzdUb8HRzmOxVthLvonpqPng() {
   return (
     <div className="absolute inset-[0_0_59.72px_400px] rounded-[40px]" data-name="Image → 2PDto2IzdUb8hRZMOxVthLVONPQ.png">
       <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[40px]">
-        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImage2PDto2IzdUb8HRzmOxVthLvonpqPng} />
+        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImage2PDto2IzdUb8HRzmOxVthLvonpqPng} loading="lazy" />
       </div>
     </div>
   );
@@ -1996,7 +1996,7 @@ function TimelineRow1() {
 function Fill2() {
   return (
     <div className="absolute h-[450px] left-0 right-0 top-[2099px]" data-name="Fill">
-      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} />
+      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFill} loading="lazy" />
     </div>
   );
 }
@@ -2045,7 +2045,7 @@ function Image2QRmvsGnXlYb67C5WuvyHwr6WPng() {
   return (
     <div className="absolute inset-[0_0_59.72px_400px] rounded-[40px]" data-name="Image → 2qRMVSGnXLYb67c5WuvyHwr6w.png">
       <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[40px]">
-        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImage2QRmvsGnXlYb67C5WuvyHwr6WPng} />
+        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImage2QRmvsGnXlYb67C5WuvyHwr6WPng} loading="lazy" />
       </div>
     </div>
   );
@@ -2122,7 +2122,7 @@ function ImageP5TWrF18Jn0LualTlWqnwW2OIPng() {
   return (
     <div className="absolute inset-[0_0_-0.28px_400px] rounded-[40px]" data-name="Image → P5TWrF18JN0LUALTlWqnwW2oI.png">
       <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[40px]">
-        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImageP5TWrF18Jn0LualTlWqnwW2OIPng} />
+        <img alt="" className="absolute h-[100.84%] left-0 max-w-none top-[-0.42%] w-full" src={imgImageP5TWrF18Jn0LualTlWqnwW2OIPng} loading="lazy" />
       </div>
     </div>
   );

@@ -53,9 +53,10 @@ export function DentalPage() {
               <div className="absolute -inset-2 bg-gradient-to-b from-black/10 to-transparent rounded-[36px] blur-lg" />
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
-                  src="/assets/dental-hero.png"
+                  src="/assets/dental-hero.webp"
                   alt="Dental team treating patient in modern clinic with WhatsApp booking confirmation chat overlay"
                   className="w-full h-auto object-cover aspect-[16/9]"
+                  loading="eager"
                 />
               </div>
             </div>

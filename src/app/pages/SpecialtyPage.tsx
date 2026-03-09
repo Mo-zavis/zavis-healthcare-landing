@@ -73,6 +73,7 @@ export function SpecialtyPage() {
                   src={data.heroImage}
                   alt={`${data.name} healthcare practice using AI patient engagement platform`}
                   className="w-full h-auto object-cover aspect-[16/9]"
+                  loading="eager"
                 />
               </div>
             </div>

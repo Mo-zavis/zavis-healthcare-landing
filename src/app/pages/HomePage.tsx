@@ -89,9 +89,10 @@ export function HomePage() {
                 <div className="absolute -inset-4 bg-gradient-to-br from-[#006828]/10 via-transparent to-[#006828]/5 rounded-[40px] blur-xl" />
                 <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden shadow-2xl ring-1 ring-black/10">
                   <ImageWithFallback
-                    src="/assets/hero-platform-graphic.png"
+                    src="/assets/hero-platform-graphic.webp"
                     alt="Doctor in clinic reviewing Zavis patient inbox on laptop with floating chat and notification UI elements"
                     className="w-full h-auto object-cover aspect-[4/3]"
+                    loading="eager"
                   />
                 </div>
               </div>
@@ -120,15 +121,15 @@ export function HomePage() {
               >
                 {[...Array(2)].flatMap((_, setIdx) =>
                   [
-                    { src: "/assets/clients/dental-nation-logo.png", name: "Dental Nation" },
-                    { src: "/assets/clients/kent-healthcare.png", name: "Kent Healthcare" },
-                    // { src: "/assets/clients/main-logo.png", name: "ECLA" },
-                    // { src: "/assets/clients/neurosolution-center-dubai.png", name: "Neurosolution Center" },
-                    { src: "/assets/clients/flowspace-logo.png", name: "Flow Space" },
-                    { src: "/assets/clients/gs-poly-clinic-logo.png", name: "GS Poly Clinic" },
-                    // { src: "/assets/clients/dr-leila-soudah-clinic-logo.png", name: "Dr. Leila Soudah Clinic" },
-                    { src: "/assets/clients/my-london-skin-clinic-logo.png", name: "My London Skin Clinic" },
-                    { src: "/assets/clients/modern-aesthetics-logo.png", name: "Modern Aesthetics" },
+                    { src: "/assets/clients/dental-nation-logo.webp", name: "Dental Nation" },
+                    { src: "/assets/clients/kent-healthcare.webp", name: "Kent Healthcare" },
+                    // { src: "/assets/clients/main-logo.webp", name: "ECLA" },
+                    // { src: "/assets/clients/neurosolution-center-dubai.webp", name: "Neurosolution Center" },
+                    { src: "/assets/clients/flowspace-logo.webp", name: "Flow Space" },
+                    { src: "/assets/clients/gs-poly-clinic-logo.webp", name: "GS Poly Clinic" },
+                    // { src: "/assets/clients/dr-leila-soudah-clinic-logo.webp", name: "Dr. Leila Soudah Clinic" },
+                    { src: "/assets/clients/my-london-skin-clinic-logo.webp", name: "My London Skin Clinic" },
+                    { src: "/assets/clients/modern-aesthetics-logo.webp", name: "Modern Aesthetics" },
                   ].map((logo, i) => (
                     <img
                       key={`${setIdx}-${i}`}
@@ -163,7 +164,7 @@ export function HomePage() {
             <div className="absolute -inset-1 bg-gradient-to-b from-black/20 to-black/5 rounded-3xl sm:rounded-[28px] blur-sm" />
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden ring-1 ring-black/10 shadow-[0px_20px_50px_-12px_rgba(0,0,0,0.25)]">
               <ImageWithFallback
-                src="/assets/home-dashboard-preview.png"
+                src="/assets/home-dashboard-preview.webp"
                 alt="Clinic manager viewing Zavis healthcare analytics dashboard with patient metrics on monitor"
                 className="w-full h-auto object-cover"
               />

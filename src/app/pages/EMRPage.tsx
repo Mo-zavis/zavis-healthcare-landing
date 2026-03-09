@@ -41,9 +41,10 @@ export function EMRPage() {
               <div className="absolute -inset-3 bg-gradient-to-br from-[#006828]/8 via-transparent to-[#006828]/4 rounded-[36px] blur-xl" />
               <div className="relative rounded-2xl lg:rounded-[32px] overflow-hidden ring-1 ring-black/10 shadow-xl">
                 <ImageWithFallback
-                  src="/assets/emr-hero.png"
+                  src="/assets/emr-hero.webp"
                   alt="Two healthcare professionals shaking hands in office with EMR sync status overlay on dual monitors"
                   className="w-full h-auto object-cover aspect-[4/3]"
+                  loading="eager"
                 />
               </div>
             </AnimatedSection>

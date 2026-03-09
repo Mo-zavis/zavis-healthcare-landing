@@ -85,15 +85,15 @@ export const WebChatIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" 
 // ─── EMR / Healthcare Partners ──────────────────────────────────
 
 export const PractoIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <img src="/assets/emr-logos/Practo Logo.png" alt="Practo EMR" className={className} style={{ objectFit: "contain" }} draggable={false} />
+  <img src="/assets/emr-logos/Practo Logo.webp" alt="Practo EMR" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 export const MeDASIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <img src="/assets/emr-logos/Medas Logo.png" alt="Medas EMR" className={className} style={{ objectFit: "contain" }} draggable={false} />
+  <img src="/assets/emr-logos/Medas Logo.webp" alt="Medas EMR" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 export const UniteIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <img src="/assets/emr-logos/unite-logo 1.png" alt="Unite EMR" className={className} style={{ objectFit: "contain" }} draggable={false} />
+  <img src="/assets/emr-logos/unite-logo 1.webp" alt="Unite EMR" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 export const HelixIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
@@ -111,7 +111,7 @@ export const AvayaIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" })
 );
 
 export const ThreeCXIcon: FC<{ className?: string }> = ({ className = "w-6 h-6" }) => (
-  <img src="/assets/logos/3cx Logo.png" alt="3CX" className={className} style={{ objectFit: "contain" }} draggable={false} />
+  <img src="/assets/logos/3cx Logo.webp" alt="3CX" className={className} style={{ objectFit: "contain" }} draggable={false} />
 );
 
 // ─── Ad Platforms (react-icons Simple Icons) ────────────────────
