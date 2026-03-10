@@ -9,4 +9,5 @@
 
   Run `npm run dev` to start the development server.
 
-  
+  Run `npm run build` to create a production build.
+
