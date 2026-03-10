@@ -70,7 +70,7 @@ export function PaymentsPage() {
       <section className="px-4 sm:px-6 lg:px-8 pb-8">
         <div className="max-w-[1200px] mx-auto">
           <AnimatedSection>
-            <LogoBar logos={paymentPartners} title="Payment Processing" />
+            <LogoBar logos={paymentPartners} title="Payment Processing" iconSize="h-10 w-28" />
           </AnimatedSection>
         </div>
       </section>
@@ -119,6 +119,7 @@ export function PaymentsPage() {
 
           <AnimatedSection className="mb-10">
             <VisualFlow
+              dark
               steps={[
                 { icon: Stethoscope, label: "Appointment" },
                 { icon: Link2, label: "Generate Link" },

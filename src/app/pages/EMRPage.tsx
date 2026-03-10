@@ -2,13 +2,12 @@ import { AnimatedSection, StaggerContainer, StaggerItem } from "@/app/components
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { SEO } from "@/app/components/SEO";
 import { Link } from "react-router";
-import { ArrowRight, RefreshCw } from "lucide-react";
+import { ArrowRight, RefreshCw, CheckCircle2 } from "lucide-react";
 import { ShimmerLink } from "@/app/components/ui/shimmer-button";
 import { emrFeatures, emrCapabilities } from "@/data/emr";
 import { LogoBar } from "@/app/components/LogoBar";
-import { VisualFlow } from "@/app/components/VisualFlow";
-import { emrPartners } from "@/data/brand-partners";
-import { PractoIcon, WhatsAppIcon } from "@/app/components/BrandIcons";
+import { emrPartners, channelPartners } from "@/data/brand-partners";
+import { PractoIcon, MeDASIcon, UniteIcon, HelixIcon, WhatsAppIcon, InstagramIcon, FacebookIcon, TelegramIcon, SMSIcon, WebChatIcon } from "@/app/components/BrandIcons";
 
 export function EMRPage() {
   return (
@@ -53,19 +52,159 @@ export function EMRPage() {
       </section>
 
       {/* EMR Partners + Sync Flow */}
-      <section className="px-4 sm:px-6 lg:px-8 pb-12">
+      <section className="px-4 sm:px-6 lg:px-8 pb-16">
         <div className="max-w-[1200px] mx-auto">
-          <AnimatedSection className="mb-8">
+          <AnimatedSection className="mb-14">
             <LogoBar logos={emrPartners} title="Integrated EMR Partners" iconSize="h-10 w-36" />
           </AnimatedSection>
+
+          {/* Bidirectional Sync Diagram */}
           <AnimatedSection>
-            <VisualFlow
-              steps={[
-                { icon: PractoIcon, label: "Your EMR" },
-                { icon: RefreshCw, label: "Zavis Sync" },
-                { icon: WhatsAppIcon, label: "Patient Channels" },
-              ]}
-            />
+            <div className="max-w-[1000px] mx-auto">
+              <h3 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[22px] sm:text-[28px] lg:text-[32px] leading-tight tracking-tight text-[#1c1c1c] text-center mb-3">
+                Bidirectional sync, <span className="text-[#006828]">zero middleware</span>
+              </h3>
+              <p className="font-['Geist',sans-serif] font-medium text-sm text-black/40 text-center mb-10 max-w-md mx-auto">
+                Zavis reads from and writes back to your EMR in real time — one source of truth for every team.
+              </p>
+
+              {/* Desktop: 3-column grid */}
+              <div className="hidden md:grid grid-cols-[1fr_auto_1fr] gap-0 items-stretch">
+                {/* Left card: EMR Partners */}
+                <div className="bg-white rounded-2xl border border-black/[0.06] p-6 lg:p-8 flex flex-col">
+                  <h4 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-lg tracking-tight text-[#1c1c1c] mb-1">Your EMR</h4>
+                  <p className="font-['Geist',sans-serif] text-[13px] text-black/40 leading-relaxed mb-5">
+                    Schedules, patient records, billing data, clinical notes
+                  </p>
+                  <div className="grid grid-cols-2 gap-3 mt-auto">
+                    {[
+                      { Icon: PractoIcon, name: "Practo" },
+                      { Icon: MeDASIcon, name: "MeDAS" },
+                      { Icon: UniteIcon, name: "Unite" },
+                      { Icon: HelixIcon, name: "Helix" },
+                    ].map(({ Icon, name }) => (
+                      <div key={name} className="flex items-center gap-2.5 bg-[#f8f8f6] rounded-xl px-3 py-2.5">
+                        <Icon className="w-8 h-8 shrink-0" />
+                        <span className="font-['Geist',sans-serif] text-[13px] font-medium text-[#1c1c1c]">{name}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Center connector column */}
+                <div className="flex flex-col items-center justify-center px-5 lg:px-8 gap-3">
+                  {/* Top arrow: EMR → Zavis (Reads) */}
+                  <div className="flex flex-col items-center gap-1">
+                    <span className="font-['Geist',sans-serif] text-[10px] font-semibold text-[#006828]/50 uppercase tracking-widest">Reads</span>
+                    <svg width="80" height="12" viewBox="0 0 80 12" fill="none">
+                      <line x1="0" y1="6" x2="72" y2="6" stroke="#006828" strokeWidth="1.5" strokeOpacity="0.25" strokeDasharray="4 3" />
+                      <polygon points="72,2 80,6 72,10" fill="#006828" fillOpacity="0.3" />
+                    </svg>
+                  </div>
+
+                  {/* Zavis hub */}
+                  <div className="w-[72px] h-[72px] rounded-full bg-[#006828] flex items-center justify-center shadow-[0_0_32px_rgba(0,104,40,0.35)]">
+                    <RefreshCw className="w-8 h-8 text-white" />
+                  </div>
+
+                  {/* Bottom arrow: Zavis → EMR (Writes) */}
+                  <div className="flex flex-col items-center gap-1">
+                    <svg width="80" height="12" viewBox="0 0 80 12" fill="none">
+                      <line x1="8" y1="6" x2="80" y2="6" stroke="#006828" strokeWidth="1.5" strokeOpacity="0.25" strokeDasharray="4 3" />
+                      <polygon points="8,2 0,6 8,10" fill="#006828" fillOpacity="0.3" />
+                    </svg>
+                    <span className="font-['Geist',sans-serif] text-[10px] font-semibold text-[#006828]/50 uppercase tracking-widest">Writes</span>
+                  </div>
+                </div>
+
+                {/* Right card: Patient Channels */}
+                <div className="bg-white rounded-2xl border border-black/[0.06] p-6 lg:p-8 flex flex-col">
+                  <h4 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-lg tracking-tight text-[#1c1c1c] mb-1">Patient Channels</h4>
+                  <p className="font-['Geist',sans-serif] text-[13px] text-black/40 leading-relaxed mb-5">
+                    Reminders, confirmations, follow-ups across every channel
+                  </p>
+                  <div className="grid grid-cols-2 gap-3 mt-auto">
+                    {[
+                      { Icon: WhatsAppIcon, name: "WhatsApp" },
+                      { Icon: InstagramIcon, name: "Instagram" },
+                      { Icon: FacebookIcon, name: "Facebook" },
+                      { Icon: TelegramIcon, name: "Telegram" },
+                      { Icon: SMSIcon, name: "SMS" },
+                      { Icon: WebChatIcon, name: "Web Chat" },
+                    ].map(({ Icon, name }) => (
+                      <div key={name} className="flex items-center gap-2.5 bg-[#f8f8f6] rounded-xl px-3 py-2.5">
+                        <Icon className="w-8 h-8 shrink-0" />
+                        <span className="font-['Geist',sans-serif] text-[13px] font-medium text-[#1c1c1c]">{name}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* Bottom feature pills */}
+              <div className="hidden md:flex items-center justify-center gap-3 mt-8">
+                {["Live schedule sync", "Booking writeback", "Patient record updates", "Zero double entry"].map((item) => (
+                  <span key={item} className="inline-flex items-center gap-1.5 bg-[#006828]/[0.06] rounded-full px-3.5 py-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#006828]" />
+                    <span className="font-['Geist',sans-serif] text-xs font-medium text-[#006828]">{item}</span>
+                  </span>
+                ))}
+              </div>
+
+              {/* Mobile: stacked cards */}
+              <div className="flex md:hidden flex-col items-center gap-4">
+                <div className="bg-white rounded-2xl border border-black/[0.06] p-5 w-full">
+                  <h4 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-base text-[#1c1c1c] mb-1">Your EMR</h4>
+                  <p className="font-['Geist',sans-serif] text-xs text-black/40 mb-4">Schedules, records, billing, notes</p>
+                  <div className="grid grid-cols-2 gap-2">
+                    {[
+                      { Icon: PractoIcon, name: "Practo" },
+                      { Icon: MeDASIcon, name: "MeDAS" },
+                      { Icon: UniteIcon, name: "Unite" },
+                      { Icon: HelixIcon, name: "Helix" },
+                    ].map(({ Icon, name }) => (
+                      <div key={name} className="flex items-center gap-2 bg-[#f8f8f6] rounded-lg px-2.5 py-2">
+                        <Icon className="w-7 h-7 shrink-0" />
+                        <span className="font-['Geist',sans-serif] text-xs font-medium text-[#1c1c1c]">{name}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="w-12 h-12 rounded-full bg-[#006828] flex items-center justify-center shadow-[0_0_16px_rgba(0,104,40,0.25)]">
+                  <RefreshCw className="w-6 h-6 text-white" />
+                </div>
+
+                <div className="bg-white rounded-2xl border border-black/[0.06] p-5 w-full">
+                  <h4 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-base text-[#1c1c1c] mb-1">Patient Channels</h4>
+                  <p className="font-['Geist',sans-serif] text-xs text-black/40 mb-4">Reminders, confirmations, follow-ups</p>
+                  <div className="grid grid-cols-2 gap-2">
+                    {[
+                      { Icon: WhatsAppIcon, name: "WhatsApp" },
+                      { Icon: InstagramIcon, name: "Instagram" },
+                      { Icon: FacebookIcon, name: "Facebook" },
+                      { Icon: TelegramIcon, name: "Telegram" },
+                      { Icon: SMSIcon, name: "SMS" },
+                      { Icon: WebChatIcon, name: "Web Chat" },
+                    ].map(({ Icon, name }) => (
+                      <div key={name} className="flex items-center gap-2 bg-[#f8f8f6] rounded-lg px-2.5 py-2">
+                        <Icon className="w-7 h-7 shrink-0" />
+                        <span className="font-['Geist',sans-serif] text-xs font-medium text-[#1c1c1c]">{name}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap items-center justify-center gap-2 mt-2">
+                  {["Live sync", "Writeback", "Zero double entry"].map((item) => (
+                    <span key={item} className="inline-flex items-center gap-1 bg-[#006828]/[0.06] rounded-full px-3 py-1">
+                      <CheckCircle2 className="w-3 h-3 text-[#006828]" />
+                      <span className="font-['Geist',sans-serif] text-[11px] font-medium text-[#006828]">{item}</span>
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
           </AnimatedSection>
         </div>
       </section>
