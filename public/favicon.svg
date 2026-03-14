@@ -1,4 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="8" fill="#006828"/>
-  <text x="16" y="23" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="20" fill="white">Z</text>
+  <rect width="32" height="32" rx="7" fill="#006828"/>
+  <!-- Z letterform from Zavis Figma — original path spans 0–15.244 x, 0–20.433 y -->
+  <!-- Scaled ~1.15x and centered: translate(8.24, 5.78) scale(1.017) -->
+  <g transform="translate(8.24 5.78) scale(1.017)">
+    <path d="M0.208901 20.4324V16.4595L11.6642 3.71757V3.32027H0.551312V0.567568H15.1194V4.54054L3.66416 17.2824V17.6797H15.2439V20.4324H0.208901Z" fill="white"/>
+  </g>
 </svg>
