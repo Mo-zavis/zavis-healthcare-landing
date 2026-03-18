@@ -135,7 +135,7 @@ const megaMenus: MegaMenuData[] = [
           {
             label: "Omnichannel Inbox",
             to: "/chat",
-            desc: "WhatsApp, Instagram, Facebook, LinkedIn, Snapchat, web. One thread per patient",
+            desc: "WhatsApp, Instagram, Facebook, TikTok, web. One thread per patient",
           },
           {
             label: "Voice",

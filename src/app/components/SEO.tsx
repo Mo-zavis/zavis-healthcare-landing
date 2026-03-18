@@ -10,11 +10,11 @@ interface SEOProps {
 export function SEO({
   title,
   description,
-  image = "https://zavis.ai/assets/hero-platform-graphic.webp",
+  image = "https://www.zavis.ai/assets/hero-platform-graphic.webp",
 }: SEOProps) {
   const { pathname } = useLocation();
   const fullTitle = `${title} | Zavis`;
-  const canonicalUrl = `https://zavis.ai${pathname}`;
+  const canonicalUrl = `https://www.zavis.ai${pathname}`;
 
   return (
     <Helmet>

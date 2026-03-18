@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zavis.ai/sitemap.xml
+Sitemap: https://www.zavis.ai/sitemap.xml

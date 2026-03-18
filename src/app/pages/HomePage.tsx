@@ -43,7 +43,7 @@ export function HomePage() {
 
   return (
     <div className="bg-[#f8f8f6] min-h-screen overflow-hidden">
-      <SEO title="AI-First Patient Success Platform for Healthcare" description="Zavis helps healthcare organizations automate patient engagement across WhatsApp, voice, and web with AI-powered booking, CRM, and campaign management." />
+      <SEO title="AI Patient Success Platform for Healthcare Providers" description="Zavis is the AI patient success platform for healthcare providers. Automate patient engagement across WhatsApp, voice, and web with AI-powered booking, CRM, and campaign management." />
       {/* Hero */}
       <section className="relative px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 lg:pt-20 pb-16 lg:pb-28 overflow-hidden">
         {/* Subtle decorative gradient */}
@@ -56,12 +56,12 @@ export function HomePage() {
               <div className="inline-flex items-center gap-2 bg-[#006828]/[0.08] rounded-full px-4 py-1.5 mb-6">
                 <span className="w-2 h-2 rounded-full bg-[#006828]" />
                 <span className="font-['Geist',sans-serif] font-medium text-[#006828] text-sm">
-                  AI-Powered Patient Engagement Platform
+                  AI Patient Success Platform
                 </span>
               </div>
               <h1 className="font-['Bricolage_Grotesque',sans-serif] font-medium text-[34px] sm:text-[46px] lg:text-[60px] leading-[1.05] text-[#1c1c1c] tracking-[-0.04em] mb-6">
-                The AI-First Patient Success Platform{" "}
-                <span className="text-[#006828]">for Healthcare</span>
+                The AI Patient Success Platform{" "}
+                <span className="text-[#006828]">for Healthcare Providers</span>
               </h1>
               <p className="font-['Geist',sans-serif] font-medium text-base sm:text-lg text-black/50 leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8">
                 Zavis connects every patient channel into one platform,

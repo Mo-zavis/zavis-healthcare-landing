@@ -54,7 +54,7 @@ export const adsToRevenue = [
   {
     icon: Megaphone,
     title: "Connect Ad Platforms",
-    desc: "Google Ads, Meta, LinkedIn, TikTok, Snapchat, and CTWA auto-ingested.",
+    desc: "Google Ads, Meta, TikTok, and CTWA auto-ingested.",
   },
   {
     icon: Target,

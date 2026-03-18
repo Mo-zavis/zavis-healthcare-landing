@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 
 export const chatAgentFeatures = [
-  "Instant response on WhatsApp, Instagram, Facebook, LinkedIn, Snapchat, and web",
+  "Instant response on WhatsApp, Instagram, Facebook, TikTok, and web",
   "Qualifies intent and collects patient details automatically",
   "Books appointments via live EMR slots in the same conversation",
   "Human handoff in under 10 seconds with full context",

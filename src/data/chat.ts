@@ -8,8 +8,6 @@ import {
   WhatsAppIcon,
   InstagramIcon,
   FacebookIcon,
-  LinkedInIcon,
-  SnapchatIcon,
   TikTokIcon,
   WebChatIcon,
 } from "@/app/components/BrandIcons";
@@ -18,8 +16,6 @@ export const channels = [
   { name: "WhatsApp", icon: WhatsAppIcon, color: "#25D366" },
   { name: "Instagram", icon: InstagramIcon, color: "#E4405F" },
   { name: "Facebook", icon: FacebookIcon, color: "#1877F2" },
-  { name: "LinkedIn", icon: LinkedInIcon, color: "#0A66C2" },
-  { name: "Snapchat", icon: SnapchatIcon, color: "#FFFC00" },
   { name: "TikTok", icon: TikTokIcon, color: "#010101" },
   { name: "Web Chat", icon: WebChatIcon, color: "#006828" },
 ];

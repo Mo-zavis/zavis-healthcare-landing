@@ -15,7 +15,7 @@ export const homeTabContent = [
     image: "/assets/shared-omnichannel-inbox.webp",
     imageAlt: "Clinic coordinator at dental reception managing WhatsApp, Instagram, and web chat patient messages in unified inbox",
     features: [
-      { heading: "Unified Patient Inbox", text: "WhatsApp, Instagram, Facebook, LinkedIn, TikTok, and web chat in one patient timeline. Every inquiry captured, every team member on the same page." },
+      { heading: "Unified Patient Inbox", text: "WhatsApp, Instagram, Facebook, TikTok, and web chat in one patient timeline. Every inquiry captured, every team member on the same page." },
       { heading: "Full Ad Attribution Built In", text: "Google Ads and Meta lead forms auto-ingest with UTM and campaign data preserved. Revenue tracked from first click to booked appointment." },
     ],
   },
@@ -56,7 +56,7 @@ export const homeTabContent = [
     imageAlt: "Healthcare administrator viewing Zavis unified integration dashboard connecting EMR, payment, and communication systems",
     features: [
       { heading: "Bidirectional EMR Sync", text: "Bookings, cancellations, and patient data sync in real time with your EMR. One source of truth, no double entry, no middleware." },
-      { heading: "Ad-to-Revenue Attribution", text: "Google Ads, Meta, LinkedIn, and TikTok lead forms auto-ingest with full UTM data. Complete funnel visibility from click to collected revenue." },
+      { heading: "Ad-to-Revenue Attribution", text: "Google Ads, Meta, and TikTok lead forms auto-ingest with full UTM data. Complete funnel visibility from click to collected revenue." },
     ],
   },
 ];

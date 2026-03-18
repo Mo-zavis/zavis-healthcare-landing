@@ -19,8 +19,6 @@ export const integrationCategories = [
       { name: "WhatsApp Business API", desc: "Official API with template management" },
       { name: "Instagram DMs", desc: "Direct messages from your profile" },
       { name: "Facebook Messenger", desc: "Page messages with full history" },
-      { name: "LinkedIn Messages", desc: "Professional network messaging" },
-      { name: "Snapchat", desc: "Snap-based patient outreach" },
       { name: "TikTok Lead Forms", desc: "Capture leads from campaigns" },
       { name: "SMS (Twilio)", desc: "Two-way SMS with templates" },
       { name: "Email", desc: "Email in the same timeline" },
@@ -43,8 +41,6 @@ export const integrationCategories = [
     items: [
       { name: "Google Ads", desc: "Lead forms and GCLID tracking" },
       { name: "Meta Ads (Facebook & Instagram)", desc: "Lead forms and CTWA support" },
-      { name: "LinkedIn Ads", desc: "Lead form auto-ingestion" },
-      { name: "Snapchat Ads", desc: "Lead capture with attribution" },
       { name: "TikTok Ads", desc: "Lead form integration" },
     ],
   },
