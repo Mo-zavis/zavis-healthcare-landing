@@ -16,3 +16,5 @@
   Visit [https://www.zavis.ai](https://www.zavis.ai) for the live site.
 
   Visit [https://www.zavis.ai/directory](https://www.zavis.ai/directory) for the UAE Healthcare Directory.
+
+  Visit [https://www.zavis.ai/intelligence](https://www.zavis.ai/intelligence) for Healthcare Intelligence.
