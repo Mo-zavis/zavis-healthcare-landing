@@ -1,5 +1,12 @@
 {
   "rewrites": [
-    { "source": "/((?!assets/).*)", "destination": "/index.html" }
+    { "source": "/directory/:path*", "destination": "https://uae-healthcare-directory.vercel.app/directory/:path*" },
+    { "source": "/intelligence/:path*", "destination": "https://uae-healthcare-directory.vercel.app/intelligence/:path*" },
+    { "source": "/search", "destination": "https://uae-healthcare-directory.vercel.app/search" },
+    { "source": "/claim/:path*", "destination": "https://uae-healthcare-directory.vercel.app/claim/:path*" },
+    { "source": "/ar/:path*", "destination": "https://uae-healthcare-directory.vercel.app/ar/:path*" },
+    { "source": "/api/search/:path*", "destination": "https://uae-healthcare-directory.vercel.app/api/search/:path*" },
+    { "source": "/api/intelligence/:path*", "destination": "https://uae-healthcare-directory.vercel.app/api/intelligence/:path*" },
+    { "source": "/((?!assets|directory|intelligence|search|claim|ar|api).*)", "destination": "/index.html" }
   ]
 }

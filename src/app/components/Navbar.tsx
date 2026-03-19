@@ -18,6 +18,8 @@ import {
   HeartPulse,
   ExternalLink,
   Mail,
+  MapPin,
+  Newspaper,
 } from "lucide-react";
 import svgPaths from "../../imports/svg-a821gkm5bu";
 
@@ -607,6 +609,18 @@ export function Navbar() {
                   </button>
                 </div>
               ))}
+              <a
+                href="/directory"
+                className="flex items-center gap-1.5 px-4 py-2 font-['Bricolage_Grotesque',sans-serif] font-medium text-[16px] text-black hover:text-[#006828] transition-colors rounded-lg"
+              >
+                Directory
+              </a>
+              <a
+                href="/intelligence"
+                className="flex items-center gap-1.5 px-4 py-2 font-['Bricolage_Grotesque',sans-serif] font-medium text-[16px] text-black hover:text-[#006828] transition-colors rounded-lg"
+              >
+                Intelligence
+              </a>
             </div>
 
             <div className="hidden lg:block">
@@ -795,6 +809,24 @@ export function Navbar() {
               onClose={() => setMobileOpen(false)}
             />
           ))}
+          <div className="border-b border-black/5">
+            <a
+              href="/directory"
+              className="flex items-center gap-2.5 py-4 font-['Bricolage_Grotesque',sans-serif] font-medium text-black"
+            >
+              <MapPin className="w-4 h-4 opacity-50" />
+              Directory
+            </a>
+          </div>
+          <div className="border-b border-black/5">
+            <a
+              href="/intelligence"
+              className="flex items-center gap-2.5 py-4 font-['Bricolage_Grotesque',sans-serif] font-medium text-black"
+            >
+              <Newspaper className="w-4 h-4 opacity-50" />
+              Intelligence
+            </a>
+          </div>
           <div className="mt-6">
             <ShimmerLink
               to="/contact"

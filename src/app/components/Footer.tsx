@@ -61,6 +61,13 @@ const footerLinks = [
     ],
   },
   {
+    title: "Resources",
+    links: [
+      { label: "UAE Directory", to: "/directory" },
+      { label: "Intelligence", to: "/intelligence" },
+    ],
+  },
+  {
     title: "Company",
     links: [
       { label: "About", to: "/about" },
@@ -73,7 +80,7 @@ export function Footer() {
   return (
     <footer className="bg-black text-white py-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-[1200px] mx-auto">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-10 mb-12">
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-10 mb-12">
           <div className="col-span-2 md:col-span-1">
             <Link to="/">
               <ZavisLogo color="white" />
@@ -99,16 +106,18 @@ export function Footer() {
                 {section.title}
               </h4>
               <ul className="space-y-2 text-white/60 font-['Geist',sans-serif] text-sm">
-                {section.links.map((link) => (
-                  <li key={link.to}>
-                    <Link
-                      to={link.to}
-                      className="hover:text-white transition-colors"
-                    >
-                      {link.label}
-                    </Link>
-                  </li>
-                ))}
+                {section.links.map((link) => {
+                  const isExternal = link.to.startsWith("/directory") || link.to.startsWith("/intelligence");
+                  return (
+                    <li key={link.to}>
+                      {isExternal ? (
+                        <a href={link.to} className="hover:text-white transition-colors">{link.label}</a>
+                      ) : (
+                        <Link to={link.to} className="hover:text-white transition-colors">{link.label}</Link>
+                      )}
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           ))}
